@@ -260,10 +260,11 @@ Cognitive fatigue hits hardest around minute 80. Protect Essay 2 with three exam
       },
       body: `### The Official Paper 2 Blueprint (SL & HL)
 
-Both SL and HL candidates sit the exact same **1-hour 45-minute (105 min)** Paper 2 exam, choosing **1 of 4 unseen general prompts** and writing a comparative essay on **2 studied works**. Paper 2 is strictly **closed book** (no copies of texts or notes are allowed in the exam hall) and is marked out of **30 marks**:
+Both SL and HL candidates sit the exact same **1-hour 45-minute (105 min)** Paper 2 exam, choosing **1 of 4 unseen general prompts** and writing a comparative essay on **2 studied works**. Paper 2 is strictly **closed book** (no copies of texts or notes are allowed in the exam hall) and is marked out of **25 marks** (from May 2026):
 
-- **Criterion A (Knowledge, understanding & interpretation):** **10 marks**
-- **Criterion B (Analysis & evaluation):** **10 marks**
+- **Criterion A (Knowledge, understanding & interpretation):** **5 marks**
+- **Criterion B1 (Analysis & evaluation):** **5 marks**
+- **Criterion B2 (Comparative analysis):** **5 marks**
 - **Criterion C (Focus & organisation):** **5 marks**
 - **Criterion D (Language):** **5 marks**
 
@@ -282,7 +283,7 @@ Smart candidates prepare **3 versatile non-overlap works** in DP2 (ideally spann
 
 1. **Decode the Command & Scope:** Identify whether the prompt asks *"To what extent..."* (requires weighing limits/counter-evidence), *"Compare and contrast..."*, *"Discuss how and to what effect..."* (requires linking craft → reader impact), or *"In what ways..."*.
 2. **Interrogate Key Terms & Hidden Assumptions:** Break open abstract nouns (*power, home, memory, outsiders, truth, endings*) and ask: *Could this term mean something opposite in Work 2? Does either work challenge the prompt's premise?*
-3. **Build a Comparative T-Matrix:** Map **3–4 shared conceptual angles** where Work 1 and Work 2 both **converge AND diverge** — especially in **authorial craft and form** (Criterion B is worth 10/30 marks!).
+3. **Build a Comparative T-Matrix:** Map **3–4 shared conceptual angles** where Work 1 and Work 2 both **converge AND diverge** — especially in **authorial craft and form** (Criteria B1 + B2 are worth 10/25 marks!).
 4. **Commit to Integrated Point-by-Point Structure:** Never write a "block essay" (all Work 1, then all Work 2). Every body section should put BOTH works into direct analytical dialogue using precision connectives (*whereas, conversely, by contrast, analogously, yet while*).
 
 ### Closed-Book Evidence Without Panic Memorisation
@@ -350,13 +351,13 @@ Examiners know Paper 2 is closed book — they do **not** reward giant memorised
         },
       ],
       keyPoints: [
-        "Paper 2 lasts **1 hour 45 minutes (105 min)**, is strictly **closed book**, offers **1 of 4 unseen prompts** on **2 studied works**, totals **30 marks (A10, B10, C5, D5)**, and weighs **35% at SL / 25% at HL**.",
+        "Paper 2 lasts **1 hour 45 minutes (105 min)**, is strictly **closed book**, offers **1 of 4 unseen prompts** on **2 studied works**, totals **25 marks (A5, B1 5, B2 5, C5, D5)**, and weighs **35% at SL / 25% at HL**.",
         "The **non-overlap rule** is absolute: works analysed in your IO or HL Essay [HL] cannot be used in Paper 2.",
         "Always structure Paper 2 **point-by-point around conceptual angles** — never write a block essay ('all Work 1, then all Work 2').",
-        "Criteria A (10m) and B (10m) together form **two-thirds of Paper 2**, so comparative craft evaluation (how distinct forms/techniques shape divergent effects) is decisive.",
+        "Criteria B1 (5m) and B2 (5m) together form **40% of Paper 2**, so analysing craft and comparing it across the works (how distinct forms/techniques shape divergent effects) is decisive.",
       ],
       whyItWorks:
-        "Paper 2 Criterion A explicitly awards top marks for 'an insightful interpretation of the similarities and differences between the works', and Criterion B explicitly demands 'very good comparison and contrast of the uses of [textual] features'. Integrated comparative sections prove those rubric demands on every single page.",
+        "Paper 2 Criterion A explicitly awards top marks for 'an insightful interpretation of the similarities and differences between the works', and the dedicated Criterion B2 (Comparative analysis) rewards sustained comparison of how the two works use textual features. Integrated comparative sections prove those rubric demands on every single page.",
       strategies: [
         "Build a 1-page **Closed-Book Micro-Quote Sheet** per candidate work (12 short 2–5 word quotations + 4 structural turning points + 4 signature craft devices) and drill active recall weekly.",
         "Highlight every prompt word that implies value judgement or tension (*often, only, inevitably, more powerfully, triumph*) — contesting or qualifying that word immediately elevates Criterion A.",
@@ -380,19 +381,20 @@ Examiners know Paper 2 is closed book — they do **not** reward giant memorised
       },
       body: `### How Paper 1 and Paper 2 Weight Criteria A–D
 
-The four IB external-exam criteria stay consistent across Paper 1 and Paper 2, with Paper 2 doubling Criteria A and B to reward comparative depth:
+The four IB external-exam criteria stay consistent across Paper 1 and Paper 2, with Paper 2 splitting Criterion B into B1 (Analysis & evaluation) and B2 (Comparative analysis) to reward comparative depth:
 
 | Criterion | Focus | Paper 1 (per essay) | Paper 2 | Core Band 5 Verb |
 | :--- | :--- | :---: | :---: | :--- |
-| **Crit A** | Knowledge, Understanding & Interpretation | **5** | **10** | **Interpret implications & subtleties** |
-| **Crit B** | Analysis & Evaluation of Authorial Choices | **5** | **10** | **Evaluate how craft shapes meaning** |
+| **Crit A** | Knowledge, Understanding & Interpretation | **5** | **5** | **Interpret implications & subtleties** |
+| **Crit B / B1** | Analysis & Evaluation of Authorial Choices | **5** | **5** (B1) | **Evaluate how craft shapes meaning** |
+| **Crit B2** | Comparative Analysis (Paper 2 only) | — | **5** | **Compare how each work's craft shapes meaning** |
 | **Crit C** | Focus & Organisation | **5** | **5** | **Sustain cohesive conceptual arc** |
 | **Crit D** | Language (Precision, Register & Style) | **5** | **5** | **Express with concise scholarly control** |
-| **Total** | | **20 (SL) / 40 (HL)** | **30** | |
+| **Total** | | **20 (SL) / 40 (HL)** | **25** | |
 
 ### Decoding the Exact Band 3 → Band 5 Separators
 
-Most Year 12–13 students write accurate, sensible Band 3 essays (roughly 12–13/20 or 17–19/30). Breaking into **Band 5 (17–20/20 or 26–30/30)** requires deliberately targeting four specific examiner separators:
+Most Year 12–13 students write accurate, sensible Band 3 essays (roughly 12–13/20 or 14–16/25). Breaking into **Band 5 (17–20/20 or 21–25/25)** requires deliberately targeting four specific examiner separators:
 
 1. **Criterion A — From Literal Paraphrase to Implications & Ambiguity:**
    - *Band 3* explains *what happens* or states an obvious surface message (*"This shows she is sad about leaving"*).
@@ -498,7 +500,7 @@ Swap tired Band 3 verbs immediately:
       strategies: [
         "Ban the empty phrase *'this makes the reader want to read on'* and replace every instance of *'shows'* during your 5-minute proofread with a more exact analytical verb.",
         "Apply the **'So What?' double-check** after every literary term you name: *I named enjambment — how does THAT exact line break destabilise rhythm or reveal psychological hesitation?*",
-        "On Paper 2, check at the halfway mark that you have evaluated **authorial craft** (Criterion B, 10 marks), not just thematic plot parallels (Criterion A, 10 marks).",
+        "On Paper 2, check at the halfway mark that you have evaluated and compared **authorial craft** (Criteria B1 + B2, 10 marks), not just thematic plot parallels (Criterion A, 5 marks).",
       ],
       thinkDeeper:
         "Why does Criterion B include the word **evaluation** alongside *analysis*? Analysis explains *how* a device works mechanically; evaluation judges its *aesthetic, ethical, or psychological effectiveness* — for example, assessing whether an ambiguous ending purposefully denies readers comforting closure.",
@@ -518,7 +520,7 @@ Swap tired Band 3 verbs immediately:
       },
       {
         front: "Paper 2 (SL & HL): duration, task, closed-book status, marks & weightings?",
-        back: "**1 hour 45 minutes (105 min)** · Choose **1 of 4** unseen prompts on **2 studied works** · Strictly **closed book** · **30 marks** (A10, B10, C5, D5) · **SL 35% / HL 25%**.",
+        back: "**1 hour 45 minutes (105 min)** · Choose **1 of 4** unseen prompts on **2 studied works** · Strictly **closed book** · **25 marks** (A5, B1 5, B2 5, C5, D5) · **SL 35% / HL 25%**.",
         level: "SL",
       },
       {
@@ -577,8 +579,8 @@ Swap tired Band 3 verbs immediately:
         level: "SL",
       },
       {
-        front: "Why are Criteria A and B doubled (10 marks each) on Paper 2?",
-        back: "Together they represent **66.7% (20/30)** of Paper 2, rewarding deep whole-work understanding, comparative insight (Crit A), and comparative craft evaluation across two works (Crit B).",
+        front: "Why is Criterion B split into B1 and B2 (5 marks each) on Paper 2?",
+        back: "Together they represent **40% (10/25)** of Paper 2: B1 rewards analysis and evaluation of authorial choices, while B2 rewards comparative analysis of craft across the two works, alongside whole-work understanding (Crit A).",
         level: "SL",
       },
       {
@@ -590,7 +592,7 @@ Swap tired Band 3 verbs immediately:
     mustKnow: [
       "**SL Paper 1:** 1h 15m (75m), 1 of 2 unseen passages (different forms), 20 marks (A5/B5/C5/D5), 35% of grade.",
       "**HL Paper 1:** 2h 15m (135m), BOTH unseen passages (two different forms), 40 marks (2 × 20), 35% of grade — enforce the **65 + 65 + 5 min** hard-stop budget.",
-      "**Paper 2 (SL & HL):** 1h 45m (105m), 1 of 4 unseen prompts on 2 studied works, **closed book**, 30 marks (A10/B10/C5/D5), **SL 35% / HL 25%**.",
+      "**Paper 2 (SL & HL):** 1h 45m (105m), 1 of 4 unseen prompts on 2 studied works, **closed book**, 25 marks (A5/B1 5/B2 5/C5/D5), **SL 35% / HL 25%**.",
       "**Non-Overlap Rule:** Never reuse any work from your Individual Oral (2 works) or HL Essay [HL] (1 work) in Paper 2.",
       "**15-Minute Planning Rule:** Spend the first 15 minutes of every Paper 1 essay and Paper 2 essay mapping a conceptual outline before writing a single body paragraph.",
       "**No Chronological Walkthroughs (Paper 1):** Organise around 3–4 conceptual movements that cross-reference the whole passage.",
@@ -726,14 +728,14 @@ Swap tired Band 3 verbs immediately:
       },
       {
         name: "Paper 2 Assessment Blueprint (SL & HL)",
-        formula: "105 min · 1 of 4 prompts · 2 works (closed book) · 30 marks (A10 + B10 + C5 + D5)",
-        note: "Weighting: 35% at SL, 25% at HL. Criteria A + B = 66.7% of total.",
+        formula: "105 min · 1 of 4 prompts · 2 works (closed book) · 25 marks (A5 + B1 5 + B2 5 + C5 + D5)",
+        note: "Weighting: 35% at SL, 25% at HL. Criteria B1 + B2 = 40% of total.",
         level: "SL",
       },
       {
         name: "Non-Overlap Eligible Works Formula",
         formula: "Eligible_P2 = Total_Studied − 2 (IO) − 1 (HL Essay, HL only)",
-        note: "SL min 9 studied → ≥7 eligible; HL min 13 studied → ≥10 eligible.",
+        note: "SL min 7 studied → ≥5 eligible; HL min 10 studied → ≥7 eligible.",
         level: "SL",
       },
       {

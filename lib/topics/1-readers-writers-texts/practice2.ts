@@ -443,23 +443,23 @@ export const morePapers: Paper[] = [
         commandTerm: "Evaluate",
         guideRef: "learner-portfolio-craft",
         question:
-          "A teacher proposes an **HL** DP1–DP2 reading list containing 12 texts total: 3 works in translation and 9 works originally in English. Identify **two** syllabus shortfalls in this list under FA 2021 regulations and state how the 4 **free-choice** slots fit into a compliant HL syllabus (2 marks).",
+          "A teacher proposes an **HL** DP1–DP2 reading list containing 9 texts total: 2 works in translation and 7 works originally in English. Identify **two** syllabus shortfalls in this list under the current regulations (exams from May 2026) and state how the 3 **free-choice** slots fit into a compliant HL syllabus (2 marks).",
         modelAnswer:
-          "First, the list falls short of both the **13-work** minimum total and the **4-work** minimum for works in translation required at Higher Level (it only meets the ≥5 original English floor). Adding at least one more translated work fixes both breaches, leaving **4 free-choice** allocations (beyond the mandatory ≥4 translated and ≥5 original English core) that the school may assign freely across either category to reach thirteen or more texts.",
+          "First, the list falls short of both the **10-work** minimum total and the **3-work** minimum for works in translation required at Higher Level (it only meets the ≥4 original English floor). Adding at least one more translated work fixes both breaches, leaving **3 free-choice** allocations (beyond the mandatory ≥3 translated and ≥4 original English core) that the school may assign freely across either category to reach ten or more texts.",
         markScheme: [
           {
-            point: "Identifies both HL shortfalls: total is below the mandatory 13 works AND translated texts fall below the mandatory minimum of 4.",
-            keywords: ["13", "thirteen", "4", "short", "minimum", "breach"],
+            point: "Identifies both HL shortfalls: total is below the mandatory 10 works AND translated texts fall below the mandatory minimum of 3.",
+            keywords: ["10", "ten works", "3", "short", "minimum", "breach"],
           },
           {
-            point: "Explains how the 4 free-choice slots sit on top of the ≥4 translated + ≥5 original English core to reach ≥13 works.",
-            keywords: ["5", "five", "core", "assign", "category", "mandatory"],
+            point: "Explains how the 3 free-choice slots sit on top of the ≥3 translated + ≥4 original English core to reach ≥10 works.",
+            keywords: ["4", "four", "core", "assign", "category", "mandatory"],
           },
         ],
-        commonError: "Catching the 12-vs-13 total shortfall while overlooking that 3 translated works also breaches the HL minimum of 4 works in translation.",
+        commonError: "Catching the 9-vs-10 total shortfall while overlooking that 2 translated works also breaches the HL minimum of 3 works in translation.",
         hints: [
-          "Check all three HL syllabus floors: minimum total (13), minimum translated (4), and minimum originally in English (5).",
-          "Check what remains after subtracting 4 translated + 5 English from 13.",
+          "Check all three HL syllabus floors: minimum total (10), minimum translated (3), and minimum originally in English (4).",
+          "Check what remains after subtracting 3 translated + 4 English from 10.",
         ],
       },
       {
@@ -645,7 +645,7 @@ export const morePapers: Paper[] = [
         question:
           "Explain how logging a **Closed-Book Paper 2 Memory Bank** and a **Cross-Text Matrix** inside your Learner Portfolio directly prepares you for all five criteria of the **May 2026 IB Paper 2** comparative essay (4 marks).",
         modelAnswer:
-          "Because Paper 2 is strictly **closed book** (1h 45m, comparing two non-overlapping studied works for **25 marks** across five equal 5-mark criteria: **A, B1, B2, C, and D**), memorising 8–10 ultra-short **micro-quotations (3–8 words)** plus 3–4 pivotal structural turning points per reserve text supplies crisp, accurate evidence for Criterion A (Knowledge & Interpretation) and Criterion B1 (Analysis & Evaluation) without misquoting long blocks. Meanwhile, building a Cross-Text Matrix of **Conceptual Friction Notes** across 3–4 formally diverse reserve works trains you to evaluate *productive contrast* — directly elevating dedicated **Criterion B2 (Comparison & Contrast, 5 marks)** rather than stapling two separate essays together. Finally, rehearsing integrated conceptual comparisons sharpens essay cohesion and precise academic register across Criteria C and D.",
+          "Because Paper 2 is strictly **closed book** (1h 45m, comparing two non-overlapping studied works for **25 marks** across five equal 5-mark criteria: **A, B1, B2, C, and D**), memorising 8–10 ultra-short **micro-quotations (3–8 words)** plus 3–4 pivotal structural turning points per reserve text supplies crisp, accurate evidence for Criterion A (Knowledge & Interpretation) and Criterion B1 (Analysis & Evaluation) without misquoting long blocks. Meanwhile, building a Cross-Text Matrix of **Conceptual Friction Notes** across 3–4 formally diverse reserve works trains you to evaluate *productive contrast* — directly elevating dedicated **Criterion B2 (Comparative Analysis, 5 marks)** rather than stapling two separate essays together. Finally, rehearsing integrated conceptual comparisons sharpens essay cohesion and precise academic register across Criteria C and D.",
         markScheme: [
           {
             point: "Accurately identifies May 2026 Paper 2 architecture: closed book, 25 marks total across five 5-mark criteria (A, B1, B2, C, D).",
@@ -656,7 +656,7 @@ export const morePapers: Paper[] = [
             keywords: ["micro-quotation", "3–8", "turning point", "accurate", "misquot", "structural"],
           },
           {
-            point: "Explains how Cross-Text Matrix / Conceptual Friction Notes target dedicated Criterion B2 (Comparison & Contrast) via productive contrast across 3–4 reserve works.",
+            point: "Explains how Cross-Text Matrix / Conceptual Friction Notes target dedicated Criterion B2 (Comparative Analysis) via productive contrast across 3–4 reserve works.",
             keywords: ["friction", "productive contrast", "comparison", "reserve", "diverse", "stapling"],
           },
           {
@@ -742,7 +742,7 @@ export const morePapers: Paper[] = [
         question:
           "Read this original unseen lyric poem:\n\n> *I copy Grandfather's harbour log in fresh black ink,*\n> *faithful to every tide-mark, wind-shift, berth, and gale;*\n> *where seawater has bleached whole sentences to white,*\n> *I leave the vellum blank instead of guessing names.*\n> *My cousin calls those empty lines a coward's thrift —*\n> *perhaps; or else the only page where salt still speaks.*\n\nWrite a conceptually organised AoE 1 evaluation examining how the poet weaves **diction, tonal modulation, Wolfgang Iser's textual gaps, and productive ambiguity** to explore fidelity and historical silence (6 marks).",
         modelAnswer:
-          "In this meditative lyric, the poet stages an ethical debate over how the living preserve damaged inheritance, moving from disciplined archival devotion to a quietly luminous defence of silence. Opening with tactile contrast between “fresh black ink” and weathered sea-bleached paper, the speaker projects a **reverent, scrupulous** voice underscored by the brisk maritime inventory (“tide-mark, wind-shift, berth, and gale”). Choosing “vellum blank” wherever “seawater has bleached” away the record enacts Wolfgang Iser's **textual gaps** literally on the page: refusing to fabricate missing “names” treats omission not as neglect, but as disciplined honesty toward determinate historical limits.\n\nA sharp tonal pivot arrives in line five via the intrusive counter-voice of the “cousin”, whose caustic charge — “coward's thrift” — challenges restraint as emotional withholding or stingy evasion. Rather than dismissing that counter-reading defensively, the speaker absorbs it through a single restrained concessive word (“perhaps;”) before the semicolon opens into arresting poetic synthesis: calling the empty space “the only page where salt still speaks”. Personifying corrosive “salt” as an enduring voice preserves Band 5 **productive ambiguity**: blankness hovers simultaneously between painful erasure that no translator can recover and an authentic monument allowing lived environmental history to testify unedited.",
+          "In this meditative lyric, the poet stages an ethical debate over how the living preserve damaged inheritance, moving from disciplined archival devotion to a quietly luminous defence of silence. Opening with tactile contrast between “fresh black ink” and weathered sea-bleached paper, the speaker projects a **reverent, scrupulous** voice underscored by the brisk maritime inventory (“tide-mark, wind-shift, berth, and gale”). Choosing “vellum blank” wherever “seawater has bleached” away the record enacts Wolfgang Iser's **textual gaps** literally on the page: refusing to fabricate missing “names” treats omission not as neglect, but as disciplined honesty toward determinate historical limits.\n\nA sharp tonal pivot arrives in line five via the intrusive counter-voice of the “cousin”, whose caustic charge — “coward's thrift” — challenges restraint as emotional withholding or stingy evasion. Rather than dismissing that counter-reading defensively, the speaker absorbs it through a single restrained concessive word (“perhaps;”) before the semicolon opens into arresting poetic synthesis: calling the empty space “the only page where salt still speaks”. Personifying corrosive “salt” as an enduring voice preserves Band 5 **productive ambiguity**: blankness hovers simultaneously between painful erasure that no copyist can recover and an authentic monument allowing lived environmental history to testify unedited.",
         markScheme: [
           {
             point: "Analyses opening archival diction and maritime inventory ('fresh black ink', 'tide-mark, wind-shift, berth, and gale') establishing a reverent, scrupulous voice.",

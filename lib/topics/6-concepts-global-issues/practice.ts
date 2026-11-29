@@ -185,9 +185,9 @@ export const practice: TopicPractice = {
       ],
       answerIndex: 3,
       explanation:
-        "The Individual Oral is marked out of 40 marks, with all four criteria carrying an equal 10 marks each (A10, B10, C10, D10). Note that 20 marks (5/5/5/5) is Paper 1 SL / HL Essay, and 30 marks (10/10/5/5) is Paper 2.",
+        "The Individual Oral is marked out of 40 marks, with all four criteria carrying an equal 10 marks each (A10, B10, C10, D10). Note that 20 marks (5/5/5/5) is Paper 1 SL / HL Essay, and 25 marks (A5/B1 5/B2 5/C5/D5) is May 2026 Paper 2.",
       hints: [
-        "Do not confuse the IO mark split with Paper 2 (30 marks: 10/10/5/5) or the HL Essay (20 marks: 5/5/5/5).",
+        "Do not confuse the IO mark split with May 2026 Paper 2 (25 marks: A5/B1 5/B2 5/C5/D5) or the HL Essay (20 marks: 5/5/5/5).",
         "In the Individual Oral, all four criteria carry identical weight out of 40.",
       ],
     },
@@ -992,25 +992,25 @@ export const practice: TopicPractice = {
           commandTerm: "Calculate",
           guideRef: "pairing-english-translated-works",
           question:
-            "An SL student studies the minimum **9 works** (including 3 translated works). After committing 1 English work and 1 translated work to their Individual Oral, how many distinct remaining works are eligible for Paper 2 under the non-overlap rule?",
-          answer: { type: "number", value: 7, display: "7 works" },
+            "An SL student studies the minimum **7 works** (including 2 translated works). After committing 1 English work and 1 translated work to their Individual Oral, how many distinct remaining works are eligible for Paper 2 under the non-overlap rule?",
+          answer: { type: "number", value: 5, display: "5 works" },
           traps: [
             {
-              spec: { type: "number", value: 9 },
+              spec: { type: "number", value: 7 },
               feedback: "Works used in the Individual Oral CANNOT be reused in Paper 2 under the non-overlap rule.",
             },
             {
-              spec: { type: "number", value: 6 },
-              feedback: "SL students do NOT write an HL Essay, so only 2 works (the IO pair) are removed from 9, leaving 7.",
+              spec: { type: "number", value: 4 },
+              feedback: "SL students do NOT write an HL Essay, so only 2 works (the IO pair) are removed from 7, leaving 5.",
             },
           ],
           solution: [
-            "SL minimum works studied = 9; Individual Oral uses 2 works (1 English + 1 translated); SL has no HL Essay.",
-            "Eligible Paper 2 reserve works = 9 − 2 = **7 works**.",
+            "SL minimum works studied = 7; Individual Oral uses 2 works (1 English + 1 translated); SL has no HL Essay.",
+            "Eligible Paper 2 reserve works = 7 − 2 = **5 works**.",
           ],
           hints: [
             "Check how many works the Individual Oral uses and remember SL has no HL Essay.",
-            "Subtract the IO works from the SL minimum of 9.",
+            "Subtract the IO works from the SL minimum of 7.",
           ],
         },
         {
@@ -1084,7 +1084,7 @@ export const practice: TopicPractice = {
           question:
             "Contrast the assessment requirements of the **Individual Oral** with **Paper 2** across four specific dimensions: text access, work selection, comparative structure, and mark distribution.",
           modelAnswer:
-            "First, text access: the Individual Oral permits two clean unmarked ≤40-line extracts plus a maximum 10-bullet outline, whereas Paper 2 is completely closed-book with zero texts or notes. Second, work selection: the IO strictly requires pairing one original English work with one translated work, whereas Paper 2 allows any two remaining non-overlapping studied works (English or translated). Third, structure: Paper 2 explicitly rewards integrated comparative synthesis throughout every body section, whereas the IO assesses balanced work-by-work presentation framed by concise intro and synthesis without demanding constant back-and-forth alternation. Fourth, marks: the IO is worth 40 marks evenly split (A10/B10/C10/D10), whereas Paper 2 is worth 30 marks weighted more heavily toward content and craft (A10/B10/C5/D5).",
+            "First, text access: the Individual Oral permits two clean unmarked ≤40-line extracts plus a maximum 10-bullet outline, whereas Paper 2 is completely closed-book with zero texts or notes. Second, work selection: the IO strictly requires pairing one original English work with one translated work, whereas Paper 2 allows any two remaining non-overlapping studied works (English or translated). Third, structure: Paper 2 explicitly rewards integrated comparative synthesis throughout every body section, whereas the IO assesses balanced work-by-work presentation framed by concise intro and synthesis without demanding constant back-and-forth alternation. Fourth, marks: the IO is worth 40 marks evenly split (A10/B10/C10/D10), whereas May 2026 Paper 2 is worth 25 marks across five 5-mark criteria (A5/B1 5/B2 5/C5/D5).",
           markScheme: [
             {
               point: "Contrasts text access: IO clean ≤40-line extracts + ≤10-bullet outline vs Paper 2 strictly closed-book.",
@@ -1099,13 +1099,13 @@ export const practice: TopicPractice = {
               keywords: ["integrated", "work-by-work", "alternation", "synthesis"],
             },
             {
-              point: "Contrasts exact mark allocations: IO 40 marks (A10/B10/C10/D10) vs Paper 2 30 marks (A10/B10/C5/D5).",
-              keywords: ["40 marks", "30 marks", "a10/b10/c10/d10", "a10/b10/c5/d5"],
+              point: "Contrasts exact mark allocations: IO 40 marks (A10/B10/C10/D10) vs May 2026 Paper 2 25 marks (A5/B1 5/B2 5/C5/D5).",
+              keywords: ["40 marks", "25 marks", "a10/b10/c10/d10", "a5/b1 5/b2 5/c5/d5"],
             },
           ],
           hints: [
             "Cover all four named dimensions systematically: access, pairing, structure, and exact mark splits.",
-            "Remember the exact Paper 2 split (A10, B10, C5, D5 = 30) versus IO (A10, B10, C10, D10 = 40).",
+            "Remember the exact May 2026 Paper 2 split (A5, B1 5, B2 5, C5, D5 = 25) versus IO (A10, B10, C10, D10 = 40).",
           ],
         },
         {
@@ -1287,7 +1287,7 @@ export const practice: TopicPractice = {
           question:
             "An **HL** student has studied 13 works across DP1–DP2 (9 original English, 4 translated) spanning poetry, drama, prose fiction, and literary non-fiction. Construct a risk-proof **Non-Overlap Course Map** allocating works cleanly across the **Individual Oral**, **HL Essay [HL]**, and **Paper 2 Reserve**, justifying why keeping at least 3–4 varied works in the Paper 2 pool protects against unpredictable exam prompts.",
           modelAnswer:
-            "Bucket 1 — Individual Oral (2 works locked): allocate 1 original English work and 1 translated work that illuminate a razor-sharp transnational Global Issue through dense ≤40-line extracts (leaving 8 English + 3 translated = 11 works). Bucket 2 — HL Essay [HL] (1 distinct work locked): allocate 1 separate studied work — either English or translated — that rewards sustained 1,200–1,500 word single-text conceptual inquiry (leaving 10 untouched works). Bucket 3 — Paper 2 Reserve (select a core preparation pool of 3–4 contrasting works from the remaining 10, spanning different literary forms, eras, and thematic tensions such as power, memory, and domestic conflict). Keeping 3–4 varied non-overlapping works sharply prepared for Paper 2 ensures that whichever 1 of the 4 unseen closed-book exam prompts appears, the candidate can immediately choose an organic, high-contrast pair without shoehorning an ill-fitting text or ever risking a non-overlap breach.",
+            "Bucket 1 — Individual Oral (2 works locked): allocate 1 original English work and 1 translated work that illuminate a razor-sharp transnational Global Issue through dense ≤40-line extracts (leaving 8 English + 3 translated = 11 works). Bucket 2 — HL Essay [HL] (1 distinct work locked): allocate 1 separate studied work — either English or translated — that rewards sustained 1,200–1,500 word single-text conceptual inquiry (leaving 10 untouched works). Bucket 3 — Paper 2 Reserve (select a core preparation pool of 3–4 contrasting works from the remaining 10, spanning different literary forms, eras, and thematic tensions such as power, memory, and domestic conflict). Keeping 3–4 varied non-overlapping works sharply prepared for Paper 2 ensures that whichever of the 4 unseen closed-book exam prompts they choose, the candidate can immediately choose an organic, high-contrast pair without shoehorning an ill-fitting text or ever risking a non-overlap breach.",
           markScheme: [
             {
               point: "Allocates exactly 2 works (1 English + 1 translated) to the Individual Oral cleanly.",
@@ -1350,7 +1350,7 @@ export const practice: TopicPractice = {
           question:
             "Analyse how treating a **translated work** thoughtfully — rather than as transparent original English — strengthens Criteria A and B in the Individual Oral, using an illustrative example (stamped `[Example text — not a set text]`) or transferable craft strategy.",
           modelAnswer:
-            "Treating a work in translation as an interpretive bridge rather than transparent English immediately lifts Criterion A (cultural understanding) and Criterion B (precision on language choices). For instance, in Franz Kafka's *The Metamorphosis* `[Example text — not a set text]`, the German noun *Ungeziefer* carries connotations of an unclean sacrificial creature rather than merely a biological 'beetle'; noting how a translator's choice of 'monstrous vermin' intensifies moral disgust sharpens analysis of dehumanisation. More broadly, candidates should attend to retained untranslated idioms, formal versus familiar pronouns, honorifics, and cultural rhythms — while keeping major focus on structural, metaphorical, and dramatic craft that survives cleanly across editions.",
+            "Treating a work in translation as an interpretive bridge rather than transparent English immediately lifts Criterion A (cultural understanding) and Criterion B (precision on language choices). For instance, in Franz Kafka's *The Metamorphosis* `[Example text — not a set text]`, the German noun *Ungeziefer* carries connotations of an unclean animal unfit for sacrifice rather than merely a biological 'beetle'; noting how a translator's choice of 'monstrous vermin' intensifies moral disgust sharpens analysis of dehumanisation. More broadly, candidates should attend to retained untranslated idioms, formal versus familiar pronouns, honorifics, and cultural rhythms — while keeping major focus on structural, metaphorical, and dramatic craft that survives cleanly across editions.",
           markScheme: [
             {
               point: "Explains translation as an interpretive act rather than transparent English.",

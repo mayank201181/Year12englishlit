@@ -657,7 +657,7 @@ export const morePapers: Paper[] = [
         question:
           "Audit this **HL** student's DP2 assessment plan built from 13 studied works (9 original English, 4 translated):\n- **Individual Oral:** English Novel A + English Drama B.\n- **HL Essay [HL] (1,400 words):** Translated Play C.\n- **May 2026 Paper 2:** Translated Play C + English Poetry Collection D (budgeted as \"a 30-mark essay worth 25%\").\n\nIdentify ALL THREE syllabus errors in this plan and state the exact valid repair for each, including the accurate **May 2026 Paper 2** mark architecture (4 marks).",
         modelAnswer:
-          "First, pairing English Novel A with English Drama B breaks the mandatory Individual Oral pairing rule requiring one work originally written in English plus one work in translation; the student must swap one of those English works for an unused translated text. Second, reusing Translated Play C in both the HL Essay and Paper 2 directly breaches the strict IB non-overlap rule prohibiting any HL Essay or Individual Oral work from reappearing in Paper 2; the student must replace Play C in Paper 2 with a distinct unused work from their remaining 10 eligible HL texts. Third, describing May 2026 Paper 2 as a 30-mark exam is outdated and inaccurate: under the May 2026 rubric, Paper 2 totals 25 marks across five equally weighted 5-mark criteria — A (Knowledge, understanding and interpretation), B1 (Analysis and evaluation), B2 (Comparison and contrast), C (Focus and organisation), and D (Language) — representing 25% of the final HL grade. Keeping clear non-overlapping pools across all four HL components protects both compliance and comparative depth.",
+          "First, pairing English Novel A with English Drama B breaks the mandatory Individual Oral pairing rule requiring one work originally written in English plus one work in translation; the student must swap one of those English works for an unused translated text. Second, reusing Translated Play C in both the HL Essay and Paper 2 directly breaches the strict IB non-overlap rule prohibiting any HL Essay or Individual Oral work from reappearing in Paper 2; the student must replace Play C in Paper 2 with a distinct unused work from their remaining 10 eligible HL texts. Third, describing May 2026 Paper 2 as a 30-mark exam is outdated and inaccurate: under the May 2026 rubric, Paper 2 totals 25 marks across five equally weighted 5-mark criteria — A (Knowledge, understanding and interpretation), B1 (Analysis and evaluation), B2 (Comparative analysis), C (Focus and organisation), and D (Language) — representing 25% of the final HL grade. Keeping clear non-overlapping pools across all four HL components protects both compliance and comparative depth.",
         markScheme: [
           {
             point: "Identifies Error 1 (IO pairing breach: two original English works) and prescribes swapping one for an unused translated work.",
@@ -672,15 +672,15 @@ export const morePapers: Paper[] = [
             keywords: ["25 marks", "outdated", "five", "equally weighted"],
           },
           {
-            point: "Names the five May 2026 Paper 2 criteria accurately (A, B1 Analysis & Evaluation, B2 Comparison & Contrast, C, D — 5 marks each).",
-            keywords: ["b1", "b2", "comparison and contrast", "analysis and evaluation"],
+            point: "Names the five May 2026 Paper 2 criteria accurately (A, B1 Analysis & Evaluation, B2 Comparative Analysis, C, D — 5 marks each).",
+            keywords: ["b1", "b2", "comparative analysis", "analysis and evaluation"],
           },
         ],
         commonError:
           "Spotting the non-overlap violation on Play C while missing either the English+English Individual Oral pairing violation OR accepting the outdated 30-mark Paper 2 rubric without correcting it to 25 marks (A5/B1:5/B2:5/C5/D5).",
         hints: [
           "Check EVERY line of the student's plan against official IB rules: IO language pairing, HL non-overlap across components, and May 2026 Paper 2 marks.",
-          "Remember May 2026 Paper 2 splits Criterion B into B1 (Analysis & Evaluation = 5) and B2 (Comparison & Contrast = 5), totalling 25 marks.",
+          "Remember May 2026 Paper 2 splits Criterion B into B1 (Analysis & Evaluation = 5) and B2 (Comparative Analysis = 5), totalling 25 marks.",
         ],
       },
       {

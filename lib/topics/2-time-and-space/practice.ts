@@ -36,25 +36,29 @@ export const practice: TopicPractice = {
         "State the **minimum** number of works in translation that an IB English A: Literature **Standard Level (SL)** candidate must study across the course.",
       answer: {
         type: "number",
-        value: 3,
-        display: "3",
+        value: 2,
+        display: "2",
       },
       traps: [
         {
           spec: { type: "number", value: 4 },
-          feedback: "4 is the minimum number of works in translation at HL (or the minimum original English works at SL). At SL, the translated-work minimum is 3.",
+          feedback: "4 is not an SL translated-work minimum (it is the HL minimum for works originally in English). At SL, the translated-work minimum is 2.",
+        },
+        {
+          spec: { type: "number", value: 3 },
+          feedback: "3 is the minimum number of works in translation at HL (or the minimum original English works at SL). At SL, the translated-work minimum is 2.",
         },
         {
           spec: { type: "number", value: 1 },
-          feedback: "1 translated work is used in the Individual Oral, but the full SL course requires at least 3 works in translation.",
+          feedback: "1 translated work is used in the Individual Oral, but the full SL course requires at least 2 works in translation.",
         },
       ],
       solution: [
-        "Under IB Diploma English A: Literature (FA2021), an SL course requires a minimum of 9 works in total.",
-        "Those 9 works comprise at least 4 originally written in English (PRL), at least **3 works in translation (PRL)**, and 2 free-choice works.",
+        "Under IB Diploma English A: Literature (minimums revised for exams from May 2026), an SL course requires a minimum of 7 works in total.",
+        "At least 5 of those 7 works come from the PRL — at least 3 originally written in English and at least **2 works in translation** — plus 2 free-choice works.",
       ],
       hints: [
-        "Remember the SL 9-work split: 4 original English + ? translated + 2 free choice.",
+        "Remember the SL 7-work split: ≥3 original English (PRL) + ? translated (PRL) + 2 free choice.",
       ],
     },
     {
@@ -143,30 +147,30 @@ export const practice: TopicPractice = {
       commandTerm: "Calculate",
       guideRef: "works-in-translation",
       question:
-        "An **HL** student studies the exact IB minimum of **13 works**, including **4 works in translation**. They choose **1 translated work** for the Individual Oral and **1 different translated work** for the HL Essay. Under the non-overlap rule, how many translated works remain eligible for **Paper 2**?",
+        "An **HL** student studies the exact IB minimum of **10 works**, including **3 works in translation**. They choose **1 translated work** for the Individual Oral and **1 different translated work** for the HL Essay. Under the non-overlap rule, how many translated works remain eligible for **Paper 2**?",
       answer: {
         type: "number",
-        value: 2,
-        display: "2",
+        value: 1,
+        display: "1",
       },
       traps: [
         {
-          spec: { type: "number", value: 3 },
-          feedback: "Check BOTH non-overlap deductions: 1 translated work is locked into the IO AND 1 separate translated work is locked into the HL Essay (4 − 2 = 2).",
+          spec: { type: "number", value: 2 },
+          feedback: "Check BOTH non-overlap deductions: 1 translated work is locked into the IO AND 1 separate translated work is locked into the HL Essay (3 − 2 = 1).",
         },
         {
-          spec: { type: "number", value: 4 },
+          spec: { type: "number", value: 3 },
           feedback: "Under the IB non-overlap rule, works used in the IO or HL Essay cannot be reused in Paper 2.",
         },
       ],
       solution: [
-        "Total translated works studied = 4.",
-        "Subtract 1 translated work reserved for the Individual Oral and 1 distinct translated work reserved for the HL Essay: 4 − 1 − 1 = **2**.",
-        "Therefore, 2 translated works remain eligible for Paper 2.",
+        "Total translated works studied = 3.",
+        "Subtract 1 translated work reserved for the Individual Oral and 1 distinct translated work reserved for the HL Essay: 3 − 1 − 1 = **1**.",
+        "Therefore, 1 translated work remains eligible for Paper 2.",
       ],
       hints: [
         "Remember the strict IB non-overlap rule across IO, HL Essay, and Paper 2.",
-        "Start with 4 translated works and subtract every translated work already committed to coursework.",
+        "Start with 3 translated works and subtract every translated work already committed to coursework.",
       ],
     },
     {
@@ -376,7 +380,7 @@ export const practice: TopicPractice = {
             "Each unmarked extract brought into the Individual Oral (one from the original English work and one from the translated work) must not exceed **40 lines**.",
           ],
           hints: [
-            "Recall the Learner Portfolio logging rule for Individual Oral extract selection.",
+            "Recall the official IB length limit for each Individual Oral extract.",
           ],
         },
         {
@@ -876,7 +880,7 @@ export const practice: TopicPractice = {
           question:
             "“Every literary translation is simultaneously a bridge across cultures and an act of creative betrayal.”\n\nDiscuss this statement with reference to Venuti's spectrum (domestication vs foreignisation), register/idiom shifts, paratext, and disciplined IB analytical practice. (You may cite illustrative works tagged `[Example text — not a set text]` or imagined linguistic examples.)",
           modelAnswer:
-            "The claim captures the central paradox of reading works in translation: without translators, global literature remains locked behind linguistic frontiers, yet crossing those frontiers inevitably transforms texture, register, and cultural resonance. On the side of 'bridge', translation enables genuine cross-cultural dialogue—the exact principle underpinning the IB requirement of at least three translated works at SL, four at HL, and a translated partner inside every Individual Oral. Yet the accusation of 'betrayal' arises because languages carve up social worlds differently. Formal and intimate pronoun systems (such as French *vous/tu*) or status-coded kinship titles rarely map onto modern English 'you', flattening social nuance; similarly, verse translators cannot reproduce rhyme, syllabic metre, and lexical density simultaneously. Lawrence Venuti's spectrum clarifies how translators negotiate this unavoidable friction. Domestication prioritises smooth, idiomatic English—bridging immediate comprehension and dramatic speakability, yet risking cultural erasure when local proverbs vanish into familiar Anglophone clichés. Conversely, foreignisation retains culturally anchored terms and distinctive cadence—as when modern translators of Albert Camus's *L'Étranger* [Example text — not a set text] keep intimate 'Maman' rather than formal 'Mother' to prevent misreading emotional detachment—though extreme opacity can alienate readers. Calling every adaptation 'betrayal', however, assumes an impossible ideal of transparent equivalence; translation is more accurately understood as interpretive mediation. For IB candidates, disciplined practice means consulting paratext (prefaces, footnotes, glossaries) to understand edition choices, refusing to speculate blindly about an unread source language, and evaluating how the visible English craft shapes meaning.",
+            "The claim captures the central paradox of reading works in translation: without translators, global literature remains locked behind linguistic frontiers, yet crossing those frontiers inevitably transforms texture, register, and cultural resonance. On the side of 'bridge', translation enables genuine cross-cultural dialogue—the exact principle underpinning the IB requirement of at least two translated works at SL, three at HL, and a translated partner inside every Individual Oral. Yet the accusation of 'betrayal' arises because languages carve up social worlds differently. Formal and intimate pronoun systems (such as French *vous/tu*) or status-coded kinship titles rarely map onto modern English 'you', flattening social nuance; similarly, verse translators cannot reproduce rhyme, syllabic metre, and lexical density simultaneously. Lawrence Venuti's spectrum clarifies how translators negotiate this unavoidable friction. Domestication prioritises smooth, idiomatic English—bridging immediate comprehension and dramatic speakability, yet risking cultural erasure when local proverbs vanish into familiar Anglophone clichés. Conversely, foreignisation retains culturally anchored terms and distinctive cadence—as when Matthew Ward's 1988 translation of Albert Camus's *L'Étranger* [Example text — not a set text] keeps intimate 'Maman' rather than formal 'Mother' to prevent misreading emotional detachment—though extreme opacity can alienate readers. Calling every adaptation 'betrayal', however, assumes an impossible ideal of transparent equivalence; translation is more accurately understood as interpretive mediation. For IB candidates, disciplined practice means consulting paratext (prefaces, footnotes, glossaries) to understand edition choices, refusing to speculate blindly about an unread source language, and evaluating how the visible English craft shapes meaning.",
           markScheme: [
             {
               point: "Engages both halves of the proposition (cross-cultural bridge AND inevitable transformation/trade-off).",
@@ -988,7 +992,7 @@ export const practice: TopicPractice = {
             "Identify the critical pitfall of scolding an eighteenth-century literary work purely for failing to reflect twenty-first-century ethical norms, while ignoring its own narrative irony and historical horizon.",
           answer: {
             type: "text",
-            accept: ["presentism", "anachronism", "anachronistic moralising", "anachronistic moralizing"],
+            accept: ["presentism", "anachronistic moralising", "anachronistic moralizing"],
             display: "presentism",
           },
           traps: [
@@ -1015,20 +1019,24 @@ export const practice: TopicPractice = {
             "State the **minimum** number of **total** studied works required in an IB English A: Literature **SL** course (comprising original English, translated, and free-choice works).",
           answer: {
             type: "number",
-            value: 9,
-            display: "9 works",
+            value: 7,
+            display: "7 works",
           },
           traps: [
             {
               spec: { type: "number", value: 13 },
-              feedback: "13 is the minimum total works at Higher Level (HL); Standard Level (SL) requires a minimum of 9 works.",
+              feedback: "13 was the old pre-2026 HL total (the HL minimum is now 10); Standard Level (SL) requires a minimum of 7 works.",
+            },
+            {
+              spec: { type: "number", value: 9 },
+              feedback: "9 was the pre-2026 SL minimum; for exams from May 2026, Standard Level (SL) requires a minimum of 7 works.",
             },
           ],
           solution: [
-            "IB English A: Literature **SL** requires a minimum of **9 works** (≥4 English PRL + ≥3 translated PRL + 2 free choice).",
+            "IB English A: Literature **SL** requires a minimum of **7 works** (≥5 PRL, comprising ≥3 English + ≥2 translated, plus 2 free choice).",
           ],
           hints: [
-            "Add the SL minima: 4 English + 3 translated + 2 free choice.",
+            "Add the SL minima: 3 English + 2 translated + 2 free choice.",
           ],
         },
         {
@@ -1039,7 +1047,7 @@ export const practice: TopicPractice = {
           commandTerm: "State",
           guideRef: "works-in-translation",
           question:
-            "At **Higher Level (HL)**, across how many distinct **literary forms** (out of Poetry, Drama, Prose Fiction, Prose Non-Fiction) must the 13+ studied works be distributed?",
+            "At **Higher Level (HL)**, across how many distinct **literary forms** (out of Poetry, Drama, Prose Fiction, Prose Non-Fiction) must the 10+ studied works be distributed?",
           answer: {
             type: "number",
             value: 4,
@@ -1666,7 +1674,7 @@ export const practice: TopicPractice = {
         "In a translated tragedy, an edition's footnote notes that a courtier shifts abruptly from an honorific plural address to an abrupt familiar pronoun right before drawing a dagger—a pivot invisible in modern English 'you'. What two-word translation phenomenon is illustrated?",
       answer: {
         type: "text",
-        accept: ["register loss", "register flattening", "register shift", "pronoun flattening", "pronoun loss"],
+        accept: ["register loss", "register flattening", "pronoun flattening", "pronoun loss"],
         display: "register loss",
       },
       traps: [

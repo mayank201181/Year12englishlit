@@ -113,7 +113,7 @@ export const mcqPapers: Paper[] = [
           "The forced German ending vividly illustrates how powerfully a contemporary **horizon of expectations** operates in reception: when a work's dramatic choices confront prevailing gender and family norms head-on, audiences and institutions may resist or attempt to domesticate its provocation.",
         hints: [
           "Remember that Ibsen wrote the alternative ending reluctantly under theatrical pressure, not from private regret.",
-          "Connect the theatre boycott to Jauss's idea of challenging an audience's prevailing moral assumptions.",
+          "Connect the lead actress's refusal to perform the original ending to Jauss's idea of challenging an audience's prevailing moral assumptions.",
         ],
       },
       {
@@ -460,19 +460,19 @@ export const mcqPapers: Paper[] = [
         level: "SL",
         guideRef: "works-in-translation",
         question:
-          "Under the official IB Diploma English A: Literature (First Assessment 2021) syllabus, what is the **minimum** number of works in translation a **Standard Level (SL)** student must study across the 9-work minimum course?",
+          "Under the official IB Diploma English A: Literature syllabus (minimums revised for exams from May 2026), what is the **minimum** number of works in translation a **Standard Level (SL)** student must study across the 7-work minimum course?",
         options: [
           "1 work in translation, reserved exclusively for the Individual Oral.",
-          "2 works in translation, paired with 7 works originally in English.",
-          "4 works in translation, matching the Higher Level literature requirement.",
-          "3 works in translation from the Prescribed Reading List (PRL).",
+          "3 works in translation, paired with 4 works originally in English.",
+          "4 works in translation, matching the Higher Level original-English requirement.",
+          "2 works in translation from the Prescribed Reading List (PRL).",
         ],
         answerIndex: 3,
         explanation:
-          "At **SL** (minimum **9 works total**), students must study at least **3 works in translation** from the PRL, at least **4 works originally written in English** from the PRL, and **2 free-choice works**.",
+          "At **SL** (minimum **7 works total**, at least 5 from the PRL), students must study at least **2 works in translation** from the PRL, at least **3 works originally written in English** from the PRL, and **2 free-choice works**.",
         hints: [
-          "Recall the SL 9-work split: English (PRL) + Translated (PRL) + Free Choice = 9.",
-          "SL requires one fewer translated work than HL's minimum of 4.",
+          "Recall the SL 7-work split: English (PRL) + Translated (PRL) + Free Choice = 7.",
+          "SL requires one fewer translated work than HL's minimum of 3.",
         ],
       },
       {
@@ -482,18 +482,18 @@ export const mcqPapers: Paper[] = [
         level: "HL",
         guideRef: "works-in-translation",
         question:
-          "Under the official IB Diploma English A: Literature (First Assessment 2021) syllabus, what is the **minimum** number of works in translation and total works required at **Higher Level (HL)**?",
+          "Under the official IB Diploma English A: Literature syllabus (minimums revised for exams from May 2026), what is the **minimum** number of works in translation and total works required at **Higher Level (HL)**?",
         options: [
           "At least 4 works in translation within a minimum total of 13 works.",
           "At least 3 works in translation within a minimum total of 10 works.",
           "At least 5 works in translation within a minimum total of 12 works.",
           "At least 6 works in translation within a minimum total of 15 works.",
         ],
-        answerIndex: 0,
+        answerIndex: 1,
         explanation:
-          "At **HL**, students study a minimum of **13 works total**: at least **5** originally written in English (PRL), at least **4** works in translation (PRL), and **4** free-choice works, spanning all **4 literary forms**.",
+          "At **HL**, students study a minimum of **10 works total**: at least **7** from the PRL (at least **4** originally written in English and at least **3** works in translation), and **3** free-choice works, spanning all **4 literary forms**. (13 works with 4 in translation was the pre-2026 rule.)",
         hints: [
-          "Remember the HL composition: 5 English (PRL) + 4 Translated (PRL) + 4 Free Choice.",
+          "Remember the HL composition: 4 English (PRL) + 3 Translated (PRL) + 3 Free Choice.",
           "Add those three HL components to verify the total minimum works.",
         ],
       },
@@ -790,7 +790,7 @@ export const mcqPapers: Paper[] = [
         level: "SL",
         guideRef: "works-in-translation",
         question:
-          "Beyond the minimum count of **9 works** (≥4 English PRL, ≥3 Translated PRL, 2 Free Choice), what geographical, temporal, and formal breadth must an IB English A: Literature **SL** syllabus satisfy?",
+          "Beyond the minimum count of **7 works** (≥5 PRL: ≥3 English, ≥2 Translated; plus 2 Free Choice), what geographical, temporal, and formal breadth must an IB English A: Literature **SL** syllabus satisfy?",
         options: [
           "At least 2 literary forms, 2 historical periods, and 2 Anglophone countries within a single continent.",
           "All 4 literary forms, at least 4 historical periods, and 5 continents represented equally across the syllabus.",
@@ -799,7 +799,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Under official FA2021 rules, an **SL** course (min 9 works) must span **at least 3 literary forms, at least 3 time periods, and at least 3 countries/regions across at least 2 continents**. A frequent exam mistake is confusing SL's ≥3 forms and ≥3 countries/regions with HL's stricter requirement of **all 4 forms** and **≥4 countries/regions**.",
+          "Under official rules, an **SL** course (min 7 works) must span **at least 3 literary forms, at least 3 time periods, and at least 3 countries/regions across at least 2 continents**. A frequent exam mistake is confusing SL's ≥3 forms and ≥3 countries/regions with HL's stricter requirement of **all 4 forms** and **≥4 countries/regions**.",
         hints: [
           "Remember the 'rule of threes' for SL breadth: forms, time periods, and countries/regions.",
           "Distinguish carefully between SL's minimum breadth and HL's requirement of all 4 forms and 4 countries/regions.",
@@ -880,17 +880,17 @@ export const mcqPapers: Paper[] = [
         question:
           "Which syllabus breakdown accurately satisfies ALL official IB Diploma English A: Literature **Higher Level (HL)** FA2021 breadth requirements?",
         options: [
-          "13 works (5 English PRL, 4 Translated PRL, 4 Free Choice) spanning 3 literary forms, 3 periods, and 3 countries.",
-          "13 works (5 English PRL, 4 Translated PRL, 4 Free Choice) spanning all 4 literary forms, ≥3 periods, and ≥4 countries/regions across ≥2 continents.",
+          "10 works (4 English PRL, 3 Translated PRL, 3 Free Choice) spanning 3 literary forms, 3 periods, and 3 countries.",
+          "10 works (4 English PRL, 3 Translated PRL, 3 Free Choice) spanning all 4 literary forms, ≥3 periods, and ≥4 countries/regions across ≥2 continents.",
           "12 works (6 English PRL, 4 Translated PRL, 2 Free Choice) spanning all 4 literary forms, 2 periods, and 4 European countries.",
-          "13 works (4 English PRL, 3 Translated PRL, 6 Free Choice) spanning all 4 literary forms, ≥3 periods, and ≥4 countries across ≥2 continents.",
+          "10 works (3 English PRL, 3 Translated PRL, 4 Free Choice) spanning all 4 literary forms, ≥3 periods, and ≥4 countries across ≥2 continents.",
         ],
         answerIndex: 1,
         explanation:
-          "Official **HL** requirements mandate at least **13 works total**: ≥5 originally in English (PRL), ≥4 in translation (PRL), and 4 Free Choice, distributed across **all 4 literary forms** (Poetry, Drama, Prose Fiction, Prose Non-Fiction), **≥3 time periods**, and **≥4 countries/regions across ≥2 continents**. Students frequently stumble by mixing up SL's 3-form/3-region or 4-English/3-translated counts with HL's stricter minimums.",
+          "Official **HL** requirements (from May 2026) mandate at least **10 works total**: ≥7 from the PRL (≥4 originally in English, ≥3 in translation), and 3 Free Choice, distributed across **all 4 literary forms** (Poetry, Drama, Prose Fiction, Prose Non-Fiction), **≥3 time periods**, and **≥4 countries/regions across ≥2 continents**. Students frequently stumble by mixing up SL's 3-form/3-region or 3-English/2-translated counts with HL's stricter minimums.",
         hints: [
-          "Check EVERY single number: total works (13), English PRL (≥5), Translated PRL (≥4), forms (all 4), periods (≥3), countries/regions (≥4), continents (≥2).",
-          "Eliminate any syllabus that drops below 4 literary forms, below 5 English PRL works, or below 2 continents.",
+          "Check EVERY single number: total works (10), English PRL (≥4), Translated PRL (≥3), forms (all 4), periods (≥3), countries/regions (≥4), continents (≥2).",
+          "Eliminate any syllabus that drops below 4 literary forms, below 4 English PRL works, or below 2 continents.",
         ],
       },
     ],
@@ -1329,12 +1329,12 @@ export const mcqPapers: Paper[] = [
         options: [
           "The essay still achieves 5/5 on Criterion B1 and B2 because comparing real-world historical inequalities counts as literary evaluation.",
           "Only Criterion D (Language) drops, since sociological vocabulary is automatically penalised as informal diction by IB examiners.",
-          "Criterion B1 (Analysis & Evaluation) and Criterion B2 (Comparison & Contrast of craft) stall sharply, while Criterion C focus weakens.",
+          "Criterion B1 (Analysis & Evaluation) and Criterion B2 (Comparative Analysis of craft) stall sharply, while Criterion C focus weakens.",
           "The examiner adds bonus contextual marks out of 30 because AoE 2 prioritises historical mastery over authorial choices.",
         ],
         answerIndex: 2,
         explanation:
-          "Paper 2 is scored out of **25 marks** (five criteria of 5 marks each: A, B1, B2, C, D—never 30). Turning a comparative literature essay into a sociology report starves **Criterion B1 (Analysis & Evaluation of authorial choices)** and **Criterion B2 (Comparison & Contrast of literary craft)** while eroding **Criterion C (Focus & Organisation)** around the literary prompt. Students often mistakenly think detailed historical oppression guarantees top marks without micro-level formal analysis.",
+          "Paper 2 is scored out of **25 marks** (five criteria of 5 marks each: A, B1, B2, C, D—never 30). Turning a comparative literature essay into a sociology report starves **Criterion B1 (Analysis & Evaluation of authorial choices)** and **Criterion B2 (Comparative Analysis of literary craft)** while eroding **Criterion C (Focus & Organisation)** around the literary prompt. Students often mistakenly think detailed historical oppression guarantees top marks without micro-level formal analysis.",
         hints: [
           "Recall the exact May 2026 Paper 2 five-criterion structure (25 marks total: A, B1, B2, C, D).",
           "Ask which criteria specifically reward close analysis of authorial craft and comparative literary evaluation.",
@@ -1772,7 +1772,7 @@ export const mcqPapers: Paper[] = [
         level: "SL",
         guideRef: "production-reception-contexts",
         question:
-          "Under the **May 2026 IB Paper 2 rubric (25 marks total)**, you compare two works from different centuries that each challenged their original audiences' horizons of expectations. Which essay structure best targets **Criterion B2 (Comparison & Contrast, 5 marks)** alongside AoE 2 depth?",
+          "Under the **May 2026 IB Paper 2 rubric (25 marks total)**, you compare two works from different centuries that each challenged their original audiences' horizons of expectations. Which essay structure best targets **Criterion B2 (Comparative Analysis, 5 marks)** alongside AoE 2 depth?",
         options: [
           "Write three full paragraphs solely on Work 1's historical era, followed by three paragraphs on Work 2, adding one sentence of comparison in the conclusion.",
           "Ignore historical eras completely and argue that both works convey the identical timeless lesson about human freedom.",
@@ -1781,7 +1781,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "On **Paper 2 (25 marks: A = 5, B1 = 5, B2 = 5, C = 5, D = 5)**, top-band **Criterion B2 (Comparison & Contrast)** demands sustained, integrated conceptual comparison—not a 'block' essay that isolates Work 1 from Work 2 until the conclusion, nor a pure historical debate. Structuring paragraphs around shared AoE 2 tensions lets you evaluate *how* differing forms and horizons produce distinct literary effects.",
+          "On **Paper 2 (25 marks: A = 5, B1 = 5, B2 = 5, C = 5, D = 5)**, top-band **Criterion B2 (Comparative Analysis)** demands sustained, integrated conceptual comparison—not a 'block' essay that isolates Work 1 from Work 2 until the conclusion, nor a pure historical debate. Structuring paragraphs around shared AoE 2 tensions lets you evaluate *how* differing forms and horizons produce distinct literary effects.",
         hints: [
           "Think about what separates integrated Criterion B2 comparison from a disconnected 'Work 1 block + Work 2 block' essay.",
           "Keep both literary form and distinct historical horizons actively talking to each other in every body paragraph.",
@@ -1889,19 +1889,19 @@ export const mcqPapers: Paper[] = [
         level: "SL",
         guideRef: "works-in-translation",
         question:
-          "An **SL** student studies the exact minimum of **9 works**: **4** original English (PRL), **3** translated (PRL), and **2** free-choice works (both originally written in English). After committing **1 English work + 1 translated work** to the Individual Oral, how many original English works and translated works remain eligible for **Paper 2**?",
+          "An **SL** student studies the exact minimum of **7 works**: **3** original English (PRL), **2** translated (PRL), and **2** free-choice works (both originally written in English). After committing **1 English work + 1 translated work** to the Individual Oral, how many original English works and translated works remain eligible for **Paper 2**?",
         options: [
-          "5 original English works and 2 translated works (7 eligible works in total).",
-          "3 original English works and 2 translated works (5 eligible works in total).",
-          "6 original English works and 3 translated works (9 eligible works in total).",
           "4 original English works and 1 translated work (5 eligible works in total).",
+          "2 original English works and 1 translated work (3 eligible works in total).",
+          "5 original English works and 2 translated works (7 eligible works in total).",
+          "3 original English works and 0 translated works (3 eligible works in total).",
         ],
         answerIndex: 0,
         explanation:
-          "First total each category: 4 English PRL + 2 English Free Choice = **6 original English works**, plus **3 translated works** (total = 9). Subtracting the mandatory IO pair (1 English + 1 translated) under the **non-overlap rule** leaves **5 original English works** and **2 translated works** (7 eligible works total for Paper 2). A common slip is forgetting to add the 2 English free-choice works or forgetting that IO works cannot be reused on Paper 2.",
+          "First total each category: 3 English PRL + 2 English Free Choice = **5 original English works**, plus **2 translated works** (total = 7). Subtracting the mandatory IO pair (1 English + 1 translated) under the **non-overlap rule** leaves **4 original English works** and **1 translated work** (5 eligible works total for Paper 2). A common slip is forgetting to add the 2 English free-choice works or forgetting that IO works cannot be reused on Paper 2.",
         hints: [
-          "Count ALL original English works first (4 PRL + 2 Free Choice = 6), then subtract the 1 used in the IO.",
-          "Apply the same non-overlap subtraction to the 3 translated works.",
+          "Count ALL original English works first (3 PRL + 2 Free Choice = 5), then subtract the 1 used in the IO.",
+          "Apply the same non-overlap subtraction to the 2 translated works.",
         ],
       },
       {
@@ -1999,7 +1999,7 @@ export const mcqPapers: Paper[] = [
         level: "SL",
         guideRef: "works-in-translation",
         question:
-          "Stuart Gilbert's 1946 English translation of Albert Camus's *L'Étranger* `[Example text — not a set text]` opened with *“Mother died today”*, whereas later English translations restored *“Maman died today”*. How does this real-world example link **translation** directly to **context of reception**?",
+          "Stuart Gilbert's 1946 English translation of Albert Camus's *L'Étranger* `[Example text — not a set text]` opened with *“Mother died today”*, whereas Matthew Ward's 1988 translation restored *“Maman died today”*. How does this real-world example link **translation** directly to **context of reception**?",
         options: [
           "A single domesticating versus foreignising lexical choice shifted decades of Anglophone readers' moral judgements of Meursault's detachment.",
           "Gilbert's 1946 translation changed the historical setting of the novel from French Algeria to postwar London.",
@@ -2070,7 +2070,7 @@ export const mcqPapers: Paper[] = [
           "Because IB examiners require candidates to memorise and recite two separate translations verbatim during Paper 2.",
           "Because side-by-side comparison proves definitively which translator made grammatical errors in the source language.",
           "Because seeing how contrasting word choices, syntax, and rhythm alter voice trains sharp Criterion B sensitivity to literary craft.",
-          "Because comparing two translations lets you count one translated poem as two separate works toward the SL 9-work minimum.",
+          "Because comparing two translations lets you count one translated poem as two separate works toward the SL 7-work minimum.",
         ],
         answerIndex: 2,
         explanation:
@@ -2219,7 +2219,7 @@ export const mcqPapers: Paper[] = [
         level: "SL",
         guideRef: "context-without-fallacy",
         question:
-          "In a **Paper 2 (May 2026, 25 marks)** comparative essay pairing an original English novel with a translated play, which analytical sentence maintains exemplary balance across **Criterion B1 (Analysis & Evaluation)**, **Criterion B2 (Comparison & Contrast)**, and disciplined translational accuracy?",
+          "In a **Paper 2 (May 2026, 25 marks)** comparative essay pairing an original English novel with a translated play, which analytical sentence maintains exemplary balance across **Criterion B1 (Analysis & Evaluation)**, **Criterion B2 (Comparative Analysis)**, and disciplined translational accuracy?",
         options: [
           "“Whereas the English novelist had total command of English puns, the foreign playwright's dialogue lost its nuance because translators weaken drama.”",
           "“While the English novel exposes class distance via ironic free indirect discourse, the translated play—whose formal honorifics are preserved in this edition—stages deference audibly across physical space.”",

@@ -473,13 +473,13 @@ export const morePapers: Paper[] = [
         commandTerm: "Explain",
         guideRef: "works-in-translation",
         question:
-          "State the official IB FA2021 **Higher Level (HL)** minimum work-count breakdown (including literary forms), and explain how the **non-overlap rule** applies if an HL student chooses a translated work for their **HL Essay**.",
+          "State the official IB **Higher Level (HL)** minimum work-count breakdown (exams from May 2026) (including literary forms), and explain how the **non-overlap rule** applies if an HL student chooses a translated work for their **HL Essay**.",
         modelAnswer:
-          "An IB English A: Literature HL course requires a minimum of 13 studied works in total: at least 5 originally written in English (PRL), at least 4 works in translation (PRL), and 4 free-choice works, spanning all 4 literary forms (Poetry, Drama, Prose Fiction, and Literary Non-Fiction) across at least 3 periods and at least 4 countries or regions on 2+ continents. For the 1,200–1,500 word HL Essay (20 marks), a candidate may legitimately select any single studied work—including a work in translation. However, under the strict non-overlap rule, that translated work cannot be reused in either the Individual Oral (which separately locks 1 English + 1 translated work) or Paper 2, so students must protect reserve translated works early in their Learner Portfolio.",
+          "An IB English A: Literature HL course requires a minimum of 10 studied works in total: at least 7 from the PRL (at least 4 originally written in English and at least 3 works in translation), and 3 free-choice works, spanning all 4 literary forms (Poetry, Drama, Prose Fiction, and Literary Non-Fiction) across at least 3 periods and at least 4 countries or regions on 2+ continents. For the 1,200–1,500 word HL Essay (20 marks), a candidate may legitimately select any single studied work—including a work in translation. However, under the strict non-overlap rule, that translated work cannot be reused in either the Individual Oral (which separately locks 1 English + 1 translated work) or Paper 2, so students must protect reserve translated works early in their Learner Portfolio.",
         markScheme: [
           {
-            point: "Accurately states HL work counts: min 13 total = ≥5 English (PRL) + ≥4 Translated (PRL) + 4 Free Choice.",
-            keywords: ["13", "5", "4", "free-choice", "free choice", "prl"],
+            point: "Accurately states HL work counts: min 10 total = ≥7 PRL (≥4 English + ≥3 Translated) + 3 Free Choice.",
+            keywords: ["10", "7", "4", "3", "free-choice", "free choice", "prl"],
           },
           {
             point: "Accurately specifies HL breadth: all 4 literary forms (plus ≥3 periods and ≥4 countries/regions across ≥2 continents).",
@@ -493,7 +493,7 @@ export const morePapers: Paper[] = [
         commonError:
           "Mistakenly believing the HL Essay must be written on a work originally composed in English, or forgetting that committing a translated work to the HL Essay removes it from both the IO and Paper 2.",
         hints: [
-          "Check every HL figure carefully: total works (13), English PRL (≥5), Translated PRL (≥4), Free Choice (4), and all 4 literary forms.",
+          "Check every HL figure carefully: total works (10), PRL (≥7: English ≥4, Translated ≥3), Free Choice (3), and all 4 literary forms.",
           "Remember that HL Essay work eligibility includes translated works—provided zero works repeat across IO, HL Essay, and Paper 2.",
         ],
       },
@@ -578,7 +578,7 @@ export const morePapers: Paper[] = [
         question:
           "Explain how opening a **Paper 2 (May 2026, 25 marks)** comparative essay with a standalone 150-word **history-essay dump** hurts marks across specific Paper 2 rubric criteria, and demonstrate the **subordinate-clause integration** fix.",
         modelAnswer:
-          "Under the May 2026 Paper 2 rubric (25 marks across five 5-mark criteria: A, B1, B2, C, and D), a standalone 150-word historical summary inflicts damage across multiple bands simultaneously. First, it weakens Criterion C (Focus & Organisation, 5 marks) by delaying a focused comparative thesis responsive to the exam prompt. Second, it wastes finite timed-exam minutes without offering textual craft or cross-work synthesis, directly starving Criterion B1 (Analysis & Evaluation, 5 marks) and Criterion B2 (Comparison & Contrast, 5 marks), while leaving Criterion A (Knowledge & Understanding, 5 marks) ungrounded in interpretation. The disciplined fix is capping pure contextual framing to a single subordinate clause tethered immediately to literary craft—for example: 'Echoing postwar anxieties over social conformity, both works turn clipped domestic syntax and claustrophobic interiors into instruments of silent policing.'",
+          "Under the May 2026 Paper 2 rubric (25 marks across five 5-mark criteria: A, B1, B2, C, and D), a standalone 150-word historical summary inflicts damage across multiple bands simultaneously. First, it weakens Criterion C (Focus & Organisation, 5 marks) by delaying a focused comparative thesis responsive to the exam prompt. Second, it wastes finite timed-exam minutes without offering textual craft or cross-work synthesis, directly starving Criterion B1 (Analysis & Evaluation, 5 marks) and Criterion B2 (Comparative Analysis, 5 marks), while leaving Criterion A (Knowledge & Understanding, 5 marks) ungrounded in interpretation. The disciplined fix is capping pure contextual framing to a single subordinate clause tethered immediately to literary craft—for example: 'Echoing postwar anxieties over social conformity, both works turn clipped domestic syntax and claustrophobic interiors into instruments of silent policing.'",
         markScheme: [
           {
             point: "References the exact May 2026 Paper 2 structure (25 marks total across five 5-mark criteria: A, B1, B2, C, D).",
@@ -589,7 +589,7 @@ export const morePapers: Paper[] = [
             keywords: ["criterion c", "focus", "delaying", "thesis", "organisation", "organization"],
           },
           {
-            point: "Explains damage to Criterion B1 (Analysis & Evaluation) and Criterion B2 (Comparison & Contrast) by starving craft and synthesis.",
+            point: "Explains damage to Criterion B1 (Analysis & Evaluation) and Criterion B2 (Comparative Analysis) by starving craft and synthesis.",
             keywords: ["criterion b1", "criterion b2", "starving", "synthesis", "craft", "minutes"],
           },
           {

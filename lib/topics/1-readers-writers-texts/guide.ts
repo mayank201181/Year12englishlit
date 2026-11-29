@@ -9,7 +9,7 @@ export const guide: TopicGuide = {
   summary:
     "Master the core craft of IB Diploma English A: Literature: close reading of authorial choices, voice, irony, productive ambiguity, active reader response, and strategic Learner Portfolio design.",
   intro:
-    "Area of Exploration 1 (**Readers, Writers & Texts**) is the foundation of the entire IB Diploma English A: Literature course (SL & HL, First Assessment 2021). Before you compare two novels on Paper 2, deliver your Individual Oral, or craft a 1,500-word HL Essay, you must learn to read like a literary architect — asking not merely *what happens*, but *how* every word, pause, image, silence, and narrative mask invites readers to co-construct meaning. Because IB Literature is strictly non-prescriptive, every framework in this guide is 100% transferable to whatever 9 (SL) or 13 (HL) works sit in your personal syllabus; any published title cited for illustration is stamped `[Example text — not a set text]`.",
+    "Area of Exploration 1 (**Readers, Writers & Texts**) is the foundation of the entire IB Diploma English A: Literature course (SL & HL, First Assessment 2021). Before you compare two novels on Paper 2, deliver your Individual Oral, or craft a 1,500-word HL Essay, you must learn to read like a literary architect — asking not merely *what happens*, but *how* every word, pause, image, silence, and narrative mask invites readers to co-construct meaning. Because IB Literature is strictly non-prescriptive, every framework in this guide is 100% transferable to whatever 7+ (SL) or 10+ (HL) works sit in your personal syllabus; any published title cited for illustration is stamped `[Example text — not a set text]`.",
   guide: [
     // =========================================================================
     // SECTION 1: close-reading-meaning
@@ -426,8 +426,8 @@ Understanding the exact syllabus architecture protects you from last-minute asse
 
 | Course Level | Minimum Studied Works | Works in Translation (Min) | Works Originally in English (Min) | Assessment Allocation (STRICT NON-OVERLAP) |
 | :--- | :--- | :--- | :--- | :--- |
-| **SL** | **9 works** | **3 works** | **4 works** (+ 2 free choice) | **IO:** 2 works (1 English + 1 Translated) · **Paper 2:** 2 *other* works |
-| **HL** | **13 works** | **4 works** | **5 works** (+ 4 free choice) | **IO:** 2 works (1 English + 1 Translated) · **HL Essay:** 1 *other* work · **Paper 2:** 2 *other* works |
+| **SL** | **7 works** (≥5 PRL) | **2 works** | **3 works** (+ 2 free choice) | **IO:** 2 works (1 English + 1 Translated) · **Paper 2:** 2 *other* works |
+| **HL** | **10 works** (≥7 PRL) | **3 works** | **4 works** (+ 3 free choice) | **IO:** 2 works (1 English + 1 Translated) · **HL Essay:** 1 *other* work · **Paper 2:** 2 *other* works |
 
 > **THE IRON NON-OVERLAP RULE:** No literary work you use for your **Individual Oral** — or (at HL) for your **HL Essay** — may be reused in your **Paper 2 Comparative Essay**! Likewise, your HL Essay work CANNOT be one of your two IO works. At HL, that means **5 completely separate works** are committed across IO (2) + HL Essay (1) + Paper 2 (2) — and you should reserve at least **3–4 strong works** for Paper 2 so you can answer whichever of the 4 unseen Paper 2 prompts fits best!
 
@@ -442,14 +442,14 @@ Whenever you finish reading a work (novel, play, poetry collection, or literary 
 ### From Portfolio Notes to Assessment Launchpads
 * **For the Individual Oral (SL 30% / HL 20%, 15 min total = 10 min talk + 5 min Q&A):** Your portfolio supplies both ≤40-line unmarked extracts and the macro whole-work touchpoints you distil into your **maximum 10-bullet-point outline**.
 * **For the HL Essay [HL Only, 20%, 1,200–1,500 words]:** Your portfolio's questioning entries help you spot a genuine interpretive puzzle in **one** non-overlapping work — turning casual margin notes into a sharp, concept-driven line of inquiry.
-* **For Paper 2 (SL 35% / HL 25%, 1h 45m, 30 marks):** Your portfolio's cross-text comparison tables let you enter the exam hall ready to pivot across themes, forms, and eras without panic.`,
+* **For Paper 2 (SL 35% / HL 25%, 1h 45m, 25 marks):** Your portfolio's cross-text comparison tables let you enter the exam hall ready to pivot across themes, forms, and eras without panic.`,
       diagram: `<svg viewBox="0 0 640 315" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Blueprint showing the IB Learner Portfolio feeding three strictly non-overlapping assessment buckets: Individual Oral, HL Essay, and Paper 2 Reserve">
   <rect x="0" y="0" width="640" height="315" rx="14" fill="#fdf8f8" />
   <text x="320" y="26" text-anchor="middle" font-size="14" font-weight="800" fill="#241016">Learner Portfolio &amp; The Non-Overlap Work Rule</text>
 
   <!-- Top Hub -->
   <rect x="130" y="42" width="380" height="58" rx="12" fill="#ffe4e6" stroke="#be123c" stroke-width="2" />
-  <text x="320" y="65" text-anchor="middle" font-size="12" font-weight="800" fill="#881337">IB LEARNER PORTFOLIO (SL: 9+ Works · HL: 13+ Works)</text>
+  <text x="320" y="65" text-anchor="middle" font-size="12" font-weight="800" fill="#881337">IB LEARNER PORTFOLIO (SL: 7+ Works · HL: 10+ Works)</text>
   <text x="320" y="85" text-anchor="middle" font-size="10.5" fill="#241016">≤40-line Extract Vault · Global Issues · 7 Concepts · Micro-Quotes</text>
 
   <!-- Arrows Down -->
@@ -507,20 +507,20 @@ Whenever you finish reading a work (novel, play, poetry collection, or literary 
             "W2 cannot be reused in Paper 2 because it is already assigned to the Individual Oral. Replacing W2 with another non-overlapping work (from the **10** remaining eligible works out of 13) restores full IB compliance.",
           yourTurn: {
             question:
-              "An SL English A: Literature student has studied the minimum 9 works and locks 2 works for their Individual Oral. How many distinct studied works remain legally eligible for Paper 2?",
+              "An SL English A: Literature student has studied the minimum 7 works and locks 2 works for their Individual Oral. How many distinct studied works remain legally eligible for Paper 2?",
             answer: {
               type: "number",
-              value: 7,
-              display: "7",
+              value: 5,
+              display: "5",
             },
             solution:
-              "Under the non-overlap rule, the 2 works used in the Individual Oral cannot be reused in Paper 2: 9 − 2 = **7** distinct eligible works remain.",
+              "Under the non-overlap rule, the 2 works used in the Individual Oral cannot be reused in Paper 2: 7 − 2 = **5** distinct eligible works remain.",
           },
         },
       ],
       keyPoints: [
         "The Learner Portfolio is **mandatory** (not externally graded) and acts as your launchpad for the IO, HL Essay [HL], and closed-book Paper 2.",
-        "**Minimum work counts (FA 2021):** **SL = 9 works** (min 3 translated, 4 English) · **HL = 13 works** (min 4 translated, 5 English).",
+        "**Minimum work counts (from May 2026):** **SL = 7 works** (≥5 PRL: min 2 translated, 3 English) · **HL = 10 works** (≥7 PRL: min 3 translated, 4 English).",
         "**Strict Non-Overlap Rule:** No work used in the IO (2 works) or HL Essay [HL] (1 work) may be reused in Paper 2 (2 works).",
         "Tag **≤40-line** stylistically dense extracts (not plot summaries!) and **8–10 short micro-quotations** per work while each text is fresh.",
       ],
@@ -591,7 +591,7 @@ Whenever you finish reading a work (novel, play, poetry collection, or literary 
       },
       {
         front: "How many minimum studied works are required at SL vs HL (FA 2021)?",
-        back: "**SL:** minimum **9 works** (≥3 translated, ≥4 original English). **HL:** minimum **13 works** (≥4 translated, ≥5 original English).",
+        back: "**SL:** minimum **7 works** (≥5 PRL: ≥2 translated, ≥3 original English). **HL:** minimum **10 works** (≥7 PRL: ≥3 translated, ≥4 original English).",
       },
       {
         front: "How many works are required for the Individual Oral, and what is the mandatory language split?",
@@ -617,7 +617,7 @@ Whenever you finish reading a work (novel, play, poetry collection, or literary 
       "Embrace **productive ambiguity**: Band 5 essays hold competing implications in tension rather than flattening literature into tidy moral lessons.",
       "Reader-response analysis balances **openness** (implied vs resisting readers bridging Iser's textual gaps) with **rigour** (every claim anchored in concrete textual evidence).",
       "The **Learner Portfolio** is mandatory across DP1–DP2 and should log ≤40-line IO extracts, Global Issues, cross-text links, and closed-book Paper 2 micro-quotes.",
-      "**Minimum studied works (FA 2021):** SL = 9 works (≥3 translated, ≥4 English); HL = 13 works (≥4 translated, ≥5 English).",
+      "**Minimum studied works (from May 2026):** SL = 7 works (≥5 PRL: ≥2 translated, ≥3 English); HL = 10 works (≥7 PRL: ≥3 translated, ≥4 English).",
       "**Strict Non-Overlap Rule:** Zero shared works between your Individual Oral (2 works), HL Essay [HL] (1 work), and Paper 2 (2 works).",
     ],
     misconceptions: [
@@ -774,7 +774,7 @@ Whenever you finish reading a work (novel, play, poetry collection, or literary 
       },
       {
         name: "Minimum Studied Works (FA 2021)",
-        formula: "SL: ≥ 9 works (≥ 3 translated, ≥ 4 English) · HL: ≥ 13 works (≥ 4 translated, ≥ 5 English)",
+        formula: "SL: ≥ 7 works (≥ 5 PRL: ≥ 2 translated, ≥ 3 English) · HL: ≥ 10 works (≥ 7 PRL: ≥ 3 translated, ≥ 4 English)",
         note: "Remaining 2 (SL) or 4 (HL) works are free-choice additions set by your school syllabus.",
       },
       {

@@ -753,7 +753,7 @@ export const practice: TopicPractice = {
           question:
             "Read this original unseen lyric poem:\n\n> *After the sale, we swept the empty rooms*\n> *as though a broom could pay an older debt.*\n> *On every wall, pale rectangles still marked*\n> *where framed horizons used to hold our gaze.*\n> *My sister joked about the dusty light,*\n> *then stopped mid-laugh to touch the doorframe notches —*\n> *thin pencil lines that climbed from knee to chin,*\n> *left waiting for a buyer's coat of white.*\n\n*Guiding question:* How does the poet use **visual absence, tonal modulation, and domestic detail** to explore memory and erasure? Write a structured mini-commentary organised by **conceptual ideas** (not line-by-line summary) (8 marks).",
           modelAnswer:
-            "Across this compact lyric, the poet presents domestic erasure not as sudden catastrophe but as an intimate, almost polite effacement against which memory clings in fragile traces. Structuring the meditation around residual absences, the poet turns physical negatives — “pale rectangles” left on bare walls and “thin pencil lines” along a doorframe — into quiet archives of lived time. The metaphor “framed horizons” poignantly elevates vanished family pictures into lost possibilities, suggesting that stripping a house of objects contracts the emotional landscape once shared within it.\n\nThis quiet grief is sharpened through subtle tonal modulation and defensive humour. Opening with the ironic simile “as though a broom could pay”, the speaker gently mocks the impulse to tidy away emotional obligation through mundane chore. Later, the sister's abrupt syntactic break — joking about “dusty light” before stopping “mid-laugh” — dramatises how brittle levity collapses when confronted by embodied history. The vertical progression “from knee to chin” compresses childhood growth into five unadorned syllables, honouring familial time without melodramatic sentimentality.\n\nFinally, the closing image complicates memory with unsentimental realism. By leaving the childhood marks “waiting” for an anonymous “buyer's coat of white”, the poet personifies memory as patient yet powerless before commercial turnover. Rather than offering comforting permanence, the ending sustains productive ambiguity: sweeping and repainting promise fresh starts for strangers even as they quietly overwrite an irreplaceable family past.",
+            "Across this compact lyric, the poet presents domestic erasure not as sudden catastrophe but as an intimate, almost polite effacement against which memory clings in fragile traces. Structuring the meditation around residual absences, the poet turns physical negatives — “pale rectangles” left on bare walls and “thin pencil lines” along a doorframe — into quiet archives of lived time. The metaphor “framed horizons” poignantly elevates vanished family pictures into lost possibilities, suggesting that stripping a house of objects contracts the emotional landscape once shared within it.\n\nThis quiet grief is sharpened through subtle tonal modulation and defensive humour. Opening with the ironic simile “as though a broom could pay”, the speaker gently mocks the impulse to tidy away emotional obligation through mundane chore. Later, the sister's abrupt syntactic break — joking about “dusty light” before stopping “mid-laugh” — dramatises how brittle levity collapses when confronted by embodied history. The vertical progression “from knee to chin” compresses childhood growth into four unadorned syllables, honouring familial time without melodramatic sentimentality.\n\nFinally, the closing image complicates memory with unsentimental realism. By leaving the childhood marks “waiting” for an anonymous “buyer's coat of white”, the poet personifies memory as patient yet powerless before commercial turnover. Rather than offering comforting permanence, the ending sustains productive ambiguity: sweeping and repainting promise fresh starts for strangers even as they quietly overwrite an irreplaceable family past.",
           markScheme: [
             {
               point: "Frames a clear conceptual thesis (erasure as intimate/quiet effacement resisted by fragile physical traces) — not chronological line-by-line retelling.",
@@ -840,20 +840,20 @@ export const practice: TopicPractice = {
           commandTerm: "State",
           guideRef: "learner-portfolio-craft",
           question:
-            "What is the minimum total number of literary works studied across the two-year IB Diploma English A: Literature **Standard Level (SL)** course (FA 2021)?",
-          answer: { type: "number", value: 9, display: "9 works" },
+            "What is the minimum total number of literary works studied across the two-year IB Diploma English A: Literature **Standard Level (SL)** course (exams from May 2026)?",
+          answer: { type: "number", value: 7, display: "7 works" },
           traps: [
             {
               spec: { type: "number", value: 13 },
-              feedback: "13 is the minimum for Higher Level (HL); Standard Level requires fewer works.",
+              feedback: "13 was the old pre-2026 HL figure; the current HL minimum is 10, and Standard Level requires fewer works.",
             },
             {
               spec: { type: "number", value: 6 },
-              feedback: "6 works is the SL minimum for Language & Literature, not Literature! English A: Literature SL requires 9 works.",
+              feedback: "6 works is the SL minimum for Language & Literature, not Literature! English A: Literature SL requires 7 works.",
             },
           ],
           solution: [
-            "IB English A: Literature **SL** requires a minimum of **9** studied works (≥3 in translation, ≥4 originally in English, plus 2 free choice).",
+            "IB English A: Literature **SL** requires a minimum of **7** studied works (≥2 in translation, ≥3 originally in English, plus 2 free choice; minimums revised for exams from May 2026).",
           ],
           hints: [
             "Do not confuse English A: Literature with Language & Literature (which studies fewer literary works).",
@@ -867,19 +867,19 @@ export const practice: TopicPractice = {
           commandTerm: "State",
           guideRef: "learner-portfolio-craft",
           question:
-            "What is the minimum total number of literary works studied across the two-year IB Diploma English A: Literature **Higher Level (HL)** course (FA 2021)?",
-          answer: { type: "number", value: 13, display: "13 works" },
+            "What is the minimum total number of literary works studied across the two-year IB Diploma English A: Literature **Higher Level (HL)** course (exams from May 2026)?",
+          answer: { type: "number", value: 10, display: "10 works" },
           traps: [
             {
-              spec: { type: "number", value: 9 },
-              feedback: "9 works is the Standard Level (SL) minimum; Higher Level requires 4 additional works.",
+              spec: { type: "number", value: 7 },
+              feedback: "7 works is the Standard Level (SL) minimum; Higher Level requires 3 additional works.",
             },
           ],
           solution: [
-            "IB English A: Literature **HL** requires a minimum of **13** studied works (≥4 in translation, ≥5 originally in English, plus 4 free choice).",
+            "IB English A: Literature **HL** requires a minimum of **10** studied works (≥3 in translation, ≥4 originally in English, plus 3 free choice; minimums revised for exams from May 2026).",
           ],
           hints: [
-            "HL requires 4 more studied works than SL's 9.",
+            "HL requires 3 more studied works than SL's 7.",
           ],
         },
         {
@@ -1341,7 +1341,7 @@ export const practice: TopicPractice = {
               band: "Band 5 (7–8 marks)",
               marks: [7, 8],
               descriptor:
-                "Comprehensive, accurate, strategically integrated HL Portfolio blueprint satisfying every FA2021 rule (13 works, non-overlap, ≤40 lines, 10 bullets, 1,200–1,500w HL Essay, closed-book Paper 2 cross-form bank).",
+                "Comprehensive, accurate, strategically integrated HL Portfolio blueprint satisfying every current rule (13 works studied, above the HL minimum of 10; non-overlap, ≤40 lines, 10 bullets, 1,200–1,500w HL Essay, closed-book Paper 2 cross-form bank).",
             },
             {
               band: "Band 4 (5–6 marks)",
@@ -1364,7 +1364,7 @@ export const practice: TopicPractice = {
           ],
           commonError: "Forgetting that Paper 2 is closed book, conflating IO English/translated pairings with HL Essay rules, or ignoring the 10-bullet outline and 1,200–1,500 word limit.",
           hints: [
-            "Check all four sub-parts (a)–(d) and anchor each in exact IB FA2021 numbers (13 works, ≤40 lines, 10 bullets, 1,200–1,500 words, 3–4 Paper 2 reserve works).",
+            "Check all four sub-parts (a)–(d) and anchor each in exact IB numbers (13 works studied here, above the HL minimum of 10; ≤40 lines, 10 bullets, 1,200–1,500 words, 3–4 Paper 2 reserve works).",
             "Explain *how* each portfolio entry directly prevents a classic exam pitfall (e.g. closed-book quotation blanks or last-minute work overlap).",
           ],
         },
@@ -1415,7 +1415,7 @@ export const practice: TopicPractice = {
         },
         {
           spec: { type: "number", value: 13 },
-          feedback: "13 is the minimum number of works studied across the course, whereas the question asks for works actively deployed across IO + HL Essay + Paper 2.",
+          feedback: "13 is an old pre-2026 HL course total (the HL minimum is now 10 works studied), whereas the question asks for works actively deployed across IO + HL Essay + Paper 2.",
         },
       ],
       solution: [
@@ -1437,7 +1437,7 @@ export const practice: TopicPractice = {
       question:
         "Read this original unseen minimalist passage:\n\n> *He returned the key. She did not check the ring. Rain ticked on the tin awning. After a minute she asked if the bus still ran on the quarter-hour.*\n\nMinimalist prose contains almost no metaphors or ornate adjectives. Analyse how **parataxis, omission, and acoustic detail** construct intense emotional subtext without ever naming an emotion (4 marks).",
       modelAnswer:
-            "Stripped-back parataxis — four brief, clipped sentences devoid of subordinating links — enacts emotional numbness, mirroring two people unable to risk sustained dialogue. Omission intensifies the quiet rupture: her refusal to “check the ring” withholds both confrontation and forgiveness, leaving Iserian space for unspoken betrayal or exhaustion. Against that vacuum, the stark mechanical sound of rain ticking on “tin” amplifies suspended silence, until her mundane transit query deflects raw grief into practical exit — proving plainness itself operates as potent authorial craft.",
+            "Stripped-back parataxis — four brief, clipped sentences almost free of subordination — enacts emotional numbness, mirroring two people unable to risk sustained dialogue. Omission intensifies the quiet rupture: her refusal to “check the ring” withholds both confrontation and forgiveness, leaving Iserian space for unspoken betrayal or exhaustion. Against that vacuum, the stark mechanical sound of rain ticking on “tin” amplifies suspended silence, until her mundane transit query deflects raw grief into practical exit — proving plainness itself operates as potent authorial craft.",
       markScheme: [
         {
           point: "Analyses stripped-back parataxis / clipped sentence rhythm enacting shock, numbness, or guarded restraint.",
@@ -1473,7 +1473,7 @@ export const practice: TopicPractice = {
       question:
         "Read this original unseen dramatic monologue:\n\n> *I kept the lighthouse gleaming forty winters;*\n> *no freighter scraped the reef upon my watch.*\n> *My daughters write that coastal charts have changed —*\n> *satellites guide the tankers past the point.*\n> *Still, someone ought to oil the brass gear-teeth*\n> *in case the sky forgets its newest tricks.*\n\nExamine how the poet weaves **voice, contrasting semantic fields, and quiet irony** to explore obsolescence and pride (6 marks).",
       modelAnswer:
-        "Constructing an ageing keeper's persona, the poet opens with steadfast, almost heroic cadence (“gleaming forty winters”, “upon my watch”), anchoring identity in tangible stewardship and maritime vigilance. A sharp clash of semantic fields immediately destabilises that certainty: modern digital diction (“coastal charts”, “satellites”, “tankers”) intrudes via the daughters' distant letters, relegating manual beacon-keeping to quiet redundancy.\n\nYet the speaker's turning adverb “Still” resists passive surrender. Insisting on oiling the “brass gear-teeth” clings to tactile craft, while his sly understatement — dubbing satellite navigation “newest tricks” — reveals dry, ironic scepticism toward modern hubris. Crucially, the implied author keeps the voice productively ambiguous: the closing line hovers between noble, wary wisdom (“in case the sky forgets”) and poignant self-consolation from a craftsman unwilling to accept his own obsolescence.",
+        "Constructing an ageing keeper's persona, the poet opens with steadfast, almost heroic cadence (“gleaming forty winters”, “upon my watch”), anchoring identity in tangible stewardship and maritime vigilance. A sharp clash of semantic fields immediately destabilises that certainty: modern technological diction (“satellites”, “tankers”) intrudes via the daughters' distant letters, relegating manual beacon-keeping to quiet redundancy.\n\nYet the speaker's turning adverb “Still” resists passive surrender. Insisting on oiling the “brass gear-teeth” clings to tactile craft, while his sly understatement — dubbing satellite navigation “newest tricks” — reveals dry, ironic scepticism toward modern hubris. Crucially, the implied author keeps the voice productively ambiguous: the closing line hovers between noble, wary wisdom (“in case the sky forgets”) and poignant self-consolation from a craftsman unwilling to accept his own obsolescence.",
       markScheme: [
         {
           point: "Analyses the opening voice/cadence ('gleaming forty winters', 'upon my watch') anchoring identity in proud stewardship.",
@@ -1758,7 +1758,7 @@ export const practice: TopicPractice = {
       question:
         "Read this original unseen literary non-fiction extract (memoir essay):\n\n> *When my family left our river town, we packed only what fitted inside two tin trunks — winter coats, a chipped mortar, three ledgers of grandmother's spice ratios, and none of the photographs hanging above the stairwell. For years I told university friends that leaving the portraits behind had been pure practicality; paper warps in monsoon humidity, after all, and luggage weight was billed by the kilo. Yet whenever I visit a strange city now, I find myself lingering in second-hand bookshops, buying faded postcards of strangers' weddings and harbour picnics from decades before I was born. A friend recently joked that I was collecting ghosts. Perhaps she is right — or perhaps, having watched a whole household compress into forty kilos of tin, I keep trying to prove that someone else's small Sunday afternoon survived the weight limit.*\n\n*Guiding question:* How does the writer craft **voice, structural contrast, tonal shift, and productive ambiguity** to explore displacement and inherited memory? Write a full Band 5 Paper 1 mini-essay organised conceptually (10 marks).",
       modelAnswer:
-        "In this reflective memoir extract, the writer transforms an ordinary inventory of migration into a searching meditation on how displacement reshapes memory — moving gracefully from pragmatic self-protection toward quiet, unresolved longing. Rather than narrating exile chronologically, the essay constructs a conceptual arc linking material compression, defensive rationalisation, and surrogate remembrance.\n\nFrom the opening sentence, stark diction and selective omission enact the harsh arithmetic of departure. Packing a household into “two tin trunks” pairs utilitarian survival (“winter coats”) with fragile cultural inheritance (“chipped mortar”, “spice ratios”), while the pointed negative — “none of the photographs” — introduces an immediate Iserian textual gap. Readers sense emotional weight precisely in what is excluded. The narrator initially polices that wound through a brisk, conversational shield: bureaucratic justification (“billed by the kilo”) and the casual parenthetical “after all” project an assured retrospective persona who insists loss was merely “practicality”. Yet the subtle irony of treating family faces like perishable freight invites an attentive reader to read against the speaker's surface composure.\n\nThe structural hinge “Yet” fractures that pragmatic mask, pivoting in both time and register from past justification to compulsive present ritual. Wandering “strange” cities to buy “faded postcards” of unknown “weddings and harbour picnics” juxtaposes anonymous intimacy against her own unphotographed past. Crucially, the writer complicates her friend's neat metaphor — “collecting ghosts” — through the hesitant double cadence “Perhaps … or perhaps”. Refusing a single sentimental verdict, the closing sentence reframes the earlier economic phrase “weight limit” into a poignant conceptual metaphor: if migration reduces heritage to “forty kilos of tin”, rescuing strangers' “small Sunday afternoon” hovers ambiguously between grieving an irretrievable personal archive and quietly defying the cold ledger that decides what human moments deserve to survive.",
+        "In this reflective memoir extract, the writer transforms an ordinary inventory of migration into a searching meditation on how displacement reshapes memory — moving gracefully from pragmatic self-protection toward quiet, unresolved longing. Rather than narrating exile chronologically, the essay constructs a conceptual arc linking material compression, defensive rationalisation, and surrogate remembrance.\n\nFrom the opening sentence, stark diction and selective omission enact the harsh arithmetic of departure. Packing a household into “two tin trunks” pairs utilitarian survival (“winter coats”) with fragile cultural inheritance (“chipped mortar”, “spice ratios”), while the pointed negative — “none of the photographs” — introduces an immediate Iserian textual gap. Readers sense emotional weight precisely in what is excluded. The narrator initially polices that wound through a brisk, conversational shield: bureaucratic justification (“billed by the kilo”) and the casual parenthetical “after all” project an assured retrospective persona who insists loss was merely “practicality”. Yet the subtle irony of treating family faces like perishable freight invites an attentive reader to read against the speaker's surface composure.\n\nThe structural hinge “Yet” fractures that pragmatic mask, pivoting in both time and register from past justification to compulsive present ritual. Wandering “strange” cities to buy “faded postcards” of unknown “weddings and harbour picnics” juxtaposes anonymous intimacy against the family photographs left behind. Crucially, the writer complicates the friend's neat metaphor — “collecting ghosts” — through the hesitant double cadence “Perhaps … or perhaps”. Refusing a single sentimental verdict, the closing sentence reframes the earlier economic phrase “weight limit” into a poignant conceptual metaphor: if migration reduces heritage to “forty kilos of tin”, rescuing strangers' “small Sunday afternoon” hovers ambiguously between grieving an irretrievable personal archive and quietly defying the cold ledger that decides what human moments deserve to survive.",
       markScheme: [
         {
           point: "Establishes a cohesive conceptual thesis framing the memoir as a movement from pragmatic self-protection to unresolved longing (zero plot-recap opening).",

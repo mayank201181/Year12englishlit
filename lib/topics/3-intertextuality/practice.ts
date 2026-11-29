@@ -1035,18 +1035,18 @@ export const practice: TopicPractice = {
           commandTerm: "State",
           guideRef: "comparative-synthesis-architecture",
           question:
-            "How many total marks is the IB Diploma English A: Literature Paper 2 comparative essay worth (combining Criteria A, B, C, and D)?",
+            "How many total marks is the IB Diploma English A: Literature Paper 2 comparative essay worth from May 2026 (combining Criteria A, B1, B2, C, and D)?",
           answer: {
             type: "number",
-            value: 30,
-            display: "30 marks",
+            value: 25,
+            display: "25 marks",
           },
           hints: [
-            "Add Criteria A (10) + B (10) + C (5) + D (5).",
+            "Add Criteria A (5) + B1 (5) + B2 (5) + C (5) + D (5).",
             "Paper 1 is 20 marks per essay; Paper 2 carries a larger comparative total.",
           ],
           solution: [
-            "IB Paper 2 is assessed out of **30 marks**: Criterion A (10), Criterion B (10), Criterion C (5), and Criterion D (5).",
+            "IB Paper 2 is assessed out of **25 marks** (from May 2026): Criterion A (5), Criterion B1 (5), Criterion B2 (5), Criterion C (5), and Criterion D (5).",
           ],
         },
         {

@@ -280,7 +280,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Dense bilabial and velar **plosives** (*Black, bolts, cracked, buckled, deck*) paired with sharp `/k/` **consonance** obstruct and release breath explosively, acoustically enacting mechanical snapping under pressure.",
+          "Dense bilabial, alveolar and velar **plosives** (*Black, bolts, cracked, buckled, deck*) paired with sharp `/k/` **consonance** obstruct and release breath explosively, acoustically enacting mechanical snapping under pressure.",
         hints: [
           "Notice the consonants repeated heavily across 'Black bolts cracked... buckled deck'.",
           "Sounds like /b/, /k/, /t/, /d/ stop airflow completely before releasing it—what phonetic category is that?",
@@ -858,7 +858,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Distinguish",
         guideRef: "subtext-dialogue-tragedy-comedy",
         question:
-          "Following Harold Pinter's theatrical craft (as in *The Homecoming* [Example text — not a set text]), how do a **beat**, a **pause**, and a **silence** escalate in dramatic weight inside a play script?",
+          "In modern play scripts (Pinter, for instance, distinguishes the pause from the silence in *The Homecoming* [Example text — not a set text]), how do a **beat**, a **pause**, and a **silence** escalate in dramatic weight inside a play script?",
         options: [
           "A beat marks a brief cognitive shift, a pause marks charged tactical hesitation, and a silence creates an oppressive void where speech breaks down.",
           "A beat indicates an entire act intermission, a pause marks a whispered aside, and a silence means actors have forgotten their lines.",
@@ -867,7 +867,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "In Pinteresque drama, temporal cues form a precise hierarchy: a **beat** registers a fleeting mental pivot, a **pause** holds tense strategic recalculation, and a full **silence** exposes total breakdown of safe speech so subtext dominates the auditorium. Treating all three as generic 'breathing breaks' misses crucial Criterion B nuance.",
+          "In modern script convention, temporal cues form a precise hierarchy: a **beat** registers a fleeting mental pivot, a **pause** holds tense strategic recalculation, and a full **silence** exposes total breakdown of safe speech so subtext dominates the auditorium. Treating all three as generic 'breathing breaks' misses crucial Criterion B nuance.",
         hints: [
           "Arrange the three temporal stage directions from shortest cognitive flick to heaviest breakdown of communication.",
           "Ask what happens to unspoken subtext when dialogue stops completely during a full 'Silence'.",
@@ -1467,7 +1467,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "In an `ABBA` envelope, the outer `A` rhymes literally wrap around the inner `BB` pair, creating acoustic and visual **enclosure** that mirrors psychological confinement before the sestet's alternating rhymes open outward. A common trap is assuming `ABBA` and `ABAB` carry identical expressive texture simply because both appear in sonnets.",
+          "In an `ABBA` envelope, the outer `A` rhymes literally wrap around the inner `BB` pair, creating acoustic and visual **enclosure** that mirrors psychological confinement before the sestet's new rhymes open outward. A common trap is assuming `ABBA` and `ABAB` carry identical expressive texture simply because both appear in sonnets.",
         hints: [
           "Look visually at the pattern A-B-B-A: what do the two A lines do to the two B lines tucked between them?",
           "Connect that wrapping symmetry to themes of confinement, circling thought, or emotional containment.",
@@ -1734,7 +1734,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Analyse",
         guideRef: "poetic-form-metre-structure",
         question:
-          "In an unseen **villanelle**, Line 1 reads: *\"Leave the lantern burning on the stair.\"* In Tercet 1, it follows imagery of welcoming a sailor home; in Tercet 5, it immediately follows *\"Though storms have stripped the harbour bare,\"*. How does the **villanelle's refrain mechanism** generate meaning across these two appearances?",
+          "In an unseen **villanelle**, Line 1 reads: *\"Leave the lantern burning on the stair.\"* In Tercet 1, it introduces imagery of welcoming a sailor home; in Tercet 4, it closes a tercet that opens with *\"Though storms have stripped the harbour bare,\"*. How does the **villanelle's refrain mechanism** generate meaning across these two appearances?",
         options: [
           "Identical wording acquires tragic irony when re-contextualised, shifting from hopeful welcome to stubborn refusal to accept loss.",
           "Repeating the exact sentence verbatim proves the speaker's emotions remain completely static from opening to conclusion.",
@@ -1930,7 +1930,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Identify",
         guideRef: "subtext-dialogue-tragedy-comedy",
         question:
-          "Read this opening speech from an unseen modern tragedy:\n\n**CHIEF ENGINEER:** *Twenty years I've taught this valley where water belongs. Let the hydrologists fret over their charts—no river has ever outlasted my concrete.*\n\nWhich Aristotelian concept is most directly established through this boast?",
+          "Read this opening speech from an unseen modern tragedy:\n\n**CHIEF ENGINEER:** *Twenty years I've taught this valley where water belongs. Let the hydrologists fret over their charts—no river has ever outlasted my concrete.*\n\nWhich classical tragic concept is most directly established through this boast?",
         options: [
           "Hubris, displaying overweening pride that blinds the protagonist to human and natural limits.",
           "Catharsis, offering spectators peaceful emotional release after watching catastrophic loss conclude.",
@@ -2275,7 +2275,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Evaluate",
         guideRef: "subtext-dialogue-tragedy-comedy",
         question:
-          "In classical tragedies such as Sophocles's *Oedipus Rex* [Example text — not a set text], why does **anagnorisis** typically arrive **after** the irreversible reversal (*peripeteia*) rather than early enough to prevent disaster?",
+          "In classical tragedies such as Sophocles's *Oedipus Rex* [Example text — not a set text], why does **anagnorisis** typically arrive only once catastrophe is irreversible (in *Oedipus* coinciding with the *peripeteia*) rather than early enough to prevent disaster?",
         options: [
           "Because classical playwrights struggled to pace Act I exposition clearly enough for audiences to follow.",
           "Because discovering truth early would turn the play into an expressionist memory drama with distorted lights.",
@@ -2284,7 +2284,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "When **anagnorisis** strikes only after **peripeteia** has already locked catastrophe in place, the devastating gap between human insight and irreversible consequence heightens both pity and fear—propelling spectators toward **catharsis**. Early discovery would dissolve tragedy into solvable thriller or melodrama.",
+          "When **anagnorisis** strikes only once catastrophe is locked in place (in *Oedipus* simultaneously with the **peripeteia**, as Aristotle praised), the devastating gap between human insight and irreversible consequence heightens both pity and fear—propelling spectators toward **catharsis**. Early discovery would dissolve tragedy into solvable thriller or melodrama.",
         hints: [
           "Imagine what would happen to tragic dread if Oedipus solved the mystery safely in Scene 1 before any harm occurred.",
           "Link the cruel timing of late recognition directly to irreversible consequence and Aristotelian pity and fear.",
@@ -2701,7 +2701,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Evaluate",
         guideRef: "subtext-dialogue-tragedy-comedy",
         question:
-          "Under the May 2026 IB English A: Literature **Paper 2** criteria (25 marks total, including **Criterion B2: Comparison and Contrast = 5 marks**), you compare a dramatic monologue poem and a stage play on how speakers conceal self-deception. Which comparative body-paragraph strategy best secures Band 5 in **Criterion B2**?",
+          "Under the May 2026 IB English A: Literature **Paper 2** criteria (25 marks total, including **Criterion B2: Comparative Analysis = 5 marks**), you compare a dramatic monologue poem and a stage play on how speakers conceal self-deception. Which comparative body-paragraph strategy best secures Band 5 in **Criterion B2**?",
         options: [
           "Write the entire first half of the essay solely on the poem and the entire second half solely on the play with one linking sentence at the end.",
           "Synthesise both texts point-by-point around shared tensions (e.g. polished rhetoric vs ironic cracks), explicitly contrasting poetic lineation/persona against theatrical subtext/blocking.",
@@ -2710,7 +2710,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "To earn Band 5 in **Paper 2 Criterion B2 (Comparison and Contrast, 5 marks out of 25)**, sustain integrated **point-by-point comparison** that weighs *medium-specific* craft differences—such as how a poet uses disguised rhyme or enjambment to crack a persona's rhetoric versus how a playwright uses contradictory kinesics, pauses, and proxemics onstage. Block-by-block summaries isolate texts and cap comparative marks.",
+          "To earn Band 5 in **Paper 2 Criterion B2 (Comparative Analysis, 5 marks out of 25)**, sustain integrated **point-by-point comparison** that weighs *medium-specific* craft differences—such as how a poet uses disguised rhyme or enjambment to crack a persona's rhetoric versus how a playwright uses contradictory kinesics, pauses, and proxemics onstage. Block-by-block summaries isolate texts and cap comparative marks.",
         hints: [
           "Compare block-by-block essays ('Half 1 = Text A, Half 2 = Text B') against integrated point-by-point synthesis.",
           "Look for explicit attention to medium-specific differences between poetry and live drama.",

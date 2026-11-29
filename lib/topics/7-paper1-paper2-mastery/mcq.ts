@@ -468,7 +468,7 @@ export const mcqPapers: Paper[] = [
           "Reject literal sequence summaries, vague device labels, and generic reader-sympathy claims.",
         ],
         explanation:
-          "A Band 5 thesis establishes a surface-versus-depth tension ('brisk efficiency' vs 'lingering tactile gesture'), names interlocking craft ('contrasting mechanical destruction with... tactile gesture'), and delivers a conceptual implication about institutional erasure and personal memory. Students often settle for a Band 3 trap that merely restates the prompt using 'shows' or generic sympathy.",
+          "A Band 5 thesis establishes a surface-versus-depth tension ('crisp bureaucratic disposal' vs 'one lingering tactile gesture') and delivers a conceptual implication ('memory resisting erasure'). Students often settle for a Band 3 trap that merely restates the prompt using 'shows' or generic sympathy.",
       },
     ],
   },
@@ -493,7 +493,7 @@ export const mcqPapers: Paper[] = [
           "What are the official IB Diploma English A: Literature specifications for **Paper 2** across SL and HL?",
         options: [
           "1 hour 15 minutes; open book; 1 of 2 prompts; 20 marks; 30% SL / 20% HL.",
-          "1 hour 45 minutes; closed book; 1 of 4 prompts on 2 works; 30 marks; 35% SL / 25% HL.",
+          "1 hour 45 minutes; closed book; 1 of 4 prompts on 2 works; 25 marks; 35% SL / 25% HL.",
           "2 hours 15 minutes; closed book; 2 of 4 prompts on 3 works; 40 marks; 35% SL / 35% HL.",
           "1 hour 45 minutes; open book; 1 of 6 prompts on 2 works; 30 marks; 25% SL / 35% HL.",
         ],
@@ -503,7 +503,7 @@ export const mcqPapers: Paper[] = [
           "Check whether texts are permitted in the Paper 2 exam hall.",
         ],
         explanation:
-          "Paper 2 lasts 1 hour 45 minutes (105 minutes), is strictly closed book, offers 1 of 4 unseen general prompts on 2 studied works, totals 30 marks (A10/B10/C5/D5), and weighs 35% at SL and 25% at HL.",
+          "Paper 2 lasts 1 hour 45 minutes (105 minutes), is strictly closed book, offers 1 of 4 unseen general prompts on 2 studied works, totals 25 marks (A5/B1 5/B2 5/C5/D5), and weighs 35% at SL and 25% at HL.",
       },
       {
         id: "7-paper1-paper2-mastery-m2-q02",
@@ -628,20 +628,20 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Identify",
         guideRef: "paper2-comparative-prompts",
         question:
-          "What percentage of the total **Paper 2** score (30 marks) is carried jointly by **Criterion A (10m)** and **Criterion B (10m)**?",
+          "What percentage of the total **Paper 2** score (25 marks) is carried jointly by **Criterion A (5m)** and **Criterion B (B1 5m + B2 5m)**?",
         options: [
-          "66.7% (two-thirds of the entire Paper 2 mark).",
+          "60.0% (three-fifths of the entire Paper 2 mark).",
           "50.0% (exactly half of the Paper 2 mark).",
           "75.0% (three-quarters of the Paper 2 mark).",
           "40.0% (two-fifths of the Paper 2 mark).",
         ],
         answerIndex: 0,
         hints: [
-          "Add Criterion A (10) and Criterion B (10), then divide by the Paper 2 maximum of 30 marks.",
-          "20 divided by 30 reduces to 2/3.",
+          "Add Criterion A (5) and Criterion B (B1 5 + B2 5), then divide by the Paper 2 maximum of 25 marks.",
+          "15 divided by 25 reduces to 3/5.",
         ],
         explanation:
-          "Criteria A (10) and B (10) total 20 out of 30 marks, or 66.7%. Neglecting craft comparison under Criterion B forfeits up to a third of the entire Paper 2 exam.",
+          "Criteria A (5) and B (B1 5 + B2 5) total 15 out of 25 marks, or 60%. Neglecting craft analysis and comparison under Criterion B forfeits up to 40% of the entire Paper 2 exam.",
       },
       {
         id: "7-paper1-paper2-mastery-m2-q08",
@@ -674,20 +674,20 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Determine",
         guideRef: "paper2-comparative-prompts",
         question:
-          "An **SL** Literature student studies the minimum **9 works** across DP1–DP2 and selects 2 works for their Individual Oral. How many studied works remain eligible for Paper 2?",
+          "An **SL** Literature student studies the minimum **7 works** across DP1–DP2 and selects 2 works for their Individual Oral. How many studied works remain eligible for Paper 2?",
         options: [
-          "6 works, because SL candidates must also exclude one work for an HL Essay.",
-          "7 works, since only the 2 Individual Oral works are locked out at SL.",
-          "9 works, because the non-overlap rule applies exclusively to Higher Level.",
-          "5 works, because translated works cannot be used in Paper 2.",
+          "4 works, because SL candidates must also exclude one work for an HL Essay.",
+          "5 works, since only the 2 Individual Oral works are locked out at SL.",
+          "7 works, because the non-overlap rule applies exclusively to Higher Level.",
+          "3 works, because translated works cannot be used in Paper 2.",
         ],
         answerIndex: 1,
         hints: [
           "Does Standard Level include an HL Essay?",
-          "Subtract the 2 IO works from the minimum 9 studied SL works.",
+          "Subtract the 2 IO works from the minimum 7 studied SL works.",
         ],
         explanation:
-          "SL students do not write an HL Essay; subtracting their 2 Individual Oral works from 9 studied works leaves 7 eligible works for Paper 2 (both original English and translated works are allowed).",
+          "SL students do not write an HL Essay; subtracting their 2 Individual Oral works from 7 studied works leaves 5 eligible works for Paper 2 (both original English and translated works are allowed).",
       },
       {
         id: "7-paper1-paper2-mastery-m2-q10",
@@ -815,17 +815,17 @@ export const mcqPapers: Paper[] = [
           "A Paper 2 candidate writes four insightful paragraphs on Work 1 and only one brief, hurried paragraph on Work 2 before concluding. Which criterion suffers the sharpest direct structural penalty for this **80/20 imbalance**?",
         options: [
           "Criterion D exclusively, because the unbalanced paragraphs cause spelling errors.",
-          "Criterion C (as well as capping comparative depth in A and B), since Paper 2 requires balanced, focused treatment of both works.",
+          "Criterion C (as well as capping depth in B1 and B2), since Paper 2 requires balanced, focused treatment of both works.",
           "None of the criteria, provided the four paragraphs on Work 1 demonstrate Band 5 craft.",
           "Only Criterion B, because Criterion A does not consider how both works are compared.",
         ],
         answerIndex: 1,
         hints: [
           "Check the wording of Paper 2 Criterion C: 'How well structured, balanced and focused is the presentation of ideas?'",
-          "Notice that an 80/20 split also limits comparative insight in Criteria A and B.",
+          "Notice that an 80/20 split also limits analysis and comparison in Criterion B (B1 and B2).",
         ],
         explanation:
-          "Paper 2 Criterion C explicitly assesses *balance* alongside structure and focus; a severe 80/20 skew directly depresses Criterion C while simultaneously starving the comparative demands of Criteria A and B.",
+          "Paper 2 Criterion C explicitly assesses *balance* alongside structure and focus; a severe 80/20 skew directly depresses Criterion C while simultaneously starving the analysis and comparison demands of Criteria B1 and B2.",
       },
       {
         id: "7-paper1-paper2-mastery-m2-q16",
@@ -839,7 +839,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "20 marks total: four criteria of 5 marks each (A, B, C, and D).",
           "40 marks total: four criteria of 10 marks each (A, B, C, and D).",
-          "25 marks total: five criteria of 5 marks each (A, B1 Analysis & Evaluation, B2 Comparison & Contrast, C, and D).",
+          "25 marks total: five criteria of 5 marks each (A, B1 Analysis & Evaluation, B2 Comparative Analysis, C, and D).",
           "20 marks total: Criterion A (10 marks), Criterion B (5 marks), and Criterion C (5 marks).",
         ],
         answerIndex: 2,
@@ -848,7 +848,7 @@ export const mcqPapers: Paper[] = [
           "Multiply five equal 5-mark criteria to confirm the exact Paper 2 total.",
         ],
         explanation:
-          "From May 2026 onward, IB Paper 2 is marked out of 25 marks across five equal 5-mark criteria: A (Knowledge, understanding & interpretation = 5), B1 (Analysis & evaluation = 5), B2 (Comparison & contrast = 5), C (Focus & organisation = 5), and D (Language = 5). A common trap is confusing Paper 2's 25-mark structure with Paper 1's 20-mark (SL) or 40-mark (HL) totals.",
+          "From May 2026 onward, IB Paper 2 is marked out of 25 marks across five equal 5-mark criteria: A (Knowledge, understanding & interpretation = 5), B1 (Analysis & evaluation = 5), B2 (Comparative analysis = 5), C (Focus & organisation = 5), and D (Language = 5). A common trap is confusing Paper 2's 25-mark structure with Paper 1's 20-mark (SL) or 40-mark (HL) totals.",
       },
       {
         id: "7-paper1-paper2-mastery-m2-q17",
@@ -908,16 +908,16 @@ export const mcqPapers: Paper[] = [
         options: [
           "Full marks across all five criteria because insightful close reading automatically secures comparison marks.",
           "Severe penalty exclusively in Criterion D because block paragraphs inevitably create grammatical errors.",
-          "Relatively strong Criterion B1 (Analysis & Evaluation) paired with depressed Criterion B2 (Comparison & Contrast) and Criterion C.",
+          "Relatively strong Criterion B1 (Analysis & Evaluation) paired with depressed Criterion B2 (Comparative Analysis) and Criterion C.",
           "Zero marks in Criterion A because the essay discussed two novels from the same literary form.",
         ],
         answerIndex: 2,
         hints: [
-          "Look closely at why May 2026 separates Criterion B1 (Analysis & Evaluation) from Criterion B2 (Comparison & Contrast).",
+          "Look closely at why May 2026 separates Criterion B1 (Analysis & Evaluation) from Criterion B2 (Comparative Analysis).",
           "Consider how walling two works into separate halves harms sustained comparative interplay and cohesion.",
         ],
         explanation:
-          "Because the May 2026 Paper 2 rubric evaluates Analysis & Evaluation (B1 = 5) separately from Comparison & Contrast (B2 = 5) alongside Focus & Organisation (C = 5), standalone close reading in two separate blocks can earn respectable B1 marks yet severely cap B2 and C. A major student trap is believing strong individual text analysis automatically guarantees top comparison marks.",
+          "Because the May 2026 Paper 2 rubric evaluates Analysis & Evaluation (B1 = 5) separately from Comparative Analysis (B2 = 5) alongside Focus & Organisation (C = 5), standalone close reading in two separate blocks can earn respectable B1 marks yet severely cap B2 and C. A major student trap is believing strong individual text analysis automatically guarantees top comparison marks.",
       },
       {
         id: "7-paper1-paper2-mastery-m2-q20",
@@ -930,7 +930,7 @@ export const mcqPapers: Paper[] = [
           "An unseen Paper 2 prompt asks: *'Discuss how and to what effect silence operates in two works you have studied.'* If a candidate lists thematic motives for characters' silences but never analyses stylistic, structural, or staging craft, which criteria lose marks most sharply under the **May 2026** rubric?",
         options: [
           "Criterion D only, because discussing silence reduces overall academic vocabulary range.",
-          "Criterion B1 (Analysis & Evaluation) and Criterion B2 (Comparison & Contrast), since 'how and to what effect' demands comparative craft evaluation.",
+          "Criterion B1 (Analysis & Evaluation) and Criterion B2 (Comparative Analysis), since 'how and to what effect' demands comparative craft evaluation.",
           "None of the criteria, provided both works genuinely contain scenes where characters stop speaking.",
           "Criterion C exclusively, because thematic lists always exceed the official Paper 2 word limit.",
         ],
@@ -1192,20 +1192,20 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Compare",
         guideRef: "rubric-mastery-crit-a-d",
         question:
-          "How does the mark distribution of **Paper 1** (20 marks per essay) compare with **Paper 2** (30 marks)?",
+          "How does the mark distribution of **Paper 1** (20 marks per essay) compare with **Paper 2** (25 marks)?",
         options: [
           "Paper 1 weights Criterion D twice as heavily as Criterion A; Paper 2 weights all four equally.",
-          "Paper 1 weights Criteria A, B, C, and D equally at 5 each; Paper 2 doubles Criteria A and B to 10 each while keeping C and D at 5.",
+          "Paper 1 weights Criteria A, B, C, and D equally at 5 each; Paper 2 keeps A, C and D at 5 each and splits B into B1 and B2 at 5 each.",
           "Paper 1 awards 10 marks each to Criteria C and D; Paper 2 awards 15 marks each to A and B.",
           "Both Paper 1 and Paper 2 award 7.5 marks to every criterion to keep rubrics identical.",
         ],
         answerIndex: 1,
         hints: [
-          "Add up Paper 1: 5 + 5 + 5 + 5 = 20. Now add up Paper 2: 10 + 10 + 5 + 5 = 30.",
-          "Notice which two criteria expand to accommodate whole-work comparative demands on Paper 2.",
+          "Add up Paper 1: 5 + 5 + 5 + 5 = 20. Now add up Paper 2: 5 + 5 + 5 + 5 + 5 = 25.",
+          "Notice which criterion is split in two so that comparison is assessed separately on Paper 2.",
         ],
         explanation:
-          "Paper 1 splits 20 marks evenly (A5, B5, C5, D5), whereas Paper 2 doubles Criterion A (10) and Criterion B (10) — keeping C (5) and D (5) — to reward sustained comparative understanding and craft evaluation across two whole works.",
+          "Paper 1 splits 20 marks evenly (A5, B5, C5, D5), whereas Paper 2 (25 marks) keeps A, C and D at 5 each and splits Criterion B into B1 (analysis and evaluation, 5) and B2 (comparative analysis, 5) to reward craft evaluation and comparison across two whole works.",
       },
       {
         id: "7-paper1-paper2-mastery-m3-q12",
@@ -1412,7 +1412,7 @@ export const mcqPapers: Paper[] = [
           "Notice which specific skill receives its own dedicated 5-mark strand (B2) on Paper 2.",
         ],
         explanation:
-          "Each Paper 1 essay awards 20 marks across four 5-mark criteria (A, B, C, D), whereas May 2026 Paper 2 awards 25 marks across five 5-mark criteria — splitting craft into B1 (Analysis & Evaluation = 5) and B2 (Comparison & Contrast = 5) alongside A (5), C (5), and D (5). A common trap is assuming Paper 2 has the same 20-mark grid as Paper 1 or overlooking B2 as an independent 5-mark band.",
+          "Each Paper 1 essay awards 20 marks across four 5-mark criteria (A, B, C, D), whereas May 2026 Paper 2 awards 25 marks across five 5-mark criteria — splitting craft into B1 (Analysis & Evaluation = 5) and B2 (Comparative Analysis = 5) alongside A (5), C (5), and D (5). A common trap is assuming Paper 2 has the same 20-mark grid as Paper 1 or overlooking B2 as an independent 5-mark band.",
       },
     ],
   },
@@ -1909,7 +1909,7 @@ export const mcqPapers: Paper[] = [
           "Under the **May 2026 IB Paper 2** rubric (25 marks total), which five assessment criteria are each weighted equally at **5 marks**?",
         options: [
           "A (Plot Recall), B1 (Historical Context), B2 (Biography), C (Word Count), and D (Spelling).",
-          "A (Knowledge, Understanding & Interpretation), B1 (Analysis & Evaluation), B2 (Comparison & Contrast), C (Focus & Organisation), and D (Language).",
+          "A (Knowledge, Understanding & Interpretation), B1 (Analysis & Evaluation), B2 (Comparative Analysis), C (Focus & Organisation), and D (Language).",
           "A (Personal Reflection), B1 (Quotation Length), B2 (Genre Identification), C (Introduction), and D (Handwriting).",
           "A (Knowledge & Interpretation), B1 (Oral Delivery), B2 (Global Issues), C (Outline Quality), and D (Vocabulary).",
         ],
@@ -1919,7 +1919,7 @@ export const mcqPapers: Paper[] = [
           "Eliminate criteria that belong to the Individual Oral (Global Issues / Oral Delivery) or non-IB myths (Word Count / Biography).",
         ],
         explanation:
-          "May 2026 Paper 2 assesses five equal 5-mark criteria totaling 25 marks: A (Knowledge, Understanding & Interpretation), B1 (Analysis & Evaluation), B2 (Comparison & Contrast), C (Focus & Organisation), and D (Language). A common trap is confusing Paper 2's criteria with the Individual Oral's Global Issue focus.",
+          "May 2026 Paper 2 assesses five equal 5-mark criteria totaling 25 marks: A (Knowledge, Understanding & Interpretation), B1 (Analysis & Evaluation), B2 (Comparative Analysis), C (Focus & Organisation), and D (Language). A common trap is confusing Paper 2's criteria with the Individual Oral's Global Issue focus.",
       },
       {
         id: "7-paper1-paper2-mastery-m5-q02",
@@ -2044,7 +2044,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Evaluate",
         guideRef: "paper2-comparative-prompts",
         question:
-          "Under **May 2026 Paper 2 Criterion B2 (Comparison & Contrast = 5 marks)**, why does arguing that two works handle a theme in *completely identical ways* hold a script back from Band 5?",
+          "Under **May 2026 Paper 2 Criterion B2 (Comparative Analysis = 5 marks)**, why does arguing that two works handle a theme in *completely identical ways* hold a script back from Band 5?",
         options: [
           "Because Band 5 rewards nuanced divergence within similarity, showing how distinct forms or lenses reshape a shared concern.",
           "Because IB examiners require Paper 2 candidates to prove their two studied works share zero thematic similarities.",
@@ -2057,7 +2057,7 @@ export const mcqPapers: Paper[] = [
           "Think about the rich analytical tension created when two authors share a concern yet deploy opposite forms or resolutions.",
         ],
         explanation:
-          "Top-band Criterion B2 (Comparison & Contrast) explicitly rewards illuminating *divergence within similarity* — demonstrating how different forms, narrative lenses, or cultural eras transform a shared human concern into distinct effects. Students often fall into the trap of smoothing away every difference just to force superficial neatness.",
+          "Top-band Criterion B2 (Comparative Analysis) explicitly rewards illuminating *divergence within similarity* — demonstrating how different forms, narrative lenses, or cultural eras transform a shared human concern into distinct effects. Students often fall into the trap of smoothing away every difference just to force superficial neatness.",
       },
       {
         id: "7-paper1-paper2-mastery-m5-q08",
@@ -2320,7 +2320,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Calculate",
         guideRef: "paper2-comparative-prompts",
         question:
-          "Under the **May 2026 IB Paper 2** rubric (25 marks total: A 5, B1 5, B2 5, C 5, D 5), what exact percentage of the total Paper 2 mark is controlled jointly by **Criterion B1 (Analysis & Evaluation)** and **Criterion B2 (Comparison & Contrast)**?",
+          "Under the **May 2026 IB Paper 2** rubric (25 marks total: A 5, B1 5, B2 5, C 5, D 5), what exact percentage of the total Paper 2 mark is controlled jointly by **Criterion B1 (Analysis & Evaluation)** and **Criterion B2 (Comparative Analysis)**?",
         options: [
           "25% (5 out of 20 marks total).",
           "50% (12.5 out of 25 marks total).",

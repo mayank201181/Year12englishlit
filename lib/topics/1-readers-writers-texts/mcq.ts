@@ -1031,18 +1031,18 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Determine",
         guideRef: "learner-portfolio-craft",
         question:
-          "An HL English A: Literature student studies the minimum **13 works**. After locking 2 works for their Individual Oral and 1 distinct work for their HL Essay, how many studied works remain legally eligible for Paper 2 — and how many minimum distinct works are committed across all three components?",
+          "An HL English A: Literature student studies the minimum **10 works**. After locking 2 works for their Individual Oral and 1 distinct work for their HL Essay, how many studied works remain legally eligible for Paper 2 — and how many minimum distinct works are committed across all three components?",
         options: [
-          "11 works remain eligible; at least 4 distinct works are committed across IO, HL Essay, and Paper 2.",
-          "10 works remain eligible; at least 5 distinct works are committed across IO, HL Essay, and Paper 2.",
-          "9 works remain eligible; at least 6 distinct works are committed across IO, HL Essay, and Paper 2.",
-          "13 works remain eligible; works may be freely recycled across Paper 2 and the HL Essay.",
+          "8 works remain eligible; at least 4 distinct works are committed across IO, HL Essay, and Paper 2.",
+          "7 works remain eligible; at least 5 distinct works are committed across IO, HL Essay, and Paper 2.",
+          "6 works remain eligible; at least 6 distinct works are committed across IO, HL Essay, and Paper 2.",
+          "10 works remain eligible; works may be freely recycled across Paper 2 and the HL Essay.",
         ],
         answerIndex: 1,
         explanation:
-          "At HL, 2 IO works + 1 HL Essay work = 3 locked works, leaving 13 − 3 = 10 eligible works for Paper 2. Adding the 2 works written on in Paper 2 commits at least 2 + 1 + 2 = 5 completely distinct works.",
+          "At HL, 2 IO works + 1 HL Essay work = 3 locked works, leaving 10 − 3 = 7 eligible works for Paper 2. Adding the 2 works written on in Paper 2 commits at least 2 + 1 + 2 = 5 completely distinct works.",
         hints: [
-          "Subtract the locked works (2 for IO + 1 for HL Essay) from 13.",
+          "Subtract the locked works (2 for IO + 1 for HL Essay) from 10.",
           "Then sum the works used in IO (2), HL Essay (1), and Paper 2 (2) with zero overlap.",
         ],
       },
@@ -1238,18 +1238,18 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Identify",
         guideRef: "learner-portfolio-craft",
         question:
-          "Under IB English A: Literature FA2021 syllabus rules, what are the exact minimum **works in translation** required at SL versus HL?",
+          "Under the current IB English A: Literature rules (minimums revised for exams from May 2026), what are the exact minimum **works in translation** required at SL versus HL?",
         options: [
           "SL requires at least 1 work in translation; HL requires at least 2 works in translation.",
-          "SL requires at least 2 works in translation; HL requires at least 3 works in translation.",
+          "SL requires at least 3 works in translation; HL requires at least 5 works in translation.",
           "SL requires at least 4 works in translation; HL requires at least 6 works in translation.",
-          "SL requires at least 3 works in translation; HL requires at least 4 works in translation.",
+          "SL requires at least 2 works in translation; HL requires at least 3 works in translation.",
         ],
         answerIndex: 3,
         explanation:
-          "FA2021 Literature syllabus minimums mandate at least 3 works in translation at SL (out of 9+ total works) and at least 4 works in translation at HL (out of 13+ total works).",
+          "Current Literature syllabus minimums (revised for exams from May 2026) mandate at least 2 works in translation at SL (out of 7+ total works) and at least 3 works in translation at HL (out of 10+ total works).",
         hints: [
-          "Recall the syllabus work table: SL total ≥ 9 (≥4 English, ≥? translated); HL total ≥ 13 (≥5 English, ≥? translated).",
+          "Recall the syllabus work table: SL total ≥ 7 (≥3 English, ≥? translated); HL total ≥ 10 (≥4 English, ≥? translated).",
           "Both SL and HL mandate substantial global representation through works in translation.",
         ],
       },
@@ -1307,18 +1307,18 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Evaluate",
         guideRef: "learner-portfolio-craft",
         question:
-          "A school department drafts four candidate **SL** reading lists of 9 works each. Knowing that SL requires at least 3 works in translation, at least 4 works originally in English, and 2 free-choice works, which proposed list violates the **minimum original English** requirement?",
+          "A school department drafts four candidate **SL** reading lists of 7 works each. Knowing that SL requires at least 2 works in translation, at least 3 works originally in English, and 2 free-choice works, which proposed list violates the **minimum original English** requirement?",
         options: [
-          "6 works in translation + 3 works originally in English (total 9 works).",
-          "3 works in translation + 6 works originally in English (total 9 works).",
-          "4 works in translation + 5 works originally in English (total 9 works).",
-          "5 works in translation + 4 works originally in English (total 9 works).",
+          "5 works in translation + 2 works originally in English (total 7 works).",
+          "2 works in translation + 5 works originally in English (total 7 works).",
+          "3 works in translation + 4 works originally in English (total 7 works).",
+          "4 works in translation + 3 works originally in English (total 7 works).",
         ],
         answerIndex: 0,
         explanation:
-          "Every valid SL reading list must include **at least 4 works originally written in English** alongside at least 3 works in translation (with the remaining 2 free-choice works assignable to either category). Assigning 6 translated + only 3 English works falls one short of the 4-English floor. A frequent trap is assuming that exceeding the 3-translated minimum compensates for dropping below 4 original English works.",
+          "Every valid SL reading list must include **at least 3 works originally written in English** alongside at least 2 works in translation (with the remaining 2 free-choice works assignable to either category). Assigning 5 translated + only 2 English works falls one short of the 3-English floor. A frequent trap is assuming that exceeding the 2-translated minimum compensates for dropping below 3 original English works.",
         hints: [
-          "Check each list against BOTH minimums simultaneously: translated ≥ 3 AND original English ≥ 4.",
+          "Check each list against BOTH minimums simultaneously: translated ≥ 2 AND original English ≥ 3.",
           "Remember the 2 free-choice works can top up either side, as long as neither minimum floor is breached.",
         ],
       },
@@ -1334,15 +1334,15 @@ export const mcqPapers: Paper[] = [
         options: [
           "30 marks across four criteria (A10, B10, C5, D5), targeting a combined Criterion B analysis and comparison mark.",
           "20 marks across four criteria (A5, B5, C5, D5), targeting single-text close reading without comparative evaluation.",
-          "25 marks across five equal 5-mark criteria (A, B1, B2, C, D), with cross-text tables directly elevating Criterion B2 (Comparison & Contrast).",
+          "25 marks across five equal 5-mark criteria (A, B1, B2, C, D), with cross-text tables directly elevating Criterion B2 (Comparative Analysis).",
           "40 marks across four 10-mark criteria (A10, B10, C10, D10), matching the exact marking scale of the Individual Oral.",
         ],
         answerIndex: 2,
         explanation:
-          "For May 2026 assessment, Paper 2 is marked out of 25 marks across five 5-mark criteria: A (Knowledge, Understanding & Interpretation), B1 (Analysis & Evaluation), B2 (Comparison & Contrast), C (Focus & Organisation), and D (Language). A widespread student trap is quoting the outdated 30-mark total or confusing Paper 2 with the 40-mark Individual Oral.",
+          "For May 2026 assessment, Paper 2 is marked out of 25 marks across five 5-mark criteria: A (Knowledge, Understanding & Interpretation), B1 (Analysis & Evaluation), B2 (Comparative Analysis), C (Focus & Organisation), and D (Language). A widespread student trap is quoting the outdated 30-mark total or confusing Paper 2 with the 40-mark Individual Oral.",
         hints: [
           "Count all five criteria under the May 2026 Paper 2 rubric: A, B1, B2, C, and D.",
-          "Each of the five criteria is worth 5 marks — and notice B2 is dedicated specifically to Comparison & Contrast.",
+          "Each of the five criteria is worth 5 marks — and notice B2 is dedicated specifically to Comparative Analysis.",
         ],
       },
       {
@@ -1410,7 +1410,7 @@ export const mcqPapers: Paper[] = [
         explanation:
           "Pairing works with genuine formal, tonal, or ideological friction — for example, a stark domestic drama beside an ironic lyric novel — unlocks illuminating comparison and contrast of *how* differing craft choices handle a shared concept. A common student trap is chasing superficial plot twins (“both protagonists leave home”), which reduces Paper 2 comparison to repetitive listing.",
         hints: [
-          "Think about what generates sharp Criterion B2 (Comparison & Contrast) analysis: repeating the same point twice, or exposing meaningful differences in craft?",
+          "Think about what generates sharp Criterion B2 (Comparative Analysis) analysis: repeating the same point twice, or exposing meaningful differences in craft?",
           "Eliminate claims that forbid similarities entirely or remove the need for closed-book micro-evidence.",
         ],
       },
@@ -2590,11 +2590,11 @@ export const mcqPapers: Paper[] = [
           "It lets you bring those four-sentence printed friction notes directly into the Paper 2 examination hall as an official outline.",
           "It replaces the need to analyse literary craft in Criterion B1 because Criterion B2 rewards plot comparisons alone.",
           "It guarantees automatic full marks in Criterion D by supplying memorised transitional adjectives unrelated to either text.",
-          "It trains you to articulate sustained, craft-based contrasts between two works, directly targeting Criterion B2 (Comparison & Contrast) alongside B1 (Analysis & Evaluation).",
+          "It trains you to articulate sustained, craft-based contrasts between two works, directly targeting Criterion B2 (Comparative Analysis) alongside B1 (Analysis & Evaluation).",
         ],
         answerIndex: 3,
         explanation:
-          "With Paper 2 (May 2026) awarding 5 dedicated marks specifically to **Criterion B2 (Comparison & Contrast)** alongside 5 marks to **Criterion B1 (Analysis & Evaluation)**, rehearsing sharp cross-text craft contrasts in Conceptual Friction Notes builds integrated comparative paragraphs ready for closed-book deployment. A common trap is writing two separate mini-essays stapled together (“Text A, then Text B”), which starves B2.",
+          "With Paper 2 (May 2026) awarding 5 dedicated marks specifically to **Criterion B2 (Comparative Analysis)** alongside 5 marks to **Criterion B1 (Analysis & Evaluation)**, rehearsing sharp cross-text craft contrasts in Conceptual Friction Notes builds integrated comparative paragraphs ready for closed-book deployment. A common trap is writing two separate mini-essays stapled together (“Text A, then Text B”), which starves B2.",
         hints: [
           "Remember that Paper 2 is strictly closed book — no notes enter the exam room.",
           "Look at the dedicated May 2026 criterion rewarding sustained comparative interplay: Criterion B2 (5 marks).",
@@ -2700,19 +2700,19 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Determine",
         guideRef: "learner-portfolio-craft",
         question:
-          "An **SL** English A: Literature candidate studies the minimum **9 works**. Under the strict **Non-Overlap Work Rule**, how many minimum completely distinct works are actively deployed across the Individual Oral and Paper 2 combined — and how many of the 9 studied works remain legally eligible for Paper 2 once the IO is locked?",
+          "An **SL** English A: Literature candidate studies the minimum **7 works**. Under the strict **Non-Overlap Work Rule**, how many minimum completely distinct works are actively deployed across the Individual Oral and Paper 2 combined — and how many of the 7 studied works remain legally eligible for Paper 2 once the IO is locked?",
         options: [
-          "2 distinct works deployed combined; 9 works remain legally eligible for Paper 2.",
-          "5 distinct works deployed combined; 6 works remain legally eligible for Paper 2.",
-          "3 distinct works deployed combined; 8 works remain legally eligible for Paper 2.",
-          "4 distinct works deployed combined (2 IO + 2 Paper 2); 7 works remain legally eligible for Paper 2.",
+          "2 distinct works deployed combined; 7 works remain legally eligible for Paper 2.",
+          "5 distinct works deployed combined; 4 works remain legally eligible for Paper 2.",
+          "3 distinct works deployed combined; 6 works remain legally eligible for Paper 2.",
+          "4 distinct works deployed combined (2 IO + 2 Paper 2); 5 works remain legally eligible for Paper 2.",
         ],
         answerIndex: 3,
         explanation:
-          "At SL (no HL Essay), locking 2 distinct works for the Individual Oral leaves 9 − 2 = **7** eligible works for Paper 2, where the candidate writes on 2 other distinct works — committing at least 2 + 2 = **4** completely separate works. A frequent trap is quoting the HL totals (5 deployed works; 10 eligible out of 13) on an SL question.",
+          "At SL (no HL Essay), locking 2 distinct works for the Individual Oral leaves 7 − 2 = **5** eligible works for Paper 2, where the candidate writes on 2 other distinct works — committing at least 2 + 2 = **4** completely separate works. A frequent trap is quoting the HL totals (5 deployed works; 7 eligible out of 10) on an SL question.",
         hints: [
           "Remember SL has NO HL Essay — only Individual Oral (2 works) and Paper 2 (2 distinct works).",
-          "Subtract the 2 locked IO works from the 9 minimum SL studied works.",
+          "Subtract the 2 locked IO works from the 7 minimum SL studied works.",
         ],
       },
       {
@@ -2801,7 +2801,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Although Paper 2 permits comparing two works of the same form, curating a formally diverse 3–4 work Reserve gives maximum prompt agility across the 4 unseen questions AND deepens Criterion B1 (Analysis) and B2 (Comparison & Contrast) by contrasting how medium-specific craft (staging/lighting vs focalization vs verse form) reshapes shared tensions. A common trap is mistakenly thinking same-form comparison is banned, or overlooking form as a comparative lever.",
+          "Although Paper 2 permits comparing two works of the same form, curating a formally diverse 3–4 work Reserve gives maximum prompt agility across the 4 unseen questions AND deepens Criterion B1 (Analysis) and B2 (Comparative Analysis) by contrasting how medium-specific craft (staging/lighting vs focalization vs verse form) reshapes shared tensions. A common trap is mistakenly thinking same-form comparison is banned, or overlooking form as a comparative lever.",
         hints: [
           "Think of TWO advantages of formal variety in your 3–4 work Paper 2 Reserve: prompt flexibility AND medium-specific craft contrast.",
           "Remember Paper 2 does NOT ban comparing two novels, nor does it award automatic bonus marks or waive quotations.",

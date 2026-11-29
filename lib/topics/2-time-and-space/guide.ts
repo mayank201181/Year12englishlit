@@ -9,7 +9,7 @@ export const guide: TopicGuide = {
   summary:
     "Explore how historical, cultural, and geographical contexts shape both the creation and changing reception of literary works, how spaces encode power, how translation acts as interpretation, and how to integrate context analytically without biographical or historical fallacy.",
   intro:
-    "No literary text floats in a vacuum, yet no great work stays imprisoned inside the year it was published. **Area of Exploration 2: Time and Space** invites you to examine a fertile two-way relationship: how a work emerges from particular historical, cultural, and spatial realities (*context of production*), and how readers in other centuries, geographies, and languages remake its meaning (*context of reception*). Because the IB English A: Literature course requires you to study **works in translation** alongside works originally written in English (at least **3 translated works at SL** and **4 at HL**), you will also learn to read translation as a deliberate craft rather than transparent glass—and to weave cultural context directly into close textual analysis without falling into biography-hunting or textbook history dumps.",
+    "No literary text floats in a vacuum, yet no great work stays imprisoned inside the year it was published. **Area of Exploration 2: Time and Space** invites you to examine a fertile two-way relationship: how a work emerges from particular historical, cultural, and spatial realities (*context of production*), and how readers in other centuries, geographies, and languages remake its meaning (*context of reception*). Because the IB English A: Literature course requires you to study **works in translation** alongside works originally written in English (at least **2 translated works at SL** and **3 at HL**), you will also learn to read translation as a deliberate craft rather than transparent glass—and to weave cultural context directly into close textual analysis without falling into biography-hunting or textbook history dumps.",
   guide: [
     {
       id: "production-reception-contexts",
@@ -217,9 +217,9 @@ export const guide: TopicGuide = {
           "Version 1 makes the line effortlessly fluent for an Anglophone reader (**porch**, **homesickness**), yet it erases the specific architectural threshold (*engawa*) and the pungent tactile compound (*salt-wind*). Version 2 asks the reader to step toward the source culture, preserving rhythmic weight and cultural specificity at the cost of instant familiarity. **Every translation is an interpretive act—never a neutral photocopy.**",
       },
       body:
-        "A defining pillar of IB Diploma English A: Literature (First Assessment 2021) is the mandatory study of **works in translation**:\n\n" +
-        "- **Standard Level (SL):** Minimum **9 works total** — at least **4** originally written in English (PRL), at least **3** works in translation (PRL), and **2** free-choice works (across at least 3 forms, 3 periods, and 3 countries/regions).\n" +
-        "- **Higher Level (HL):** Minimum **13 works total** — at least **5** originally written in English (PRL), at least **4** works in translation (PRL), and **4** free-choice works (across all 4 forms, at least 3 periods, and at least 4 countries/regions).\n" +
+        "A defining pillar of IB Diploma English A: Literature (First Assessment 2021) is the mandatory study of **works in translation** (minimums revised for exams from May 2026):\n\n" +
+        "- **Standard Level (SL):** Minimum **7 works total** — at least **5** from the PRL (at least **3** originally written in English and at least **2** works in translation), and **2** free-choice works (across at least 3 forms, 3 periods, and 3 countries/regions).\n" +
+        "- **Higher Level (HL):** Minimum **10 works total** — at least **7** from the PRL (at least **4** originally written in English and at least **3** works in translation), and **3** free-choice works (across all 4 forms, at least 3 periods, and at least 4 countries/regions).\n" +
         "- **Individual Oral (IA — SL & HL):** You MUST examine your Global Issue across **1 work originally written in English** and **1 work in translation**.\n\n" +
         "Reading a translated work demands **translational awareness**. Translation scholar **Lawrence Venuti** mapped two classic orientations along a spectrum:\n\n" +
         "- **Domestication:** Adapting foreign idioms, syntax, names, and cultural references into smooth, idiomatic target-language English so the translation feels 'invisible' and native. *Gain:* immediate readability and rhythmic fluency. *Risk:* cultural flattening or erasing the distinctive worldview of the source culture.\n" +
@@ -293,7 +293,7 @@ export const guide: TopicGuide = {
         },
       ],
       keyPoints: [
-        "IB Literature mandates at least **3 translated works at SL** (out of min 9) and **4 translated works at HL** (out of min 13), plus **1 English + 1 translated work** in every Individual Oral.",
+        "IB Literature mandates at least **2 translated works at SL** (out of min 7) and **3 translated works at HL** (out of min 10), plus **1 English + 1 translated work** in every Individual Oral.",
         "Translation is an **interpretive act**: no translation is completely transparent, and every version balances loss and gain.",
         "**Domestication** prioritises smooth target-culture fluency; **foreignisation** retains source-culture distinctiveness and resists cultural erasure.",
         "Always read the **translator's preface and footnotes**, and comment strictly on visible features of your studied translation rather than guessing about a source language you cannot read.",
@@ -436,12 +436,12 @@ export const guide: TopicGuide = {
         back: "How maps, segregated clubs, plantations, renaming, and imperial architecture encode authority—and how texts negotiate, expose, or subvert spatial domination.",
       },
       {
-        front: "IB SL Minimum Work Requirements (FA2021)",
-        back: "Minimum **9 works total**: at least **4** originally in English (PRL), at least **3** works in translation (PRL), and **2** free-choice works (spanning ≥3 forms, ≥3 periods, ≥3 countries/regions).",
+        front: "IB SL Minimum Work Requirements (from May 2026)",
+        back: "Minimum **7 works total**: at least **5** from the PRL (≥**3** originally in English, ≥**2** in translation), and **2** free-choice works (spanning ≥3 forms, ≥3 periods, ≥3 countries/regions).",
       },
       {
-        front: "IB HL Minimum Work Requirements (FA2021)",
-        back: "Minimum **13 works total**: at least **5** originally in English (PRL), at least **4** works in translation (PRL), and **4** free-choice works (spanning all **4 forms**, ≥3 periods, ≥4 countries/regions).",
+        front: "IB HL Minimum Work Requirements (from May 2026)",
+        back: "Minimum **10 works total**: at least **7** from the PRL (≥**4** originally in English, ≥**3** in translation), and **3** free-choice works (spanning all **4 forms**, ≥3 periods, ≥4 countries/regions).",
         level: "HL",
       },
       {
@@ -478,7 +478,7 @@ export const guide: TopicGuide = {
       "Every shift in reception must stay tethered to **concrete textual choices** (diction, irony, staging, silences)—never invent meanings unsupported by the page.",
       "Treat physical settings (domestic, urban, colonial, borderland) as **active symbolic arguments** about class, gender, empire, belonging, and memory.",
       "Most rich literary works neither blindly endorse nor simply preach against their society—they **negotiate** competing values and dramatise unresolved friction.",
-      "Know your official IB translation counts cold: **SL = min 3 translated works (of 9)**; **HL = min 4 translated works (of 13)**; **Individual Oral = 1 original English + 1 translated work**.",
+      "Know your official IB translation counts cold: **SL = min 2 translated works (of 7)**; **HL = min 3 translated works (of 10)**; **Individual Oral = 1 original English + 1 translated work**.",
       "Apply **Lawrence Venuti's spectrum** (**domestication** vs **foreignisation**) to discuss how a translator shapes tone, register, cultural idioms, and rhythm.",
       "Read the **translator's preface and footnotes** of every translated work you study—and NEVER speculate blindly about a source language you cannot read.",
       "Eliminate the **intentional fallacy** (*'the author wanted to…'*) and **biographical fallacy** (*'because the poet was sad…'*) by making textual craft the grammatical subject.",
@@ -522,7 +522,7 @@ export const guide: TopicGuide = {
       "Treating a translated work's English puns, rhymes, or idioms without noticing the translator's mediating role—or conversely, guessing inaccurately about words in a source language you do not know.",
       "Describing setting as literal scenery (*'The house is dark and rainy, which creates a sad mood'*) instead of analysing spatial symbolism (thresholds, confinement, surveillance, social access).",
       "Forgetting to cite the **translator** or check the edition's footnotes when preparing your ≤40-line translated extract for the Individual Oral.",
-      "Confusing **SL** (min 9 works, 3 translated) and **HL** (min 13 works, 4 translated) course plans, or accidentally reusing an IO translated work in Paper 2 (violating the non-overlap rule).",
+      "Confusing **SL** (min 7 works, 2 translated) and **HL** (min 10 works, 3 translated) course plans, or accidentally reusing an IO translated work in Paper 2 (violating the non-overlap rule).",
       "Claiming 'all readers today think X' as a monolithic generalisation instead of recognising diverse cultural and critical reception lenses.",
       "Letting a contextual comparison turn into a sociology essay about historical oppression while starving Criterion B of micro-quotations and form-specific analysis.",
     ],
@@ -602,13 +602,13 @@ export const guide: TopicGuide = {
     ],
     formulas: [
       {
-        name: "SL Portfolio Work Counts (FA2021)",
-        formula: "Min 9 works = ≥4 English (PRL) + ≥3 Translated (PRL) + 2 Free Choice",
+        name: "SL Portfolio Work Counts (from May 2026)",
+        formula: "Min 7 works = ≥5 PRL (≥3 English + ≥2 Translated) + 2 Free Choice",
         note: "Must span ≥3 literary forms, ≥3 time periods, and ≥3 countries/regions (≥2 continents).",
       },
       {
-        name: "HL Portfolio Work Counts (FA2021)",
-        formula: "Min 13 works = ≥5 English (PRL) + ≥4 Translated (PRL) + 4 Free Choice",
+        name: "HL Portfolio Work Counts (from May 2026)",
+        formula: "Min 10 works = ≥7 PRL (≥4 English + ≥3 Translated) + 3 Free Choice",
         note: "Must span all 4 literary forms, ≥3 time periods, and ≥4 countries/regions (≥2 continents).",
         level: "HL",
       },

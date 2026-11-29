@@ -1327,7 +1327,7 @@ export const mcqPapers: Paper[] = [
         level: "HL",
         guideRef: "rhetoric-persona-truth-claims",
         question:
-          "Under the May 2026 IB Paper 2 rubric (25 marks total across Criteria A, B1, B2, C, and D — 5 marks each), which comparative move most directly secures Band 5 on **Criterion B2 (Comparison and Contrast)** when pairing a prose novel and a memoir?",
+          "Under the May 2026 IB Paper 2 rubric (25 marks total across Criteria A, B1, B2, C, and D — 5 marks each), which comparative move most directly secures Band 5 on **Criterion B2 (Comparative Analysis)** when pairing a prose novel and a memoir?",
         options: [
           "Analysing the novel thoroughly in the first half of the essay and reserving the memoir cleanly for the second half",
           "Listing five identical plot events shared by both texts before concluding that both writers value personal honesty",
@@ -1340,7 +1340,7 @@ export const mcqPapers: Paper[] = [
           "Look for integrated comparison that connects distinct literary forms directly to divergent effects.",
         ],
         explanation:
-          "Because Paper 2 allocates a dedicated 5-mark Criterion B2 (out of 25 total) to Comparison and Contrast, Band 5 essays integrate both works continuously, showing how medium-specific craft (such as fictional free indirect discourse versus memoirist epistemic hedging) produces distinct ethical effects. Writing two separate block mini-essays or treating non-fiction as inherently truer than fiction caps comparative evaluation.",
+          "Because Paper 2 allocates a dedicated 5-mark Criterion B2 (out of 25 total) to Comparative Analysis, Band 5 essays integrate both works continuously, showing how medium-specific craft (such as fictional free indirect discourse versus memoirist epistemic hedging) produces distinct ethical effects. Writing two separate block mini-essays or treating non-fiction as inherently truer than fiction caps comparative evaluation.",
       },
     ],
   },
@@ -1535,7 +1535,7 @@ export const mcqPapers: Paper[] = [
         question:
           "Read this unseen three-sentence progression:\n\n> *(1) Every autumn the quarantine jetty handled forty timber schooners from the northern straits. (2) Nurse Halima wiped salt mist from her spectacles and checked the fever tally beside the lantern. (3) Could the harbour master truly sign clearance papers before sunrise when three deckhands were still shivering below deck?*\n\nWhat is the analytical effect of this shift in **psychic distance**?",
         options: [
-          "Progressive inward zoom (Level 1 → Level 3 → Level 4) draws readers from institutional scale into urgent moral conscience",
+          "Progressive inward zoom (Level 1 → Level 2 → Level 4) draws readers from institutional scale into urgent moral conscience",
           "Steady outward retreat (Level 5 → Level 1) cools empathy by turning Halima into an anonymous statistic",
           "Unchanging external focalisation keeps readers clinically locked outside Halima's ethical dilemma",
           "Abrupt temporal prolepsis reveals that the northern schooners will sink later in the winter",
@@ -1925,7 +1925,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 3,
         hints: [
           "Divide a tiny numerator (one second of story time) by a huge denominator (three full pages of text).",
-          "Recall how near-zero pacing speed corresponds to the slowest duration mode on Genette's scale.",
+          "Recall how near-zero pacing speed corresponds to stretch, slower than scene though short of a full descriptive pause.",
         ],
         explanation:
           "When tiny story duration is divided by expansive textual space, pacing speed drops near zero — producing narrative stretch (dilation) that magnifies mortal terror and perceptual hyper-focus. A common student trap is assuming dramatic danger always 'speeds up the pace' when writers often deliberately slow discourse time to intensify suspense.",

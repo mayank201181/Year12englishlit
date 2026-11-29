@@ -550,11 +550,11 @@ export const morePapers: Paper[] = [
           "Recall why HL Paper 2 weighs less than SL Paper 2 (because HL adds the 20% HL Essay).",
         ],
         modelAnswer:
-          "Under the May 2026 structure, Paper 2 totals 25 marks divided evenly across five 5-mark criteria: Criterion A (Knowledge, understanding and interpretation = 5), Criterion B1 (Analysis and evaluation = 5), Criterion B2 (Comparison and contrast = 5), Criterion C (Focus and organisation = 5), and Criterion D (Language = 5). Although SL and HL candidates sit the identical 105-minute closed-book exam, it carries 35% of the final grade at SL versus 25% at HL.",
+          "Under the May 2026 structure, Paper 2 totals 25 marks divided evenly across five 5-mark criteria: Criterion A (Knowledge, understanding and interpretation = 5), Criterion B1 (Analysis and evaluation = 5), Criterion B2 (Comparative analysis = 5), Criterion C (Focus and organisation = 5), and Criterion D (Language = 5). Although SL and HL candidates sit the identical 105-minute closed-book exam, it carries 35% of the final grade at SL versus 25% at HL.",
         markScheme: [
           {
             point: "States 25 marks total and accurately lists all five 5-mark criteria (A: 5, B1: 5, B2: 5, C: 5, D: 5).",
-            keywords: ["25", "b1", "b2", "comparison", "knowledge"],
+            keywords: ["25", "b1", "b2", "comparative", "knowledge"],
           },
           {
             point: "Accurately states the weighting split: 35% at SL and 25% at HL (for the identical 105-minute closed-book paper).",
@@ -693,7 +693,7 @@ export const morePapers: Paper[] = [
         guideRef: "paper2-comparative-prompts",
         marks: 4,
         question:
-          "Under the **May 2026 25-mark Paper 2** rubric, distinguish sharply between **Criterion B1 (Analysis & Evaluation = 5)** and **Criterion B2 (Comparison & Contrast = 5)**, and illustrate with a concrete script profile how a candidate can score high in **B1** while stalling in **Band 2–3** on **B2**.",
+          "Under the **May 2026 25-mark Paper 2** rubric, distinguish sharply between **Criterion B1 (Analysis & Evaluation = 5)** and **Criterion B2 (Comparative Analysis = 5)**, and illustrate with a concrete script profile how a candidate can score high in **B1** while stalling in **Band 2–3** on **B2**.",
         hints: [
           "Define B1's exact scope (depth and evaluative precision of how each author's stylistic, structural, and formal choices construct meaning).",
           "Define B2's exact scope (sustained, insightful evaluation of similarities and differences between the two works' ideas and authorial craft).",

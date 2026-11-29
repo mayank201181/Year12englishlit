@@ -26,7 +26,7 @@ export const mcqPapers: Paper[] = [
           "Unlike the Individual Oral (IA), the HL Essay is sent directly to IB examiners for external marking across four equal 5-mark criteria.",
         ],
         explanation:
-          "The HL Essay is an externally assessed HL-only coursework component worth 20% of the final HL grade and marked out of 20 marks (Criterion A: 5, B: 5, C: 5, D: 5). Paper 2 carries 25% (30 marks), and the Individual Oral is the internal assessment worth 20% at HL (40 marks).",
+          "The HL Essay is an externally assessed HL-only coursework component worth 20% of the final HL grade and marked out of 20 marks (Criterion A: 5, B: 5, C: 5, D: 5). Paper 2 carries 25% (25 marks from May 2026), and the Individual Oral is the internal assessment worth 20% at HL (40 marks).",
       },
       {
         id: "8-hl-essay-criticism-m1-q02",
@@ -67,7 +67,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 2,
         hints: [
           "Recall that the Individual Oral requires 1 English work + 1 translated work, whereas the HL Essay focuses on 1 studied work.",
-          "Any of your 13 HL studied works is eligible as long as you obey the non-overlap rule and cite the translator accurately.",
+          "Any of your HL studied works is eligible as long as you obey the non-overlap rule and cite the translator accurately.",
         ],
         explanation:
           "Candidates may write their HL Essay on either a work originally written in English or a studied work in translation, provided it is not reused in the Individual Oral or Paper 2 (and the IO still retains its own required 1 English + 1 translated pairing).",
@@ -387,7 +387,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "warmup",
         guideRef: "hl-essay-line-of-inquiry",
         question:
-          "When mapping the 13 studied HL works across all four IB English A: Literature assessments, how many studied works are consumed by **Paper 1**?",
+          "When mapping a candidate's 13 studied HL works (the HL minimum is now 10) across all four IB English A: Literature assessments, how many studied works are consumed by **Paper 1**?",
         options: [
           "Two studied works (one prose and one poetry), leaving eight eligible works for Paper 2 and the HL Essay",
           "One studied work in translation, which cannot later be reused in the HL Essay or Individual Oral",
@@ -400,7 +400,7 @@ export const mcqPapers: Paper[] = [
           "Check the 13-work partition formula: 2 (IO) + 1 (HL Essay) + 10 (Paper 2 reserve) = 13.",
         ],
         explanation:
-          "HL Paper 1 (35% of the HL grade, 40 marks) examines two unseen passages, so it consumes zero studied works from the 13-work syllabus — leaving all 13 works partitioned solely among the Individual Oral (2), the HL Essay (1), and the Paper 2 eligible reserve (10, from which 2 are compared for 25 marks). Students often miscalculate their Paper 2 reserve by mistakenly subtracting Paper 1 works from their studied list.",
+          "HL Paper 1 (35% of the HL grade, 40 marks) examines two unseen passages, so it consumes zero studied works from the candidate's 13-work list — leaving all 13 works partitioned solely among the Individual Oral (2), the HL Essay (1), and the Paper 2 eligible reserve (10, from which 2 are compared for 25 marks). Students often miscalculate their Paper 2 reserve by mistakenly subtracting Paper 1 works from their studied list.",
       },
       {
         id: "8-hl-essay-criticism-m1-q19",
@@ -1486,11 +1486,11 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "hl-essay-line-of-inquiry",
         question:
-          "After locking 2 works for the Individual Oral and 1 work for the HL Essay, why does the guide advise preparing **3–4 versatile works** from the remaining 10-work pool for Paper 2 rather than revising only 2?",
+          "After locking 2 works for the Individual Oral and 1 work for the HL Essay, why does the guide advise preparing **3–4 versatile works** from the remaining pool for Paper 2 rather than revising only 2?",
         options: [
           "Because May 2026 Paper 2 requires candidates to compare four separate studied works inside one timed essay",
           "Because if Paper 2 prompts prove awkward, the candidate can legally pull their HL Essay work back as a third backup",
-          "Because preparing only 2 works automatically deducts marks from Criterion B2 (Comparison & Contrast) on Paper 2",
+          "Because preparing only 2 works automatically deducts marks from Criterion B2 (Comparative Analysis) on Paper 2",
           "Because exam-day prompts vary unpredictably, and the non-overlap rule strictly bars rescuing a mismatch with your HL Essay or IO works",
         ],
         answerIndex: 3,
@@ -1499,7 +1499,7 @@ export const mcqPapers: Paper[] = [
           "If your two prepared works clash awkwardly with all four prompts, are you allowed to grab your HL Essay work as a backup? Never!",
         ],
         explanation:
-          "Preparing 3–4 versatile works from the 10-work non-overlapping reserve gives you flexible pairings for whichever unseen Paper 2 prompts appear (worth 25 marks across A5/B1:5/B2:5/C5/D5), because you can NEVER fall back on your HL Essay or IO works under the strict non-overlap rule. Candidates often make the risky trap of revising only two works and panicking if neither fits the exam questions cleanly.",
+          "Preparing 3–4 versatile works from the non-overlapping reserve gives you flexible pairings for whichever unseen Paper 2 prompts appear (worth 25 marks across A5/B1:5/B2:5/C5/D5), because you can NEVER fall back on your HL Essay or IO works under the strict non-overlap rule. Candidates often make the risky trap of revising only two works and panicking if neither fits the exam questions cleanly.",
       },
       {
         id: "8-hl-essay-criticism-m4-q08",
@@ -1750,7 +1750,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "hl-essay-line-of-inquiry",
         question:
-          "When selecting ONE work from the 13-work HL syllabus for the HL Essay, why does a work that provoked genuine **interpretive friction or puzzlement** in your Learner Portfolio typically outscore a 'safe, straightforward' text?",
+          "When selecting ONE work from the HL course list (at least 10 works) for the HL Essay, why does a work that provoked genuine **interpretive friction or puzzlement** in your Learner Portfolio typically outscore a 'safe, straightforward' text?",
         options: [
           "Because IB examiners assign higher scaling multipliers to darker or more difficult canonical texts automatically",
           "Because unresolved ambiguities and stylistic tensions generate perceptive Criterion A insight, counter-readings, and progressive structure",
@@ -2292,7 +2292,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "hl-essay-drafting-rubric",
         question:
-          "Read this 88-word draft HL Essay introduction on an illustrative novel:\n\n*'Domestic spaces often reveal unspoken conflict beneath polite conversation. In her novel, the author explores the IB Concept of Representation through recurring hallways, locked studies, and interrupted dinners across Parts I to III. Throughout the narrative, characters repeatedly struggle to communicate openly while trapped inside rigid social etiquette. This essay will discuss how these domestic settings and conversations appear in three key scenes across the novel.'*\n\nWhat critical Band 5 element is missing from this introduction?",
+          "Read this 66-word draft HL Essay introduction on an illustrative novel:\n\n*'Domestic spaces often reveal unspoken conflict beneath polite conversation. In her novel, the author explores the IB Concept of Representation through recurring hallways, locked studies, and interrupted dinners across Parts I to III. Throughout the narrative, characters repeatedly struggle to communicate openly while trapped inside rigid social etiquette. This essay will discuss how these domestic settings and conversations appear in three key scenes across the novel.'*\n\nWhat critical Band 5 element is missing from this introduction?",
         options: [
           "A sweeping universal opening sentence starting from ancient human civilisation to establish thematic gravity",
           "A clear, arguable interpretive thesis answering the line of inquiry rather than a flat mechanical roadmap",
@@ -2471,17 +2471,17 @@ export const mcqPapers: Paper[] = [
           "Why can a disciplined **1,410-word** HL Essay frequently earn a higher **Criterion D (Language)** score than a sprawling **1,498-word** essay that argues essentially the same points?",
         options: [
           "Because examiners apply an undisclosed penalty whenever a script crosses 1,450 counted words",
-          "Because Criterion D explicitly rewards conciseness, clarity, and syntactic economy — cutting redundant clauses sharpens critical authority",
+          "Because Criterion D rewards very clear, carefully chosen and precise language — cutting redundant clauses sharpens critical authority",
           "Because 1,410-word essays leave room for examiners to add extra rubric bonus points for brevity",
           "Because shorter essays automatically omit complex literary terminology that examiners consider distracting",
         ],
         answerIndex: 1,
         hints: [
-          "Check the Band 5 Criterion D descriptor in Section 4: the very first adjective is *'Concise'*!",
+          "Check the Band 5 Criterion D descriptor in Section 4: it rewards language that is very clear, carefully chosen and precise!",
           "Does stuffing an essay up to 1,498 words with padded phrases add analytical insight, or dilute velocity and precision?",
         ],
         explanation:
-          "Conciseness is an explicit Band 5 Criterion D hallmark: compressing redundant clauses and padding into 1,410 tightly engineered words heightens rhythm, precision, and persuasive velocity while staying well clear of word-count variance near 1,500w. Students often fall into the trap of chasing 1,499 words as though extra volume automatically signals deeper thinking.",
+          "Clear, carefully chosen and precise language is the Band 5 Criterion D hallmark: compressing redundant clauses and padding into 1,410 tightly engineered words heightens rhythm, precision, and persuasive velocity while staying well clear of word-count variance near 1,500w. Students often fall into the trap of chasing 1,499 words as though extra volume automatically signals deeper thinking.",
       },
       {
         id: "8-hl-essay-criticism-m6-q12",

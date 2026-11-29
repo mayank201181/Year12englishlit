@@ -101,7 +101,7 @@ export const TOPIC_META: TopicMeta[] = [
         id: "works-in-translation",
         heading: "Reading Works in Translation: Cultural Nuance & Translator Choices",
         level: "SL",
-        covers: "Mandatory IB Literature strand (min 3 translated works SL / 4 HL): recognising translation as an interpretive act, attending to register, untranslatable cultural idioms, rhythm, and footnotes without treating translated prose/poetry as transparent English.",
+        covers: "Mandatory IB Literature strand (min 2 translated works SL / 3 HL): recognising translation as an interpretive act, attending to register, untranslatable cultural idioms, rhythm, and footnotes without treating translated prose/poetry as transparent English.",
       },
       {
         id: "context-without-fallacy",
@@ -287,7 +287,7 @@ export const TOPIC_META: TopicMeta[] = [
         id: "paper2-comparative-prompts",
         heading: "Paper 2: Unpacking Unseen Prompts Across 2 Studied Works (Closed Book)",
         level: "SL",
-        covers: "SL (35%) & HL (25%): 1h 45m, 30 marks (A10, B10, C5, D5), choosing 1 of 4 unseen prompts on 2 studied works (no texts in exam!). Defining key prompt terms, challenging implicit assumptions, integrating memorized micro-quotations & structural moments, and maintaining balanced comparison throughout.",
+        covers: "SL (35%) & HL (25%): 1h 45m, 25 marks (A5, B1 5, B2 5, C5, D5), choosing 1 of 4 unseen prompts on 2 studied works (no texts in exam!). Defining key prompt terms, challenging implicit assumptions, integrating memorized micro-quotations & structural moments, and maintaining balanced comparison throughout.",
       },
       {
         id: "rubric-mastery-crit-a-d",

@@ -490,7 +490,7 @@ Watch out for the **Goldilocks trap** in the opposite direction too: **over-narr
 ### Official IB Individual Oral Rules (Non-Negotiable)
 - **The Official Prompt:** *"Examine the ways in which the global issue of your choice is presented through the content and form of two of the works that you have studied."*
 - **Mandatory Pairing:** **1 work originally written in English** + **1 work in translation** (both studied in your IB Literature course).
-- **Strict Non-Overlap Rule (SL & HL):** Neither of your 2 IO works may be reused in **Paper 2** — and at HL, neither may be used for your **HL Essay [HL]**! Plan your 9 (SL) or 13 (HL) works early inside your Learner Portfolio.
+- **Strict Non-Overlap Rule (SL & HL):** Neither of your 2 IO works may be reused in **Paper 2** — and at HL, neither may be used for your **HL Essay [HL]**! Plan your 7+ (SL) or 10+ (HL) works early inside your Learner Portfolio.
 - **Extract Ceiling:** Two clean, **unmarked** extracts of **no more than 40 lines each** (≤40 lines). If studying a collection of poems, essays, or short stories, your extract may be one complete short piece (≤40 lines) or an excerpt of ≤40 lines, and the "whole work" means the wider studied body of work by that same author.
 - **10-Bullet Outline:** You may bring ONLY your two clean extracts plus a **maximum 10-bullet-point outline** into the recording (concise conceptual cues and brief phrases — NEVER scripted full paragraphs!).
 - **Exact Timing (15 Minutes Total):** **10 minutes** uninterrupted student presentation + **5 minutes** teacher-led Q&A discussion.
@@ -550,7 +550,7 @@ Unlike Paper 2, the Individual Oral rubric does **not** require forced sentence-
       ],
       keyPoints: [
         "IO official formula: **1 original English work + 1 translated work**, **≤40 lines** per clean extract, **≤10 bullet points**, **10 min talk + 5 min Q&A** = **15 min**, **40 marks** (**A10/B10/C10/D10**).",
-        "Weighting: **SL 30%** of final grade (min 9 works studied); **HL 20%** of final grade (min 13 works studied).",
+        "Weighting: **SL 30%** of final grade (min 7 works studied); **HL 20%** of final grade (min 10 works studied).",
         "Protect **double balance**: ~50/50 split between Work 1 and Work 2, AND balanced micro extract close-reading (~60%) + macro whole-work analysis (~40%) inside EACH work.",
         "Protect the **non-overlap rule**: works used in the IO cannot be reused in **Paper 2** or the **HL Essay [HL]**.",
       ],
@@ -655,7 +655,7 @@ Unlike Paper 2, the Individual Oral rubric does **not** require forced sentence-
       "Every IO Global Issue MUST pass all 3 IBO gates: **wide-scale significance**, **transnational** reach, and **impact felt in everyday local contexts**.",
       "The Individual Oral pairs **1 work originally written in English** + **1 work in translation**, using two clean unmarked extracts of **≤ 40 lines each** and a **≤ 10-bullet-point** outline.",
       "IO timing is strictly **10 minutes uninterrupted talk + 5 minutes teacher Q&A** (15 minutes total), scored out of **40 marks** (**A10, B10, C10, D10**).",
-      "IO final grade weighting: **SL 30%** (from min 9 works studied, incl. ≥3 translated) · **HL 20%** (from min 13 works studied, incl. ≥4 translated).",
+      "IO final grade weighting: **SL 30%** (from min 7 works studied, incl. ≥2 translated) · **HL 20%** (from min 10 works studied, incl. ≥3 translated).",
       "Protect **double balance**: equal ~4:15 / ~4:15 split across both works AND balanced close-reading of the extract (~2:30) + wider whole-work analysis (~1:45) for each work.",
       "Strict **Non-Overlap Rule**: any work used in your **IO** or **HL Essay [HL]** CANNOT be reused in **Paper 2**.",
       "Select extracts for **stylistic density** (imagery, rhythm, subtext, stage cues, focalization shifts), never flat plot exposition.",
@@ -836,7 +836,7 @@ Unlike Paper 2, the Individual Oral rubric does **not** require forced sentence-
       },
       {
         name: "Non-Overlap Work Pool (SL vs HL)",
-        formula: "SL: min 9 works (2 IO + ≥2 P2 distinct) · HL: min 13 works (2 IO + 1 HL Essay + ≥2 P2 distinct)",
+        formula: "SL: min 7 works (2 IO + ≥2 P2 distinct) · HL: min 10 works (2 IO + 1 HL Essay + ≥2 P2 distinct)",
         note: "No IO or HL Essay work may ever be reused in Paper 2.",
         level: "HL",
       },

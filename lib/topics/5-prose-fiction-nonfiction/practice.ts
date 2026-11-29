@@ -524,7 +524,7 @@ export const practice: TopicPractice = {
             "What structural term describes an outer story (such as a sea captain's letters or an archivist's interview) that encloses an inner narrative and mediates how we judge its truth?",
           answer: {
             type: "text",
-            accept: ["frame narrative", "frame story", "framing narrative", "embedded narrative"],
+            accept: ["frame narrative", "frame story", "framing narrative"],
             display: "frame narrative",
           },
           hints: [
@@ -571,10 +571,10 @@ export const practice: TopicPractice = {
           commandTerm: "Identify",
           guideRef: "prose-time-setting-symbolism",
           question:
-            "In Genette's four narrative pacing modes (ellipsis, summary, scene, pause/stretch), which mode occurs when two seconds of a glass shattering on stone tiles are narrated across an entire slow-motion paragraph?",
+            "In narrative pacing (Genette's ellipsis, summary, scene and pause, plus stretch, the slow-motion mode added by Seymour Chatman), which mode occurs when two seconds of a glass shattering on stone tiles are narrated across an entire slow-motion paragraph?",
           answer: {
             type: "text",
-            accept: ["stretch", "pause", "descriptive pause", "dilation", "narrative pause", "stretch / pause"],
+            accept: ["stretch", "dilation", "narrative stretch"],
             display: "stretch",
           },
           traps: [
@@ -584,15 +584,15 @@ export const practice: TopicPractice = {
             },
             {
               spec: { type: "text", accept: ["ellipsis"] },
-              feedback: "Ellipsis skips time completely with zero text; expanding two seconds into a full paragraph is stretch (or pause).",
+              feedback: "Ellipsis skips time completely with zero text; expanding two seconds into a full paragraph is stretch.",
             },
           ],
           hints: [
             "Discourse time greatly exceeds story clock time.",
-            "It sits at the slowest end of E–S–S–P (Ellipsis → Summary → Scene → ___).",
+            "It sits between scene and descriptive pause: story time still moves, but far more slowly than the prose that narrates it.",
           ],
           solution: [
-            "**Stretch** (or descriptive pause) dilates a tiny slice of story time across extended prose, intensifying shock, sensory hyper-awareness, or psychological revelation.",
+            "**Stretch** (dilation) expands a tiny slice of story time across extended prose, intensifying shock, sensory hyper-awareness, or psychological revelation.",
           ],
         },
         {
@@ -1572,7 +1572,7 @@ export const practice: TopicPractice = {
         "Interpret dropping the iron bolt into wet cement as a covert, enduring counter-monument.",
       ],
       modelAnswer:
-        "Rather than indulging mournful pathetic fallacy, this extract confronts industrial obsolescence through pitiless light and stark material friction. Opening on an unsparingly bright afternoon where clear sky refuses comforting shade, the setting operates via ironic environmental contrast: indifferent glare exposes private bereavement beneath looming machinery. Swift temporal juxtaposition then compresses twenty-two years of embodied maritime skill into a single clause before confronting the sterile present ('now'). Whereas weathered oxidation once served as an organic communal calendar, smooth pale concrete performs systematic historical amnesia, scrubbing away visible tidal memory. Against this blank modernity, indirect characterisation of the apprentice crystallises structural continuity of labour: though separated chronologically from older timber craft, his prematurely bent posture registers inherited bodily exhaustion. Crucially, the silent closing gesture — embedding one heavy iron bolt inside hardening cement — transforms an ordinary hardware scrap into a subversive counter-monument, asserting stubborn human trace beneath an architecture designed for erasure.",
+        "Rather than indulging mournful pathetic fallacy, this extract confronts industrial obsolescence through pitiless light and stark material friction. Opening on an unsparingly bright day where clear sky refuses comforting shade, the setting operates via ironic environmental contrast: indifferent glare exposes private bereavement beneath looming machinery. Swift temporal juxtaposition then compresses twenty-two years of embodied maritime skill into a single clause before confronting the sterile present ('now'). Whereas weathered oxidation once served as an organic communal calendar, smooth pale concrete performs systematic historical amnesia, scrubbing away visible tidal memory. Against this blank modernity, indirect characterisation of the apprentice crystallises structural continuity of labour: though separated chronologically from older timber craft, his prematurely bent posture registers inherited bodily exhaustion. Crucially, the silent closing gesture — embedding one heavy iron bolt inside hardening cement — transforms an ordinary hardware scrap into a subversive counter-monument, asserting stubborn human trace beneath an architecture designed for erasure.",
       markScheme: [
         {
           point: "Identifies ironic environmental contrast (pitiless bright glare refusing sympathetic pathetic fallacy)",
@@ -1804,7 +1804,7 @@ export const practice: TopicPractice = {
         "Examine the final four stripped-down paratactic sentences enacting emotional numbness and finality.",
       ],
       modelAnswer:
-        "This extract dramatises forced displacement not through melodramatic speeches, but through a finely calibrated interplay of sensory symbolism, temporal rupture, and collapsing syntax. Opening *in medias res* during a covert predawn exit, the prose immediately links secrecy to hyper-vigilant guilt: personifying driveway gravel as 'shouting' externalises Hana's dread of disturbing fragile domestic sleep. Against this hush, the wrapped brass samovar operates as an evolving focal symbol whose visceral simile ('like a bruised infant') fuses cultural heirloom with wounded maternal tenderness. A crisp, sentence-long analepsis momentarily restores sunlit communal abundance — curling steam, boisterous games, open veranda air — before the abrupt temporal pivot ('now') drops the reader back into cold metal and muffled newsprint, turning past warmth into a physical ache pressed against Hana's ribs.\n\nParagraph two tightens psychic distance sharply, slipping without reporting tags into Hana's frantic free indirect discourse. Anxious speculation ('Could they really...') and fragile modal reassurance ('Surely') register precarious survival, immediately undermined by the recalled bureaucratic encounter: the clerk's careless ash-tapping and averted eyes convey chilling institutional indifference toward uprooted lives. Structurally, Tomas then acts as a muted behavioural foil to Hana's racing interiority: external focalisation strips away his inner thoughts completely, recording only rigid forward gaze and refusal to look toward the glowing upstairs bedroom.\n\nFinally, syntactic architecture seals the emotional devastation. Moving swiftly out of Hana's winding anxious clauses, the last four sentences fracture into stark, unsubordinated parataxis culminating in a brutal three-word cadence ('The orchard fence ended'). Stripping away all conjunctions and commentary mirrors numbness settling over grief, rendering the physical boundary of the property an irreversible threshold into exile.",
+        "This extract dramatises forced displacement not through melodramatic speeches, but through a finely calibrated interplay of sensory symbolism, temporal rupture, and collapsing syntax. Opening *in medias res* during a covert predawn exit, the prose immediately links secrecy to hyper-vigilant guilt: personifying driveway gravel as 'shouting' externalises Hana's dread of disturbing fragile domestic sleep. Against this hush, the wrapped brass samovar operates as an evolving focal symbol whose visceral simile ('like a bruised infant') fuses cultural heirloom with wounded maternal tenderness. A crisp, sentence-long analepsis momentarily restores sunlit communal abundance — curling steam, boisterous games, open veranda air — before the abrupt temporal pivot ('now') drops the reader back into cold metal and muffled newsprint, turning past warmth into a physical ache pressed against Hana's ribs.\n\nParagraph two tightens psychic distance sharply, slipping without reporting tags into Hana's frantic free indirect discourse. Anxious speculation ('Could they really...') and fragile modal reassurance ('Surely') register precarious survival, immediately undermined by the recalled bureaucratic encounter: the clerk's careless ash-tapping and averted eyes convey chilling institutional indifference toward uprooted lives. Structurally, Tomas then acts as a muted behavioural foil to Hana's racing interiority: external focalisation strips away his inner thoughts completely, recording only rigid forward gaze and refusal to look toward the glowing upstairs bedroom.\n\nFinally, syntactic architecture seals the emotional devastation. Moving swiftly out of Hana's winding anxious clauses, the last four sentences fracture into stark, unsubordinated parataxis culminating in a brutal four-word cadence ('The orchard fence ended'). Stripping away all conjunctions and commentary mirrors numbness settling over grief, rendering the physical boundary of the property an irreversible threshold into exile.",
       markScheme: [
         {
           point: "Establishes a conceptual thesis uniting symbolism, temporal rupture, and syntactic pacing around forced departure",
@@ -1839,8 +1839,8 @@ export const practice: TopicPractice = {
           keywords: ["parataxis", "unsubordinated", "numbness", "fracture", "conjunctions"],
         },
         {
-          point: "Evaluates the blunt final three-word clause turning the fence into an irreversible threshold",
-          keywords: ["three-word", "threshold", "irreversible", "boundary", "cadence"],
+          point: "Evaluates the blunt final four-word clause turning the fence into an irreversible threshold",
+          keywords: ["four-word", "threshold", "irreversible", "boundary", "cadence"],
         },
         {
           point: "Demonstrates sustained Band 5 conceptual organisation and seamless micro-quotation",

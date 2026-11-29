@@ -1,8 +1,8 @@
 import type { TopicGuide } from "../../types.ts";
 
-const SVG_NON_OVERLAP = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="IB HL English A Literature Non-Overlap Work Allocation Map across 13 studied works">
+const SVG_NON_OVERLAP = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="IB HL English A Literature Non-Overlap Work Allocation Map across the minimum 10 studied works">
   <rect x="0" y="0" width="720" height="300" rx="16" fill="#fffaf7" stroke="#e2d6cf" stroke-width="1.5"/>
-  <text x="360" y="30" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="800" fill="#1e293b">HL Non-Overlap Work Allocation Map (Minimum 13 Studied Works)</text>
+  <text x="360" y="30" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="800" fill="#1e293b">HL Non-Overlap Work Allocation Map (Minimum 10 Studied Works)</text>
   <text x="360" y="49" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#475569">Rule: Any work used in the Individual Oral or HL Essay CANNOT be reused in Paper 2</text>
 
   <rect x="24" y="68" width="206" height="168" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
@@ -28,7 +28,7 @@ const SVG_NON_OVERLAP = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72
   <rect x="490" y="68" width="206" height="168" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
   <rect x="490" y="68" width="206" height="32" rx="12" fill="#059669"/>
   <text x="593" y="89" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#ffffff">3. Paper 2 Pool (25%)</text>
-  <text x="593" y="122" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#065f46">10 Remaining Works</text>
+  <text x="593" y="122" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#065f46">7+ Remaining Works</text>
   <rect x="508" y="134" width="170" height="28" rx="6" fill="#ffffff" stroke="#6ee7b7"/>
   <text x="593" y="152" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#1e293b">Prepare 3–4 Flexible Works</text>
   <rect x="508" y="170" width="170" height="28" rx="6" fill="#ffffff" stroke="#6ee7b7"/>
@@ -36,7 +36,7 @@ const SVG_NON_OVERLAP = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72
   <text x="593" y="220" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#047857">ZERO overlap with IO / HLE</text>
 
   <rect x="24" y="250" width="672" height="34" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
-  <text x="360" y="271" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#334155">Paper 1 (35% · HL) uses 2 UNSEEN passages — so your 13 studied works serve IO (2) + HL Essay (1) + Paper 2 (2 chosen from 10).</text>
+  <text x="360" y="271" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#334155">Paper 1 (35% · HL) uses 2 UNSEEN passages — so your 10+ studied works serve IO (2) + HL Essay (1) + Paper 2 (2 chosen from 7+).</text>
 </svg>`;
 
 const SVG_CRITICAL_LENSES = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310" role="img" aria-label="Critical Perspectives Prism showing six theoretical lenses as analytical questions applied to one literary work">
@@ -180,7 +180,7 @@ export const guide: TopicGuide = {
   summary:
     "Master the externally assessed IB HL Essay (20% of HL grade, 1,200–1,500 words, 20 marks): protect the strict non-overlap rule, sharpen an original literary line of inquiry, deploy critical lenses cleanly, weave micro craft with whole-work structure, and hit Band 5 across Criteria A–D.",
   intro:
-    "Unlike Paper 1 and Paper 2, the **HL Essay** gives you time, redrafting room, and intellectual independence to write a sustained, publication-grade piece of literary criticism on **one studied work** of your choice. Yet that freedom is a double-edged sword: examiners do not reward sprawling thematic reports, jargon-heavy theory essays, or disguised Extended Essays. At **1,200–1,500 words** (worth **20% of your HL grade** and marked out of **20 marks: A5 / B5 / C5 / D5**), every single paragraph must pull its weight inside a razor-sharp **literary line of inquiry**. Remember our **Strict Non-Prescriptive Text Policy**: zero set texts are assumed here — every illustrative work is marked `[Example text — not a set text]` so you can transfer every method straight onto your own 13-work HL Learner Portfolio.",
+    "Unlike Paper 1 and Paper 2, the **HL Essay** gives you time, redrafting room, and intellectual independence to write a sustained, publication-grade piece of literary criticism on **one studied work** of your choice. Yet that freedom is a double-edged sword: examiners do not reward sprawling thematic reports, jargon-heavy theory essays, or disguised Extended Essays. At **1,200–1,500 words** (worth **20% of your HL grade** and marked out of **20 marks: A5 / B5 / C5 / D5**), every single paragraph must pull its weight inside a razor-sharp **literary line of inquiry**. Remember our **Strict Non-Prescriptive Text Policy**: zero set texts are assumed here — every illustrative work is marked `[Example text — not a set text]` so you can transfer every method straight onto your own 10+-work HL Learner Portfolio.",
   guide: [
     {
       id: "hl-essay-line-of-inquiry",
@@ -192,7 +192,7 @@ export const guide: TopicGuide = {
         idea: "Draft A names a **static noun** ('isolation'), inviting a descriptive list of lonely moments (plot summary). Draft B builds a **dynamic literary inquiry**: it anchors to a Course Concept (*Representation*), pins down an **authorial choice** (*shifting free indirect discourse*), and frames a **productive tension** (*protective sanctuary vs self-delusion*) that forces the essay to argue rather than merely list.",
       },
       body: `### 1. First Gate: Protect the Strict Non-Overlap Work Rule
-Before falling in love with an essay idea, open your **Learner Portfolio** and partition your minimum **13 HL studied works** into three airtight buckets:
+Before falling in love with an essay idea, open your **Learner Portfolio** and partition your minimum **10 HL studied works** into three airtight buckets:
 - **Individual Oral (IA, 20% HL):** 2 works (1 originally written in English + 1 work in translation).
 - **HL Essay (External Coursework, 20% HL):** **1 distinct studied work** (it may be originally written in English OR a work in translation — either is completely permitted!).
 - **Paper 2 Comparative Essay (25% HL):** 2 distinct works selected on exam day from your remaining pool (ideally prepare 3–4 versatile works).
@@ -219,7 +219,7 @@ Every Band 5 HL Essay question passes four progressive filters:
 Notice why the **final question cannot be answered with 'yes' or 'no'**, nor by sociological commentary detached from the text: answering it *compels* close analysis of literary form across the whole work.`,
       diagram: SVG_NON_OVERLAP,
       diagramCaption:
-        "Partitioning your 13 HL studied works early prevents non-overlap collisions between the Individual Oral, HL Essay, and Paper 2.",
+        "Partitioning your 10+ HL studied works early prevents non-overlap collisions between the Individual Oral, HL Essay, and Paper 2.",
       workedExamples: [
         {
           title: "Sharpening a Vague Drama Topic into a Band 5 Line of Inquiry",
@@ -556,7 +556,7 @@ Under IB rules, your teacher may give **general, holistic written/oral feedback 
       },
       {
         front: "Can the HL Essay be written on a work in translation?",
-        back: "**Yes!** Your single studied work may be originally written in English OR a work in translation (from your 13 HL studied works), provided it does not overlap with your IO or Paper 2 and you credit the translator in Works Cited.",
+        back: "**Yes!** Your single studied work may be originally written in English OR a work in translation (from your 10+ HL studied works), provided it does not overlap with your IO or Paper 2 and you credit the translator in Works Cited.",
         level: "HL",
       },
       {
@@ -761,8 +761,8 @@ Under IB rules, your teacher may give **general, holistic written/oral feedback 
         level: "HL",
       },
       {
-        name: "HL 13-Work Non-Overlap Partition",
-        formula: "13 Studied Works = 2 (IO) + 1 (HL Essay) + 10 (Paper 2 Eligible Pool → pick 2)",
+        name: "HL 10-Work (Minimum) Non-Overlap Partition",
+        formula: "10 Studied Works = 2 (IO) + 1 (HL Essay) + 7 (Paper 2 Eligible Pool → pick 2)",
         note: "Zero work reuse allowed across IO, HL Essay, and Paper 2.",
         level: "HL",
       },

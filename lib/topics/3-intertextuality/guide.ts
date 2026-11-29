@@ -451,7 +451,7 @@ Comparing texts separated by centuries or continents demands intellectual care. 
         idea:
           "**Plan A** produces two miniature single-text essays glued together by a hasty conclusion — forcing the examiner to wait halfway through the essay before any comparison happens (capping Criteria A, B, and C). **Plan B** organises every body paragraph around a **shared conceptual claim**, braiding both works together with precision connectives so comparison is **continuous, analytical, and evaluative** from opening line to conclusion.",
       },
-      body: `Paper 2 (SL 35%, HL 25%; 1 hour 45 minutes; 30 marks: Criterion A 10, Criterion B 10, Criterion C 5, Criterion D 5) is a **closed-book comparative essay** on two studied works. More Paper 2 essays lose Band 5 marks through **weak structure** than through weak memory.
+      body: `Paper 2 (SL 35%, HL 25%; 1 hour 45 minutes; 25 marks from May 2026: Criterion A 5, Criterion B1 5, Criterion B2 5, Criterion C 5, Criterion D 5) is a **closed-book comparative essay** on two studied works. More Paper 2 essays lose Band 5 marks through **weak structure** than through weak memory.
 
 ### Block-by-Block vs Integrated Point-by-Point Architecture
 
@@ -674,7 +674,7 @@ Vague transitions (*"Also"*, *"On the other hand"*, *"In contrast"* used blindly
       "Always differentiate **explicit (local) allusion** from **structural allusion**, and **parody** (critical/ironic imitation) from **pastiche** (neutral/affectionate imitation).",
       "Revisionary **writing back** (postcolonial, feminist, class-conscious) does not merely spin off a canonical plot; it interrogates the precursor text's silences and reshapes how we read the original.",
       "Cross-form comparison compares **medium-specific craft choices** (Drama: staging/proxemics/subtext; Prose: focalisation/temporality; Poetry: lineation/volta/sound; Non-Fiction: persona/rhetoric) serving a shared conceptual concern.",
-      "On Paper 2 (30 marks: A10, B10, C5, D5), **integrated point-by-point architecture** beats block-by-block ('Text A then Text B') essays across Criteria A, B, and C.",
+      "On Paper 2 (25 marks from May 2026: A5, B1 5, B2 5, C5, D5), **integrated point-by-point architecture** beats block-by-block ('Text A then Text B') essays across Criteria A, B, and C.",
       "Top-band comparison relies on **divergence within similarity** — moving beyond *'Both texts show X'* to contrast *how* and *to what different effect* each writer shapes X.",
       "Maintain balanced **50/50 attention** to both studied works throughout Paper 2 and the Individual Oral — never relegate Work B to a hasty afterthought.",
       "Anachronism trap: comparing works from different eras requires acknowledging how distinct **contexts of production** redefine concepts like honour, autonomy, or exile.",
@@ -875,7 +875,7 @@ Vague transitions (*"Also"*, *"On the other hand"*, *"In contrast"* used blindly
       },
       {
         name: "Paper 2 Time & Weighting Blueprint",
-        formula: "15 min comparative matrix plan + 80 min integrated writing (50/50 text balance) + 10 min precision proofread = 105 min (30 marks: A10 / B10 / C5 / D5)",
+        formula: "15 min comparative matrix plan + 80 min integrated writing (50/50 text balance) + 10 min precision proofread = 105 min (25 marks: A5 / B1 5 / B2 5 / C5 / D5)",
         note: "Standard SL & HL Paper 2 examination workflow.",
         level: "SL",
       },

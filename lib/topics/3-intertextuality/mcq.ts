@@ -685,7 +685,7 @@ export const mcqPapers: Paper[] = [
           "How does abrupt juxtaposition of disparate objects reflect modernist sensibility?",
         ],
         explanation:
-          "Modernist lyrics deliberately break from Romantic organic unity and sublime consolation: jarring urban collage ('tram-tickets', 'unfinished psalm', 'coughing radio') and deflated bathos ('map of nowhere') dramatise modern alienation.",
+          "Modernist lyrics deliberately break from Romantic organic unity and sublime consolation: jarring urban collage ('tram-tickets', 'unfinished psalm', 'radio coughing news') and deflated bathos ('map of nowhere') dramatise modern alienation.",
       },
       {
         id: "3-intertextuality-m2-q10",
@@ -1156,7 +1156,7 @@ export const mcqPapers: Paper[] = [
           "Are texts allowed on your desk during Paper 2?",
         ],
         explanation:
-          "Paper 2 is a 1h 45m closed-book comparative essay (30 marks: A10, B10, C5, D5) on two studied works, making concise memorised micro-quotations (2–6 words) and vivid structural/staging moments essential.",
+          "Paper 2 is a 1h 45m closed-book comparative essay (25 marks from May 2026: A5, B1 5, B2 5, C5, D5) on two studied works, making concise memorised micro-quotations (2–6 words) and vivid structural/staging moments essential.",
       },
       {
         id: "3-intertextuality-m3-q10",
@@ -1179,7 +1179,7 @@ export const mcqPapers: Paper[] = [
           "Is the narrator solemnly endorsing Gothic gloom, or mocking its theatrical excess?",
         ],
         explanation:
-          "Colliding exaggerated Gothic longing ('suffer exquisitely in the east turret') against cheerful mundane interruptions ('hissing radiator', 'buttered scones') exemplifies Gothic parody via comedic bathos (akin to Jane Austen's *Northanger Abbey* [Example text — not a set text]).",
+          "Colliding exaggerated Gothic longing ('suffer exquisitely in the east turret') against cheerful mundane interruptions ('the radiator hissed too cheerfully', 'buttered scones') exemplifies Gothic parody via comedic bathos (akin to Jane Austen's *Northanger Abbey* [Example text — not a set text]).",
       },
       {
         id: "3-intertextuality-m3-q11",
@@ -1396,20 +1396,20 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Evaluate",
         guideRef: "comparative-synthesis-architecture",
         question:
-          "Under the **May 2026 IB Paper 2** assessment structure (25 marks total across five equal 5-mark criteria: **A** Knowledge/Understanding/Interpretation, **B1** Analysis & Evaluation, **B2** Comparison & Contrast, **C** Focus & Organisation, **D** Language), why is evaluating craft *separately* in two halves so costly?",
+          "Under the **May 2026 IB Paper 2** assessment structure (25 marks total across five equal 5-mark criteria: **A** Knowledge/Understanding/Interpretation, **B1** Analysis & Evaluation, **B2** Comparative Analysis, **C** Focus & Organisation, **D** Language), why is evaluating craft *separately* in two halves so costly?",
         options: [
           "Because Criterion D deducts marks whenever a candidate analyses imagery from two different forms.",
           "Because Criterion A rewards plot retelling only when characters from both works share an era.",
           "Because Criterion B1 ignores authorial technique whenever a paragraph mentions a second text.",
-          "Because separating texts starves Criterion B2 (Comparison & Contrast) and weakens Criterion C cohesion.",
+          "Because separating texts starves Criterion B2 (Comparative Analysis) and weakens Criterion C cohesion.",
         ],
         answerIndex: 3,
         hints: [
-          "Look at the dedicated 5-mark criterion **B2: Comparison & Contrast** alongside **C: Focus & Organisation**.",
+          "Look at the dedicated 5-mark criterion **B2: Comparative Analysis** alongside **C: Focus & Organisation**.",
           "What happens to sustained comparison when Work A and Work B are walled off into separate halves?",
         ],
         explanation:
-          "With Paper 2's 25 marks split evenly across five 5-mark criteria — including a dedicated Criterion B2 (Comparison & Contrast) alongside Criterion B1 (Analysis & Evaluation) and Criterion C (Focus & Organisation) — siloing two works into separate blocks severely limits B2 and C even if individual close reading is sound. A classic student trap is assuming strong standalone analysis (B1) automatically earns high comparison marks (B2).",
+          "With Paper 2's 25 marks split evenly across five 5-mark criteria — including a dedicated Criterion B2 (Comparative Analysis) alongside Criterion B1 (Analysis & Evaluation) and Criterion C (Focus & Organisation) — siloing two works into separate blocks severely limits B2 and C even if individual close reading is sound. A classic student trap is assuming strong standalone analysis (B1) automatically earns high comparison marks (B2).",
       },
     ],
   },
@@ -2232,7 +2232,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         hints: [
-          "Notice both concrete clues: 'Do not look back / glanced back once' (Orpheus & Lot's wife) and 'salt stiffen' (pillar of salt).",
+          "Notice both concrete clues: 'Keep your eyes on the ferry bow' / 'glanced back once' (Orpheus & Lot's wife) and 'salt stiffen' (pillar of salt).",
           "What psychological cost of exile does petrifying into salt dramatise?",
         ],
         explanation:
@@ -2809,20 +2809,20 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Evaluate",
         guideRef: "comparative-synthesis-architecture",
         question:
-          "On **May 2026 IB Paper 2** (25 marks: **A** 5, **B1** Analysis & Evaluation 5, **B2** Comparison & Contrast 5, **C** Focus & Organisation 5, **D** Language 5), an essay offers perceptive close reading of Work A's metaphors and Work B's stage lighting, yet treats those craft choices in separate silos without evaluating how one complicates the other. Which mark profile best diagnoses this essay?",
+          "On **May 2026 IB Paper 2** (25 marks: **A** 5, **B1** Analysis & Evaluation 5, **B2** Comparative Analysis 5, **C** Focus & Organisation 5, **D** Language 5), an essay offers perceptive close reading of Work A's metaphors and Work B's stage lighting, yet treats those craft choices in separate silos without evaluating how one complicates the other. Which mark profile best diagnoses this essay?",
         options: [
           "Full 5/5 in Criterion B2 because discussing two different forms guarantees automatic comparison marks.",
-          "Relatively strong Criterion B1 (Analysis & Evaluation) paired with a capped Criterion B2 (Comparison & Contrast).",
+          "Relatively strong Criterion B1 (Analysis & Evaluation) paired with a capped Criterion B2 (Comparative Analysis).",
           "Zero marks in Criterion B1 because close reading cannot earn credit unless both works are poems.",
           "Automatic 5/5 in Criterion C because placing Work A and Work B in separate blocks maximises clarity.",
         ],
         answerIndex: 1,
         hints: [
-          "Notice why the May 2026 Paper 2 rubric explicitly separates **B1 (Analysis & Evaluation)** from **B2 (Comparison & Contrast)**.",
+          "Notice why the May 2026 Paper 2 rubric explicitly separates **B1 (Analysis & Evaluation)** from **B2 (Comparative Analysis)**.",
           "What succeeds in this essay (standalone craft analysis), and what stalls (evaluating craft *interplay* between both works)?",
         ],
         explanation:
-          "Because the May 2026 Paper 2 rubric separates B1 (Analysis & Evaluation = 5) from B2 (Comparison & Contrast = 5), insightful standalone close reading can earn solid B1 marks while still hitting a ceiling in B2 and Criterion C if the essay never evaluates *how* the two authors' choices converge, diverge, or illuminate each other. A persistent student misconception is assuming good individual analysis automatically secures full comparison marks.",
+          "Because the May 2026 Paper 2 rubric separates B1 (Analysis & Evaluation = 5) from B2 (Comparative Analysis = 5), insightful standalone close reading can earn solid B1 marks while still hitting a ceiling in B2 and Criterion C if the essay never evaluates *how* the two authors' choices converge, diverge, or illuminate each other. A persistent student misconception is assuming good individual analysis automatically secures full comparison marks.",
       },
     ],
   },

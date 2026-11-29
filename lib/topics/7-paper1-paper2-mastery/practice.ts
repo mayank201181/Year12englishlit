@@ -58,10 +58,10 @@ const PAPER1_20M_MARKBANDS: MarkBand[] = [
   },
 ];
 
-const PAPER2_30M_MARKBANDS: MarkBand[] = [
+const PAPER2_25M_MARKBANDS: MarkBand[] = [
   {
     band: "Band 1 (Limited)",
-    marks: [1, 6],
+    marks: [1, 5],
     descriptor:
       "Limited knowledge of the two works with minimal comparison; descriptive plot retelling; little attention to authorial craft; poor organisation and frequent language lapses.",
     indicators: [
@@ -72,7 +72,7 @@ const PAPER2_30M_MARKBANDS: MarkBand[] = [
   },
   {
     band: "Band 2 (Basic)",
-    marks: [7, 12],
+    marks: [6, 10],
     descriptor:
       "Basic knowledge of the works with superficial links to the prompt; descriptive rather than analytical commentary on craft; block-by-block or uneven organisation.",
     indicators: [
@@ -83,7 +83,7 @@ const PAPER2_30M_MARKBANDS: MarkBand[] = [
   },
   {
     band: "Band 3 (Satisfactory)",
-    marks: [13, 18],
+    marks: [11, 15],
     descriptor:
       "Satisfactory knowledge and interpretation of similarities and differences; generally appropriate analysis of textual features and adequate comparison; coherent organisation and clear language.",
     indicators: [
@@ -94,7 +94,7 @@ const PAPER2_30M_MARKBANDS: MarkBand[] = [
   },
   {
     band: "Band 4 (Good)",
-    marks: [19, 24],
+    marks: [16, 20],
     descriptor:
       "Good, well-supported understanding and thoughtful comparative interpretation; effective analysis and evaluation of how authorial choices compare across both works; balanced, well-focused structure and varied language.",
     indicators: [
@@ -105,7 +105,7 @@ const PAPER2_30M_MARKBANDS: MarkBand[] = [
   },
   {
     band: "Band 5 (Perceptive / Top Band)",
-    marks: [25, 30],
+    marks: [21, 25],
     descriptor:
       "Perceptive knowledge and persuasive comparative interpretation of subtle implications; consistently insightful evaluation of authorial and formal choices across both works; cohesive, balanced conceptual structure; precise, effective academic register.",
     indicators: [
@@ -308,15 +308,15 @@ export const practice: TopicPractice = {
       commandTerm: "Calculate",
       guideRef: "paper2-comparative-prompts",
       question:
-        "A Paper 2 candidate earns **8/10** on Criterion A, **9/10** on Criterion B, **4/5** on Criterion C, and **5/5** on Criterion D. Calculate their total Paper 2 mark out of 30.",
-      answer: { type: "number", value: 26, display: "26" },
+        "Under the May 2026 Paper 2 rubric, a candidate earns **4/5** on Criterion A, **5/5** on Criterion B1, **4/5** on Criterion B2, **4/5** on Criterion C, and **5/5** on Criterion D. Calculate their total Paper 2 mark out of 25.",
+      answer: { type: "number", value: 22, display: "22" },
       hints: [
-        "Sum all four criterion scores directly: A + B + C + D.",
-        "8 + 9 + 4 + 5 = ?",
+        "Sum all five criterion scores directly: A + B1 + B2 + C + D.",
+        "4 + 5 + 4 + 4 + 5 = ?",
       ],
       solution: [
-        "Paper 2 maximum is A(10) + B(10) + C(5) + D(5) = 30.",
-        "8 + 9 + 4 + 5 = 26 out of 30 (Band 5 range).",
+        "The Paper 2 maximum is A(5) + B1(5) + B2(5) + C(5) + D(5) = 25.",
+        "4 + 5 + 4 + 4 + 5 = 22 out of 25 (Band 5 range).",
       ],
     },
     {
@@ -381,11 +381,11 @@ export const practice: TopicPractice = {
         "Think about what happens to analytical transitions when you discuss Work 1 for three pages before mentioning Work 2.",
       ],
       modelAnswer:
-        "First, point-by-point organisation sustains active dialogue between both works inside every movement, enabling insightful comparison of subtle divergences rather than delayed parallels (Criterion A). Second, placing contrasting authorial techniques side by side lets the candidate evaluate how distinct forms or stylistic choices shape different reader effects directly (Criterion B). Third, alternating consistently around shared conceptual lenses enforces an equitable 50/50 balance and sharper focus on the prompt throughout the essay (Criterion C).",
+        "First, point-by-point organisation sustains active dialogue between both works inside every movement, enabling insightful comparison of subtle divergences rather than delayed parallels (Criterion B2). Second, placing contrasting authorial techniques side by side lets the candidate evaluate how distinct forms or stylistic choices shape different reader effects directly (Criterion B). Third, alternating consistently around shared conceptual lenses enforces an equitable 50/50 balance and sharper focus on the prompt throughout the essay (Criterion C).",
       markScheme: [
         {
-          point: "Sustains direct analytical dialogue and nuanced similarity/divergence throughout (Criterion A).",
-          keywords: ["dialogue", "divergence", "divergences", "criterion a", "nuanced"],
+          point: "Sustains direct analytical dialogue and nuanced similarity/divergence throughout (Criterion B2).",
+          keywords: ["dialogue", "divergence", "divergences", "criterion b2", "nuanced"],
         },
         {
           point: "Enables immediate side-by-side evaluation of contrasting authorial craft/forms (Criterion B).",
@@ -456,7 +456,7 @@ export const practice: TopicPractice = {
           traps: [
             {
               spec: { type: "number", value: 30 },
-              feedback: "30 marks is Paper 2; a single Paper 1 essay is marked out of 20 (A5 + B5 + C5 + D5).",
+              feedback: "30 marks was the pre-2026 Paper 2 total (Paper 2 is now 25); a single Paper 1 essay is marked out of 20 (A5 + B5 + C5 + D5).",
             },
             {
               spec: { type: "number", value: 40 },
@@ -1157,12 +1157,12 @@ export const practice: TopicPractice = {
           commandTerm: "Calculate",
           guideRef: "rubric-mastery-crit-a-d",
           question:
-            "On Paper 2 (30 marks total), what is the **combined maximum mark** of Criteria **C** and **D** together?",
+            "On Paper 2 (25 marks total), what is the **combined maximum mark** of Criteria **C** and **D** together?",
           answer: { type: "number", value: 10, display: "10 marks" },
           traps: [
             {
               spec: { type: "number", value: 20 },
-              feedback: "20 marks is Criteria A (10) + B (10). Criteria C (5) + D (5) total 10 marks.",
+              feedback: "20 marks would be four of the five 5-mark criteria (e.g. A + B1 + B2 + C). Criteria C (5) + D (5) total 10 marks.",
             },
             {
               spec: { type: "number", value: 15 },
@@ -1170,11 +1170,11 @@ export const practice: TopicPractice = {
             },
           ],
           hints: [
-            "Recall the Paper 2 split: A = 10, B = 10, C = 5, D = 5.",
+            "Recall the Paper 2 split: A = 5, B1 = 5, B2 = 5, C = 5, D = 5.",
             "Add only the maximum marks for Criterion C and Criterion D.",
           ],
           solution: [
-            "Paper 2 Criterion C (5) + Criterion D (5) = **10 marks** (one-third of the 30-mark total).",
+            "Paper 2 Criterion C (5) + Criterion D (5) = **10 marks** (two-fifths of the 25-mark total).",
           ],
         },
         {
@@ -1303,19 +1303,19 @@ export const practice: TopicPractice = {
           question:
             "A student drafts this Paper 2 outline for a prompt on *how secrets fracture trust*:\n\n- *Para 1–3: Plot summary and secrets in Work 1.*\n- *Para 4–6: Plot summary and secrets in Work 2.*\n- *Para 7: Conclusion noting both works contain secrets.*\n\nDiagnose **two** major rubric flaws and convert this block outline into a **3-movement integrated comparative blueprint**.",
           hints: [
-            "Identify the block-by-block separation (capping Criteria A, B, C) and the plot-summary drift (starving Criterion B's 10 marks).",
+            "Identify the block-by-block separation (capping Criteria A, B2, C) and the plot-summary drift (starving Criteria B1 + B2's combined 10 marks).",
             "Re-organise into 3 comparative movements: e.g. concealment/motives, craft/dramatic revelation, divergent aftermath.",
           ],
           modelAnswer:
-            "Flaw 1: Block-by-block separation delays real comparison until the conclusion, capping comparative nuance in Criterion A and cohesion in Criterion C. Flaw 2: Relying on plot summary neglects evaluative craft analysis, forfeiting Criterion B's crucial 10-mark weighting. Integrated 3-Movement Redesign: Movement 1 — The architecture of concealment (comparing why characters withhold truth and how each writer's form, such as unreliable narration versus stage subtext, implicates the audience differently). Movement 2 — Fissures under pressure (evaluating how recurring motifs, props, or syntactic evasions betray hidden guilt across both texts). Movement 3 — Divergent reckonings (contrasting whether exposure triggers cathartic liberation or permanent alienation, and how each ending shapes final reader judgement).",
+            "Flaw 1: Block-by-block separation delays real comparison until the conclusion, capping comparative analysis in Criterion B2 and cohesion in Criterion C. Flaw 2: Relying on plot summary neglects evaluative craft analysis, forfeiting the crucial combined 10 marks of Criteria B1 and B2. Integrated 3-Movement Redesign: Movement 1 — The architecture of concealment (comparing why characters withhold truth and how each writer's form, such as unreliable narration versus stage subtext, implicates the audience differently). Movement 2 — Fissures under pressure (evaluating how recurring motifs, props, or syntactic evasions betray hidden guilt across both texts). Movement 3 — Divergent reckonings (contrasting whether exposure triggers cathartic liberation or permanent alienation, and how each ending shapes final reader judgement).",
           markScheme: [
             {
               point: "Diagnoses block-by-block delay capping comparative depth (Criteria A and C).",
               keywords: ["delays", "capping", "cohesion", "criterion c"],
             },
             {
-              point: "Diagnoses plot-summary drift starving Criterion B's 10-mark craft evaluation.",
-              keywords: ["10-mark", "craft analysis", "forfeiting", "criterion b"],
+              point: "Diagnoses plot-summary drift starving the combined 10 marks of Criteria B1 + B2 (craft evaluation and comparison).",
+              keywords: ["10 marks", "craft analysis", "forfeiting", "b1"],
             },
             {
               point: "Designs Movement 1 & 2 around integrated conceptual lenses and form-specific craft.",
@@ -1342,15 +1342,15 @@ export const practice: TopicPractice = {
             "Remember the smart strategy of revising 3 versatile non-overlap works for Paper 2.",
           ],
           modelAnswer:
-            "Under IB English A: Literature regulations, no literary work analysed in the Individual Oral (2 works) or the HL Essay (1 work, HL only) may ever be reused in Paper 2 (2 works). Consequently, SL candidates must draw on at least 4 completely distinct assessed works from their minimum 9 studied texts, while HL candidates require at least 5 distinct assessed works from their minimum 13 studied texts. Mapping coursework choices early in DP2 ensures students do not accidentally lock away their two most flexible comparative texts inside the IO or HL Essay. Reserving three versatile, non-overlapping candidate works across varied themes or forms for Paper 2 guarantees a strong two-work pairing regardless of which four unseen prompts appear on exam day.",
+            "Under IB English A: Literature regulations, no literary work analysed in the Individual Oral (2 works) or the HL Essay (1 work, HL only) may ever be reused in Paper 2 (2 works). Consequently, SL candidates must draw on at least 4 completely distinct assessed works from their minimum 7 studied texts, while HL candidates require at least 5 distinct assessed works from their minimum 10 studied texts. Mapping coursework choices early in DP2 ensures students do not accidentally lock away their two most flexible comparative texts inside the IO or HL Essay. Reserving three versatile, non-overlapping candidate works across varied themes or forms for Paper 2 guarantees a strong two-work pairing regardless of which four unseen prompts appear on exam day.",
           markScheme: [
             {
               point: "States clearly that IO works (2) and HL Essay work (1) are strictly barred from reuse in Paper 2.",
               keywords: ["reused", "individual oral", "hl essay", "regulations"],
             },
             {
-              point: "Gives accurate distinct work totals for SL (4 distinct from ≥9) and HL (5 distinct from ≥13).",
-              keywords: ["4 completely distinct", "5 distinct", "minimum 9", "minimum 13"],
+              point: "Gives accurate distinct work totals for SL (4 distinct from ≥7) and HL (5 distinct from ≥10).",
+              keywords: ["4 completely distinct", "5 distinct", "minimum 7", "minimum 10"],
             },
             {
               point: "Explains the risk of locking away the most versatile texts in coursework if unplanned.",
@@ -1462,11 +1462,11 @@ export const practice: TopicPractice = {
           question:
             "Compare the **strategic mental demands** of **HL Paper 1 (2h 15m, 2 unseen passages, 35%)** against **HL Paper 2 (1h 45m, 2 studied works, 25%)**, evaluating how a candidate must adapt their planning, evidence use, and rubric priorities across the two exams.",
           hints: [
-            "Compare: unseen micro close-reading + rapid form-switching (P1) vs closed-book whole-work comparative synthesis + double-weighted A/B (P2).",
-            "Contrast timing splits (65+65+5 vs 15+80+10) and equal A5/B5/C5/D5 weighting vs A10/B10/C5/D5.",
+            "Compare: unseen micro close-reading + rapid form-switching (P1) vs closed-book whole-work comparative synthesis + separate B1/B2 strands (P2).",
+            "Contrast timing splits (65+65+5 vs 15+80+10) and equal A5/B5/C5/D5 weighting vs A5/B1 5/B2 5/C5/D5.",
           ],
           modelAnswer:
-            "Although both external papers demand conceptual rather than descriptive thinking, HL Paper 1 and HL Paper 2 test sharply distinct cognitive workflows. HL Paper 1 (135 minutes, 35% weighting) tests rapid unseen agility across two separate literary forms: candidates must enforce a hard 65 + 65 + 5 minute split, switch formal toolkits cleanly at minute 65, and mine rich micro-evidence printed right on the exam sheet. Because each 20-mark Paper 1 essay weights Criteria A, B, C, and D evenly (5 marks each), organisation and precision prose carry half the score alongside interpretation and craft. By contrast, HL Paper 2 (105 minutes, 25% weighting) requires closed-book macro synthesis across two whole studied works in a single sustained comparative arc (15 min matrix + 80 min integrated drafting + 10 min audit). Crucially, Paper 2 doubles Criteria A and B to 10 marks each (66.7% combined), meaning sustained comparative craft evaluation and disciplined recall of micro-quotations and structural pivots become paramount.",
+            "Although both external papers demand conceptual rather than descriptive thinking, HL Paper 1 and HL Paper 2 test sharply distinct cognitive workflows. HL Paper 1 (135 minutes, 35% weighting) tests rapid unseen agility across two separate literary forms: candidates must enforce a hard 65 + 65 + 5 minute split, switch formal toolkits cleanly at minute 65, and mine rich micro-evidence printed right on the exam sheet. Because each 20-mark Paper 1 essay weights Criteria A, B, C, and D evenly (5 marks each), organisation and precision prose carry half the score alongside interpretation and craft. By contrast, HL Paper 2 (105 minutes, 25% weighting) requires closed-book macro synthesis across two whole studied works in a single sustained comparative arc (15 min matrix + 80 min integrated drafting + 10 min audit). Crucially, Paper 2 (25 marks) splits Criterion B into B1 analysis and B2 comparison (5 marks each, 40% combined), meaning sustained comparative craft evaluation and disciplined recall of micro-quotations and structural pivots become paramount.",
           markScheme: [
             {
               point: "Contrasts exam weightings and durations accurately (HL P1: 135m/35% vs HL P2: 105m/25%).",
@@ -1485,8 +1485,8 @@ export const practice: TopicPractice = {
               keywords: ["printed", "micro-quotations", "structural pivots", "recall"],
             },
             {
-              point: "Contrasts rubric weightings (P1 even A5/B5/C5/D5 vs P2 doubled A10/B10 = 66.7%).",
-              keywords: ["evenly", "66.7%", "doubles", "paramount"],
+              point: "Contrasts rubric weightings (P1 even A5/B5/C5/D5 vs P2 A5/B1 5/B2 5/C5/D5 = 25).",
+              keywords: ["evenly", "40%", "b2", "paramount"],
             },
             {
               point: "Sustains clear, comparative evaluative register throughout.",
@@ -1553,10 +1553,10 @@ export const practice: TopicPractice = {
           level: "SL",
           commandTerm: "Compare and contrast",
           guideRef: "paper2-comparative-prompts",
-          marks: 30,
-          markbands: PAPER2_30M_MARKBANDS,
+          marks: 25,
+          markbands: PAPER2_25M_MARKBANDS,
           question:
-            "**FULL AUTHENTIC IB PAPER 2 COMPARATIVE ESSAY TASK (30 Marks · Official Rubric A10 / B10 / C5 / D5 · Closed Book)**\n\n**Unseen Prompt:** *\"Works of literature often reveal how physical spaces confine, shape, or quietly liberate the inner lives of those who inhabit them.\" Compare and contrast how and to what effect physical spaces are presented in two works you have studied.*\n\nWrite a complete, integrated Band 5 comparative essay (using two illustrative works stamped `[Example text — not a set text]`, demonstrating transferable closed-book structure, micro-quotations, structural pivots, and form comparison that you can adapt to your own non-overlapping studied works).",
+            "**FULL AUTHENTIC IB PAPER 2 COMPARATIVE ESSAY TASK (25 Marks · Official Rubric A5 / B1 5 / B2 5 / C5 / D5 · Closed Book)**\n\n**Unseen Prompt:** *\"Works of literature often reveal how physical spaces confine, shape, or quietly liberate the inner lives of those who inhabit them.\" Compare and contrast how and to what effect physical spaces are presented in two works you have studied.*\n\nWrite a complete, integrated Band 5 comparative essay (using two illustrative works stamped `[Example text — not a set text]`, demonstrating transferable closed-book structure, micro-quotations, structural pivots, and form comparison that you can adapt to your own non-overlapping studied works).",
           hints: [
             "Interrogate the prompt's tension: domestic interiors advertised as protective sanctuaries often operate as sites of surveillance and infantilisation.",
             "Demonstrate integrated point-by-point comparison across two distinct forms — e.g. Henrik Ibsen's naturalist drama *A Doll's House* `[Example text — not a set text]` and Charlotte Perkins Gilman's epistolary/diary short prose *The Yellow Wallpaper* `[Example text — not a set text]`.",
@@ -1565,128 +1565,109 @@ export const practice: TopicPractice = {
           modelAnswer:
             "Domestic interiors are conventionally equated with safety and autonomy, yet literature repeatedly dismantles that comforting assumption by revealing how architecture encodes social hierarchy. Both Henrik Ibsen's naturalist play *A Doll's House* `[Example text — not a set text]` and Charlotte Perkins Gilman's psychological prose fiction *The Yellow Wallpaper* `[Example text — not a set text]` transform respectable nineteenth-century rooms into emblems of patriarchal containment that distort female selfhood. Yet while both writers expose how spatial confinement erodes psychological agency, their divergent literary forms produce sharply contrasting trajectories of liberation: Ibsen's static bourgeois parlour relies on visible stage boundaries and external doors to culminate in decisive public departure, whereas Gilman's claustrophobic attic nursery employs escalating first-person diary narration so that escape arrives only through harrowing mental fracture.\n\nFrom their openings, both writers construct domestic space as a deceptive sanctuary whose decorative polish masks subtle surveillance and infantilisation. Ibsen sets his entire three-act drama inside a single 'comfortably and tastefully' furnished drawing room; by restricting spectators to one unchanging box set, the playwright visually mimics the circumscribed horizons permitted to middle-class wives. Within this curated parlour, spatial hierarchy is immediately enforced through offstage territory: Torvald's private study represents masculine economic authority, while Nora's playful hiding of forbidden 'macaroons' turns her own home into an arena of furtive performance. Analogously, Gilman's narrator arrives at an 'ancestral hall' marketed as restorative retreat, yet her physician husband John relegates her to an upstairs 'nursery' equipped with 'barred' windows, metal 'rings' in the walls, and a bed 'nailed' immovably to the floor. Whereas Ibsen uses realist theatrical furnishings to lull contemporary nineteenth-century audiences into recognising polite normality before destabilising it, Gilman deploys Gothic architectural undertones from the outset, generating acute dramatic irony as the narrator struggles to reconcile John's affectionate endearments with carceral hardware.\n\nAs psychological pressure mounts, both authors animate physical props and shifting light to externalise interior claustrophobia, though their narrative and performative mediums position audiences differently. In *A Doll's House* `[Example text — not a set text]`, the locked letterbox positioned visibly on the hall door acts as an acoustic and spatial countdown; every glance Nora casts toward that glass-fronted box tightens theatrical suspense, culminating in the frantic 'tarantella' rehearsal where violent bodily choreography fractures the neat symmetry of Torvald's parlour. Spectators observe Nora's terror from an external vantage point, witnessing how physical movement strains against social decorum. Conversely, *The Yellow Wallpaper* `[Example text — not a set text]` eliminates external witnesses entirely: Gilman's epistolary journal format narrows psychic distance until the room's 'sprawling flamboyant' wallpaper mutates under shifting 'moonlight' into vertical 'bars' imprisoning a creeping figure. As the narrator's syntax fragments into breathless, staccato paragraphs and compulsive repetition ('creeping', 'peeled'), the prose mimics cognitive unravelling from within. Where Ibsen's stagecraft makes confinement publicly legible through choreography and visible thresholds, Gilman's unreliable focalisation traps readers inside sensory obsession, forcing complicity in her distorted perception.\n\nCrucially, the two works diverge most provocatively in how spatial thresholds resolve — or complicate — the prompt's possibility of liberation. In Ibsen's climactic Act Three reversal, Nora strips off her 'fancy dress' costume, sits calmly opposite Torvald across the parlour table to reclaim intellectual parity, and finally exits through the front threshold. The offstage 'sound of a door shutting' reverberates far beyond the naturalist set: acoustic minimalism converts an ordinary architectural boundary into a historic indictment of bourgeois marriage, leaving audiences unsettled yet witnessing conscious, lucid agency. By stark contrast, Gilman denies her narrator any external threshold. By the story's harrowing finale, the narrator bolts the nursery door from the inside, throws the key onto the front path, and circles relentlessly along the wall's 'smooch', stepping directly over John's fainted body while claiming triumphantly to have 'got out at last'. That chilling verbal irony dismantles easy optimism: reclaiming power inside the locked attic costs rational coherence, exposing the tragic paradox that total institutional confinement can leave madness as the sole available protest.\n\nUltimately, neither Ibsen nor Gilman depicts physical space as neutral backdrop; rooms actively script obedience, silence, and resistance. By comparing naturalist theatrical staging with intimate psychological narration, we see how form shapes the ethical impact of spatial revolt: Ibsen's slamming door projects outward into public debate through lucid departure, while Gilman's torn wallpaper turns inward to haunt readers with the psychic toll of enforced domesticity. Together, both works prove that while architecture may regulate bodies for a season, the tension between imposed boundaries and inner consciousness inevitably fractures the illusion of tranquil containment.",
           markScheme: [
-            // Criterion A (10 marks): Knowledge, understanding, comparative interpretation, implications, nuance
+            // Criterion A (5 marks): Knowledge, understanding and interpretation of both works
             {
-              point: "[Crit A01] Interrogates the prompt's comforting assumption about domestic space (encoding hierarchy/containment).",
+              point: "[Crit A1] Interrogates the prompt's comforting assumption about domestic space (encoding hierarchy/containment).",
               keywords: ["encodes", "patriarchal containment", "deceptive sanctuary"],
             },
             {
-              point: "[Crit A02] Formulates a nuanced comparative thesis pairing convergence (confinement) with sharp divergence (lucid departure vs mental fracture).",
+              point: "[Crit A2] Formulates a nuanced comparative thesis pairing convergence (confinement) with sharp divergence (lucid departure vs mental fracture).",
               keywords: ["decisive public departure", "mental fracture", "trajectories"],
             },
             {
-              point: "[Crit A03] Demonstrates accurate closed-book knowledge of Ibsen's opening spatial hierarchy (single drawing room, Torvald's study, macaroons).",
-              keywords: ["drawing room", "macaroons", "private study", "circumscribed"],
+              point: "[Crit A3] Demonstrates accurate closed-book knowledge of both works' spatial set-up (Ibsen's drawing room, Torvald's study, macaroons; Gilman's 'barred' windows, wall 'rings', 'nailed' bed).",
+              keywords: ["drawing room", "macaroons", "private study", "circumscribed", "ancestral hall", "barred", "nailed", "carceral"],
             },
             {
-              point: "[Crit A04] Demonstrates accurate closed-book knowledge of Gilman's nursery architecture ('barred' windows, wall 'rings', 'nailed' bed).",
-              keywords: ["ancestral hall", "barred", "nailed", "carceral"],
+              point: "[Crit A4] Interprets Nora's crisis and 'tarantella' as physical strain against bourgeois decorum, and the mutating wallpaper under 'moonlight' as projected female imprisonment.",
+              keywords: ["tarantella", "decorum", "letterbox", "countdown", "moonlight", "creeping", "imprisoning", "unravelling"],
             },
             {
-              point: "[Crit A05] Interprets Nora's crisis and 'tarantella' as physical strain against bourgeois decorum.",
-              keywords: ["tarantella", "decorum", "letterbox", "countdown"],
+              point: "[Crit A5] Evaluates the tragic paradox of liberation vs madness (challenging simple triumph), with nineteenth-century bourgeois context used strictly in service of interpretation.",
+              keywords: ["tragic paradox", "sole available protest", "optimism", "chilling", "bourgeois", "nineteenth-century", "enforced domesticity", "public debate"],
             },
+            // Criterion B1 (5 marks): Analysis and evaluation of authorial choices in each work
             {
-              point: "[Crit A06] Interprets the mutating wallpaper under 'moonlight' as projected female imprisonment.",
-              keywords: ["moonlight", "creeping", "imprisoning", "unravelling"],
-            },
-            {
-              point: "[Crit A07] Analyses Ibsen's Act Three reversal (shedding costume, reclaiming table parity, slamming door as lucid agency).",
-              keywords: ["fancy dress", "intellectual parity", "lucid agency", "indictment"],
-            },
-            {
-              point: "[Crit A08] Analyses Gilman's ironic ending (bolted door, thrown key, 'smooch', stepping over John, 'got out at last').",
-              keywords: ["smooch", "fainted", "got out at last", "rational coherence"],
-            },
-            {
-              point: "[Crit A09] Evaluates the tragic paradox of liberation vs madness (challenging simple triumph).",
-              keywords: ["tragic paradox", "sole available protest", "optimism", "chilling"],
-            },
-            {
-              point: "[Crit A10] Integrates contextual awareness (nineteenth-century bourgeois marriage/domesticity) strictly in service of interpretation.",
-              keywords: ["bourgeois", "nineteenth-century", "enforced domesticity", "public debate"],
-            },
-            // Criterion B (10 marks): Analysis and evaluation of authorial/formal choices & comparative craft
-            {
-              point: "[Crit B01] Evaluates Ibsen's unchanging single box set visually mimicking social restriction.",
+              point: "[Crit B1.1] Evaluates Ibsen's unchanging single box set visually mimicking social restriction.",
               keywords: ["box set", "unchanging", "visually mimics", "furnishings"],
             },
             {
-              point: "[Crit B02] Contrasts Ibsen's naturalist realism with Gilman's Gothic architectural undertones.",
-              keywords: ["gothic", "undertones", "lull", "destabilising"],
-            },
-            {
-              point: "[Crit B03] Evaluates dramatic irony in Gilman (John's affectionate language clashing with carceral room features).",
+              point: "[Crit B1.2] Evaluates dramatic irony in Gilman (John's affectionate language clashing with carceral room features).",
               keywords: ["endearments", "reconcile", "acute dramatic irony", "hardware"],
             },
             {
-              point: "[Crit B04] Analyses theatrical props and visual choreography (glass-fronted letterbox, frantic dance shattering symmetry).",
+              point: "[Crit B1.3] Analyses theatrical props and visual choreography (glass-fronted letterbox, frantic dance shattering symmetry).",
               keywords: ["choreography", "glass-fronted", "symmetry", "stagecraft"],
             },
             {
-              point: "[Crit B05] Contrasts external theatrical spectatorship in Drama against eliminated witnesses in diary Prose.",
-              keywords: ["vantage point", "eliminates external witnesses", "spectators", "publicly legible"],
-            },
-            {
-              point: "[Crit B06] Evaluates Gilman's epistolary journal narrowing psychic distance and deploying unreliable focalisation.",
+              point: "[Crit B1.4] Evaluates Gilman's epistolary journal narrowing psychic distance and deploying unreliable focalisation.",
               keywords: ["epistolary", "psychic distance", "unreliable focalisation", "complicity"],
             },
             {
-              point: "[Crit B07] Analyses syntactic fragmentation and compulsive lexical repetition mirroring cognitive breakdown.",
+              point: "[Crit B1.5] Analyses syntactic fragmentation and compulsive lexical repetition mirroring cognitive breakdown.",
               keywords: ["staccato", "syntax fragments", "compulsive repetition", "peeled"],
             },
+            // Criterion B2 (5 marks): Comparative analysis of the two works
             {
-              point: "[Crit B08] Evaluates acoustic minimalism of Ibsen's offstage slamming door.",
-              keywords: ["acoustic minimalism", "reverberates", "door shutting", "offstage"],
+              point: "[Crit B2.1] Contrasts Ibsen's naturalist realism with Gilman's Gothic architectural undertones.",
+              keywords: ["gothic", "undertones", "lull", "destabilising"],
             },
             {
-              point: "[Crit B09] Evaluates bitter verbal irony in Gilman's closing claim of escape inside a bolted room.",
-              keywords: ["verbal irony", "bolts", "external threshold", "dismantles"],
+              point: "[Crit B2.2] Contrasts external theatrical spectatorship in Drama against eliminated witnesses in diary Prose.",
+              keywords: ["vantage point", "eliminates external witnesses", "spectators", "publicly legible"],
             },
             {
-              point: "[Crit B10] Synthesises across both mediums how form determines ethical and emotional impact on readers/audiences.",
+              point: "[Crit B2.3] Compares the divergent endings: Ibsen's Act Three reversal (shedding costume, reclaiming table parity, slamming door as lucid agency) against Gilman's ironic ending (bolted door, thrown key, 'smooch', stepping over John, 'got out at last').",
+              keywords: ["fancy dress", "intellectual parity", "lucid agency", "indictment", "smooch", "fainted", "got out at last", "rational coherence"],
+            },
+            {
+              point: "[Crit B2.4] Contrasts the acoustic minimalism of Ibsen's offstage slamming door with the bitter verbal irony of Gilman's closing claim of escape inside a bolted room.",
+              keywords: ["acoustic minimalism", "reverberates", "door shutting", "offstage", "verbal irony", "bolts", "external threshold", "dismantles"],
+            },
+            {
+              point: "[Crit B2.5] Synthesises across both mediums how form determines ethical and emotional impact on readers/audiences.",
               keywords: ["script obedience", "ethical impact", "haunt", "psychic toll"],
             },
             // Criterion C (5 marks): Focus, balance, integrated comparative organisation
             {
-              point: "[Crit C01] Sustains explicit focus on the unseen prompt's core terms (confine, shape, liberate) throughout.",
+              point: "[Crit C1] Sustains explicit focus on the unseen prompt's core terms (confine, shape, liberate) throughout.",
               keywords: ["spatial confinement", "spatial thresholds", "spatial revolt"],
             },
             {
-              point: "[Crit C02] Uses strict integrated point-by-point structure across all three body movements (zero block drift).",
+              point: "[Crit C2] Uses strict integrated point-by-point structure across all three body movements (zero block drift).",
               keywords: ["analogously", "conversely", "by stark contrast", "whereas"],
             },
             {
-              point: "[Crit C03] Maintains balanced ~50/50 coverage of both works in every paragraph.",
+              point: "[Crit C3] Maintains balanced ~50/50 coverage of both works in every paragraph.",
               keywords: ["both writers", "both authors", "together, both"],
             },
             {
-              point: "[Crit C04] Develops a cumulative argument progressing from deceptive containment → escalating crisis → divergent thresholds.",
+              point: "[Crit C4] Develops a cumulative argument progressing from deceptive containment → escalating crisis → divergent thresholds.",
               keywords: ["from their openings", "as psychological pressure", "crucially"],
             },
             {
-              point: "[Crit C05] Concludes with cohesive comparative synthesis rather than summary repetition.",
+              point: "[Crit C5] Concludes with cohesive comparative synthesis rather than summary repetition.",
               keywords: ["neutral backdrop", "tranquil containment", "regulate bodies"],
             },
             // Criterion D (5 marks): Language clarity, precision, register, embedded quotations, variety
             {
-              point: "[Crit D01] Embeds crisp 2–5 word closed-book micro-quotations grammatically inside analytical clauses.",
+              point: "[Crit D1] Embeds crisp 2–5 word closed-book micro-quotations grammatically inside analytical clauses.",
               keywords: ["sprawling flamboyant", "comfortably and tastefully", "furtive"],
             },
             {
-              point: "[Crit D02] Deploys surgical analytical verbs ('dismantles', 'relegates', 'externalise', 'fractures', 'reverberates').",
+              point: "[Crit D2] Deploys surgical analytical verbs ('dismantles', 'relegates', 'externalise', 'fractures', 'reverberates').",
               keywords: ["relegates", "externalise", "fractures", "dismantles"],
             },
             {
-              point: "[Crit D03] Sustains formal, varied, incisive academic register without filler.",
+              point: "[Crit D3] Sustains formal, varied, incisive academic register without filler.",
               keywords: ["infantilisation", "provocatively", "harrowing", "circumscribed"],
             },
             {
-              point: "[Crit D04] Applies form-specific literary terminology accurately across Drama and Prose Fiction.",
+              point: "[Crit D4] Applies form-specific literary terminology accurately across Drama and Prose Fiction.",
               keywords: ["naturalist", "thresholds", "focalisation", "journal"],
             },
             {
-              point: "[Crit D05] Clearly stamps illustrative named works `[Example text — not a set text]` with total clarity.",
+              point: "[Crit D5] Clearly stamps illustrative named works `[Example text — not a set text]` with total clarity.",
               keywords: ["example text", "ibsen", "gilman"],
             },
           ],
@@ -1988,21 +1969,21 @@ export const practice: TopicPractice = {
       commandTerm: "Calculate",
       guideRef: "rubric-mastery-crit-a-d",
       question:
-        "An **SL** candidate scores **16/20** on Paper 1 (35% weight), **24/30** on Paper 2 (35% weight), and **32/40** on the Individual Oral (30% weight). Calculate their exact weighted overall percentage across all three SL components.",
+        "An **SL** candidate scores **16/20** on Paper 1 (35% weight), **20/25** on Paper 2 (35% weight), and **32/40** on the Individual Oral (30% weight). Calculate their exact weighted overall percentage across all three SL components.",
       answer: { type: "number", value: 80, display: "80%" },
       traps: [
         {
-          spec: { type: "number", value: 72 },
-          feedback: "72 is the unweighted raw mark sum (16 + 24 + 32 = 72 out of 90) — compute each component's percentage and apply the 35% / 35% / 30% weights!",
+          spec: { type: "number", value: 68 },
+          feedback: "68 is the unweighted raw mark sum (16 + 20 + 32 = 68 out of 85) — compute each component's percentage and apply the 35% / 35% / 30% weights!",
         },
       ],
       hints: [
-        "Find each component's percentage first: 16/20 = 80%, 24/30 = 80%, 32/40 = 80%.",
+        "Find each component's percentage first: 16/20 = 80%, 20/25 = 80%, 32/40 = 80%.",
         "Compute 0.35 × 80 + 0.35 × 80 + 0.30 × 80.",
       ],
       solution: [
         "Paper 1: 16 / 20 = 80% → 80 × 0.35 = 28%.",
-        "Paper 2: 24 / 30 = 80% → 80 × 0.35 = 28%.",
+        "Paper 2: 20 / 25 = 80% → 80 × 0.35 = 28%.",
         "Individual Oral: 32 / 40 = 80% → 80 × 0.30 = 24%.",
         "Total weighted score: 28 + 28 + 24 = **80%**.",
       ],

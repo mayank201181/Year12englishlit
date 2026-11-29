@@ -139,7 +139,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Identify",
         guideRef: "seven-central-concepts",
         question:
-          "In a translated novella, a clerk wakes into an altered physical body (comparable to Franz Kafka's *The Metamorphosis* `[Example text — not a set text]`), triggering a gradual collapse in how his family speaks to him. Which Central Concept specifically interrogates how irreversible change reshapes human relationships?",
+          "In a translated novella, a travelling salesman wakes into an altered physical body (comparable to Franz Kafka's *The Metamorphosis* `[Example text — not a set text]`), triggering a gradual collapse in how his family speaks to him. Which Central Concept specifically interrogates how irreversible change reshapes human relationships?",
         options: [
           "Transformation, focusing on how profound physical or social upheaval alters selfhood and relational bonds",
           "Creativity, focusing on how artistic originality determines a character's financial independence",
@@ -611,7 +611,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Evaluate",
         guideRef: "narrowing-global-issues",
         question:
-          "A candidate writes: \"How a nineteenth-century Norwegian wife secretly forging a bank loan signature destroys her marriage\" (referencing Henrik Ibsen's *A Doll's House* `[Example text — not a set text]`). What is the primary diagnostic flaw here?",
+          "A candidate writes: \"How a nineteenth-century Norwegian wife secretly forging her father's signature on a loan destroys her marriage\" (referencing Henrik Ibsen's *A Doll's House* `[Example text — not a set text]`). What is the primary diagnostic flaw here?",
         options: [
           "It is far too broad and generic to link to any concrete dramatic detail in the opening act",
           "It violates the rule that translated dramas must address scientific or environmental themes",
@@ -1267,19 +1267,19 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Calculate",
         guideRef: "pairing-english-translated-works",
         question:
-          "An HL candidate studies the minimum **13 works** (including 4 works in translation). After selecting 1 original English work and 1 translated work for their Individual Oral, and 1 translated work for their HL Essay, how many distinct **translated works** remain eligible for Paper 2?",
+          "An HL candidate studies the minimum **10 works** (including 3 works in translation). After selecting 1 original English work and 1 translated work for their Individual Oral, and 1 translated work for their HL Essay, how many distinct **translated works** remain eligible for Paper 2?",
         options: [
-          "4 translated works, because Paper 2 permits reusing any translated work studied in DP1",
-          "3 translated works, because the HL Essay never counts toward the non-overlap restriction",
+          "3 translated works, because Paper 2 permits reusing any translated work studied in DP1",
+          "2 translated works, because the HL Essay never counts toward the non-overlap restriction",
           "0 translated works, because Paper 2 essays must be written solely on works originally in English",
-          "2 translated works, because 2 of the 4 translated works are locked by the IO and HL Essay",
+          "1 translated work, because 2 of the 3 translated works are locked by the IO and HL Essay",
         ],
         answerIndex: 3,
         explanation:
-          "Out of 4 studied works in translation, 1 is used in the Individual Oral and 1 is used in the HL Essay, leaving 4 − 1 − 1 = 2 distinct translated works available for Paper 2 (alongside 8 remaining English works = 10 eligible works total). Note that Paper 2 allows any two remaining eligible works (English or translated).",
+          "Out of 3 studied works in translation, 1 is used in the Individual Oral and 1 is used in the HL Essay, leaving 3 − 1 − 1 = 1 distinct translated work available for Paper 2 (alongside 6 remaining English works = 7 eligible works total). Note that Paper 2 allows any two remaining eligible works (English or translated).",
         hints: [
-          "Count how many of the 4 translated works were consumed by the IO and HL Essay.",
-          "Subtract consumed translated works from 4 under the strict non-overlap rule.",
+          "Count how many of the 3 translated works were consumed by the IO and HL Essay.",
+          "Subtract consumed translated works from 3 under the strict non-overlap rule.",
         ],
       },
       {
@@ -1877,7 +1877,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Distinguish",
         guideRef: "seven-central-concepts",
         question:
-          "In a postcolonial short-story cycle comparable to Arundhati Roy's *The God of Small Things* `[Example text — not a set text]`, rural domestic workers appear solely through wealthy employers' clipped remarks and are never granted direct interiority. If an essay's core argument interrogates *the ethical politics of who is rendered audible or erased in public memory*, which Central Concept should be the PRIMARY anchor?",
+          "In a postcolonial novel comparable to Arundhati Roy's *The God of Small Things* `[Example text — not a set text]`, rural domestic workers appear solely through wealthy employers' clipped remarks and are never granted direct interiority. If an essay's core argument interrogates *the ethical politics of who is rendered audible or erased in public memory*, which Central Concept should be the PRIMARY anchor?",
         options: [
           "Creativity, because omitting direct dialogue from minor characters guarantees unconventional poetic rhythm",
           "Transformation, because wealthy employers undergo a sudden change of economic class by the closing story",
@@ -2411,15 +2411,15 @@ export const mcqPapers: Paper[] = [
         options: [
           "SL: minimum 6 works (at least 2 translated); HL: minimum 10 works (at least 3 translated)",
           "SL: minimum 9 works (at least 3 translated); HL: minimum 13 works (at least 4 translated)",
-          "SL: minimum 10 works (at least 5 translated); HL: minimum 15 works (at least 6 translated)",
+          "SL: minimum 7 works (at least 2 translated); HL: minimum 10 works (at least 3 translated)",
           "SL: minimum 8 works (at least 4 translated); HL: minimum 12 works (at least 5 translated)",
         ],
-        answerIndex: 1,
+        answerIndex: 2,
         explanation:
-          "IB English A: Literature requires a minimum of **9 studied works at SL** (including at least 3 works in translation) and **13 studied works at HL** (including at least 4 works in translation). Knowing your exact pool size prevents non-overlap headaches when reserving distinct works for the IO, HL Essay [HL], and Paper 2. A frequent mistake is misremembering Language & Literature totals (4 SL / 6 HL literary works) as Literature totals.",
+          "For exams from May 2026, IB English A: Literature requires a minimum of **7 studied works at SL** (at least 5 from the PRL, including at least 2 works in translation) and **10 studied works at HL** (at least 7 from the PRL, including at least 3 works in translation). The 9 / 13 option is the superseded pre-2026 rule. Knowing your exact pool size prevents non-overlap headaches when reserving distinct works for the IO, HL Essay [HL], and Paper 2. A frequent mistake is misremembering Language & Literature totals (4 SL / 6 HL literary works) as Literature totals.",
         hints: [
-          "Recall the syllabus work-pool rule from the guide: 9 works for SL and 13 works for HL.",
-          "Check the minimum translated subset inside each pool (≥3 at SL, ≥4 at HL).",
+          "Recall the syllabus work-pool rule from the guide: 7 works for SL and 10 works for HL.",
+          "Check the minimum translated subset inside each pool (≥2 at SL, ≥3 at HL).",
         ],
       },
       {
@@ -2738,7 +2738,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "The IB non-overlap rule permanently retires BOTH Individual Oral works AND the HL Essay work from Paper 2! Committing both favourite Paper 2 novels to the IO and HL Essay forces a last-minute scramble onto less-practised works right before external exams. Mapping all 13 HL works inside the Learner Portfolio early prevents this DP2 trap completely.",
+          "The IB non-overlap rule permanently retires BOTH Individual Oral works AND the HL Essay work from Paper 2! Committing both favourite Paper 2 novels to the IO and HL Essay forces a last-minute scramble onto less-practised works right before external exams. Mapping all of the HL studied works (minimum 10) inside the Learner Portfolio early prevents this DP2 trap completely.",
         hints: [
           "Check which assessments permanently retire a studied work from Paper 2 under the non-overlap rule.",
           "Count how many of the candidate's two heavily practised Paper 2 novels remain legally usable in May.",
