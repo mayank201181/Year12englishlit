@@ -336,6 +336,116 @@ export const mcqPapers: Paper[] = [
         explanation:
           "Pairing a character-anchored temporal deictic ('Tomorrow') with narrative past tense ('was'), alongside the caustic evaluative aside ('which of course they did not'), is a textbook hallmark of free indirect discourse.",
       },
+      {
+        id: "5-prose-fiction-nonfiction-m1-q16",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "narrative-perspective-focalization",
+        question:
+          "Read this unseen first-person extract:\n\n> *I scarcely exchanged three words with my upstairs neighbour all winter and never pried into her affairs. Still, I find it odd that she switched from blue willow saucers to plain stoneware the very Thursday her lamp stopped burning past eleven.*\n\nWhich textual cue most sharply exposes narrative unreliability here?",
+        options: [
+          "Omniscient zero focalisation revealing the neighbour's private fears directly",
+          "Tonal incongruity pairing humorous slang with a tragic domestic crisis",
+          "Abrupt temporal prolepsis leaping forward to announce the neighbour's eviction",
+          "Micro-contradiction between claimed indifference and obsessive surveillance detail",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Compare the speaker's claim in Sentence 1 ('never pried') against the exact particulars recalled in Sentence 2.",
+          "Ask how someone who 'scarcely' noticed a neighbour could track exact china patterns and lamp curfews.",
+        ],
+        explanation:
+          "Unreliability surfaces through micro-contradiction: claiming aloof disinterest ('never pried') directly clashes with intimate observational recall of crockery changes and late-night lamp routines. A common trap is mistaking this intimate knowledge for omniscient zero focalisation, when the narrator is actually a first-person observer exposing covert fixation.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m1-q17",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "narrative-perspective-focalization",
+        question:
+          "Compare these two versions of the same moment inside a cathedral:\n\n> **Version 1:** *He told himself that the choir had simply been delayed by sleet.*\n> **Version 2:** *The choir had surely been delayed by sleet; why else would the gallery stand empty at ten past six?*\n\nWhat analytical shift occurs between Version 1 and Version 2?",
+        options: [
+          "Dropping the reporting tag moves from close third-person thought into double-voiced free indirect discourse",
+          "Removing the reporting verb turns internal focalisation into clinical camera-eye external focalisation",
+          "Inserting a rhetorical question converts third-person narration into direct quoted interior monologue",
+          "Adding the adverb 'surely' establishes objective omniscient certainty about the choir's late arrival",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Check John Gardner's psychic distance ladder: Level 3 uses reporting verbs ('He told himself'), whereas Level 4 removes them.",
+          "Notice how 'surely' and the unquoted question let the organist's anxious self-reassurance bleed straight into narrative grammar.",
+        ],
+        explanation:
+          "Version 1 sits at Level 3 close third-person via the explicit reporting clause ('He told himself'); Version 2 removes that buffer and adds the subjective modal ('surely') and unquoted question, sliding into Level 4 free indirect discourse. Students often mistakenly call any unquoted thought 'direct interior monologue', forgetting that direct monologue uses first-person pronouns and present tense.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m1-q18",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "prose-time-setting-symbolism",
+        question:
+          "In an unseen novel extract, the executive board meets beneath acoustic walnut panelling on the ninth floor while night cleaners sign their attendance clipboards beside rattling steam pipes in a windowless sub-basement. How does setting function analytically here?",
+        options: [
+          "Through pathetic fallacy projecting gloomy weather onto the board's emotional mood",
+          "Through nostalgic pastoral imagery idealising traditional manual trades over office work",
+          "Through vertical spatial contrast encoding institutional hierarchy and invisible class power",
+          "Through a concentric frame narrative proving the cleaners are telling the board's story",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Look at the architectural contrast: ninth-floor walnut acoustic comfort versus windowless subterranean noise.",
+          "In IB prose analysis, space rarely acts as mere backdrop — ask what social structure the architecture physically maps.",
+        ],
+        explanation:
+          "Vertical spatial contrast (elevated soundproof luxury versus subterranean mechanical discomfort) physically encodes class stratification and institutional hierarchy. A frequent exam mistake is calling any gloomy indoor setting 'pathetic fallacy', which specifically attributes human emotion to weather or natural landscape rather than architectural power divisions.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m1-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        guideRef: "narrative-perspective-focalization",
+        question:
+          "Read this unseen extract from a customs inspector's first-person log:\n\n> *At 09:14 we impounded three hand-woven woollen textiles classified under irregular personal baggage; minor vocal distress from the elderly claimant was duly noted and the desk cleared by 09:20.*\n\nHow does **tonal incongruity** reveal unreliability here?",
+        options: [
+          "Warm sentimental diction exaggerates a routine baggage check into melodramatic tragedy",
+          "Fragmented stream-of-consciousness syntax proves the inspector suffered sudden memory loss",
+          "Archaic poetic metaphor disguises the customs hall as an allegorical pastoral landscape",
+          "Sanitised bureaucratic jargon masks human dispossession, exposing institutional detachment",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Contrast the lived human event (seizing an elderly traveller's hand-woven heirlooms while they cry out) with phrases like 'minor vocal distress' and 'desk cleared'.",
+          "Ask whether calm, administrative diction equals genuine moral objectivity.",
+        ],
+        explanation:
+          "Tonal incongruity arises when sterile bureaucratic language ('irregular personal baggage', 'minor vocal distress') flattens acute grief into tidy clerical efficiency, exposing ideological conditioning and ethical blindness. A classic student trap is equating calm, formal register with reliable objectivity rather than interrogating what administrative euphemism conceals.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m1-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        guideRef: "prose-time-setting-symbolism",
+        question:
+          "Read this unseen prose extract:\n\n> *When Maestro Kovács stepped onto the podium without greeting the orchestra, four second-violinists immediately lowered their bows, slid their pencils inside their coat sleeves, and stared fixedly at their rosin boxes.*\n\nWhich characterising strategy constructs Maestro Kovács's authority here?",
+        options: [
+          "Explicit direct characterisation naming his cruelty through omniscient adjectives",
+          "Indirect characterisation revealing intimidation through others' synchronised physical withdrawal",
+          "Proleptic flashforward warning readers that the violinists will resign after the concert",
+          "Internal focalisation diving deeply into Kovács's private anxieties about his rehearsal tempo",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Notice that the narrator never calls Kovács 'tyrannical' or 'intimidating' — how do we still sense fear instantly?",
+          "Look at whose physical micro-gestures and sudden stillness do the characterising work.",
+        ],
+        explanation:
+          "Rather than lecturing with explicit adjectives, the extract uses indirect characterisation: the musicians' synchronised, defensive stillness ('lowered their bows', 'stared fixedly') lets the reader infer Kovács's intimidating power through embodied social reaction. Students frequently overlook how other characters' bodily reflexes function as indirect characterisation of a dominant figure.",
+      },
     ],
   },
 
@@ -674,6 +784,116 @@ export const mcqPapers: Paper[] = [
         explanation:
           "Understatement and tonal restraint trust the reader's ethical imagination: placing one stark concrete detail beside cool evidence creates piercing pathos without triggering resistance to sentimental manipulation.",
       },
+      {
+        id: "5-prose-fiction-nonfiction-m2-q16",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "rhetoric-persona-truth-claims",
+        question:
+          "Read this unseen speech sentence:\n\n> *When the aqueduct cracked, they promised review; when the wells ran dry, they ordered review; when the orchards blackened, they published review.*\n\nWhich rhetorical scheme is created by repeating the word *'review'* at the close of each clause?",
+        options: [
+          "Anaphora — hammering a repeated opening phrase to build nostalgic solidarity",
+          "Hypotaxis — layering causal subordinate clauses to soften civic accountability",
+          "Epistrophe — repeating the closing noun to satirise empty bureaucratic delay",
+          "Antithesis — pairing opposite climatic terms inside mirrored balanced syntax",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Check WHERE the repeated word ('review') lands inside every clause — at the start or at the very end?",
+          "Notice how each worsening physical disaster ends in the exact same hollow administrative noun.",
+        ],
+        explanation:
+          "Repeating 'review' at the close of successive clauses is epistrophe (contrasting with anaphora, which repeats clause openings), creating biting acoustic irony as worsening ecological ruin repeatedly dead-ends in bureaucratic paperwork. The most common student trap is labelling any clause-level repetition 'anaphora' without verifying clause position.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m2-q17",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "literary-nonfiction-genres",
+        question:
+          "In a literary essay on urban expressways, the writer rejects planners' neutral terms (*'corridor'*, *'realignment'*) and describes the motorway using surgical diction (*'excising'*, *'scar tissue'*, *'amputated streets'*). What is the primary analytical significance of this figurative lens?",
+        options: [
+          "It frames the city as a wounded living organism, embedding ethical argument inside lexical choice",
+          "It adds decorative poetic flourish unrelated to the essayist's underlying civic critique",
+          "It proves the passage belongs to medical journalism rather than literary non-fiction",
+          "It guarantees neutral objective reporting by substituting clinical terminology for emotion",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Ask how calling a demolished avenue 'amputated' shapes the reader's moral sympathy differently from calling it 'realigned'.",
+          "In literary non-fiction, sustained semantic fields act as conceptual arguments rather than surface ornament.",
+        ],
+        explanation:
+          "Sustained surgical metaphor personifies the neighbourhood as a living body subjected to invasive trauma, embedding moral critique directly inside diction rather than relying solely on overt thesis statements. A common trap is treating imagery in non-fiction either as mere 'decorative prettiness' or as clinical neutrality simply because medical terms are used.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m2-q18",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "rhetoric-persona-truth-claims",
+        question:
+          "Read this unseen sentence from a satirical personal essay:\n\n> *Our municipal charter promises clean reservoirs, transparent audits, and an eighteen-month waiting list for any resident naive enough to request either.*\n\nHow does the **tricolon** achieve its ironic impact here?",
+        options: [
+          "By listing three synonymous civic reforms to create solemn celebratory crescendo",
+          "By compressing three separate decades into an unspoken temporal ellipsis",
+          "By shifting from first-person plural 'Our' into detached third-person external focalisation",
+          "By establishing lofty civic cadence on the first two beats before springing a satirical sting on the third",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Compare the tone of items 1 and 2 ('clean reservoirs', 'transparent audits') with item 3 ('an eighteen-month waiting list...').",
+          "Recall that a tricolon can either build heroic climax OR undercut expectation on its final beat.",
+        ],
+        explanation:
+          "The tricolon lures the reader with two brisk, idealistic civic promises before sabotaging that rhythm with a sprawling, bureaucratic third clause, turning rhythmic anticipation into sharp satire. Students often wrongly assume tricolon only ever generates solemn gravity or inspirational momentum.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m2-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        guideRef: "literary-nonfiction-genres",
+        question:
+          "In a retired diplomat's chronological **autobiography**, a chapter detailing an international trade summit pauses unexpectedly to confess how violently her fingers trembled whenever she spoke without handwritten cue cards. How should a Band 5 IB candidate analyse this moment?",
+        options: [
+          "As a genre breach proving the writer accidentally switched into fictional melodrama",
+          "As deliberate self-fashioning balancing public institutional authority against private vulnerability",
+          "As proof that autobiographies must exclude historical milestones in favour of childhood anecdotes",
+          "As an unreliable micro-contradiction demonstrating the diplomat never attended the summit",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Think about the core tension listed for autobiography in literary non-fiction: public authority versus private vulnerability.",
+          "Ask how admitting private nerves shapes the reader's trust in a public figure's narrative persona.",
+        ],
+        explanation:
+          "Skilled autobiographers manage self-fashioning across the tension between public legacy and private fragility; admitting embodied anxiety humanises institutional authority and deepens candid ethos. A frequent misconception is assuming autobiography must remain uniformly triumphalist or confusing any brief vulnerable moment with thematic memoir.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m2-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        guideRef: "rhetoric-persona-truth-claims",
+        question:
+          "In a feature-length travelogue about a historic silk mill, the writer quotes the estate manager verbatim across two full paragraphs, yet compresses the night-shift weavers' grievances into one brief passive clause (*'a few floor hands noted minor pacing concerns'*). Which critical reading best interrogates **truth-claims** here?",
+        options: [
+          "Praising the travelogue as strictly neutral because both management and workers appear in the text",
+          "Dismissing the passage as worthless fiction because non-fiction writers must never paraphrase speech",
+          "Examining how selective quotation and passive summary grant authority to power while muting labour voices",
+          "Arguing that the passive clause represents free indirect discourse inside the weavers' collective mind",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Ask: who gets direct voice, individuated diction, and narrative space — and who gets flattened into a vague passive summary?",
+          "Interrogating truth-claims means noticing selective framing and silence, not merely checking whether a group is mentioned.",
+        ],
+        explanation:
+          "Evaluating truth-claims requires inspecting selective framing: awarding direct verbatim speech to the manager while flattening workers into an anonymous, minimised passive summary subtly skews reader sympathy toward institutional authority. A common trap is mistaking token mention of both sides for genuinely balanced representation.",
+      },
     ],
   },
 
@@ -1011,6 +1231,1460 @@ export const mcqPapers: Paper[] = [
         ],
         explanation:
           "This Band 5 claim moves well beyond vague praise or reductive binaries: it identifies both the syntactic antithesis and the register clash (bureaucratic abstraction vs predatory personification 'ate') to show how language masks human displacement.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m3-q16",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "literary-nonfiction-genres",
+        question:
+          "An unseen IB Paper 1 passage opens with a dated personal recollection of crossing a mountain pass by night coach, moves into an associative inquiry on colonial road maps, and closes with reflective self-questioning. Why is calling this passage *'a short story'* throughout a commentary a costly exam error?",
+        options: [
+          "It misidentifies literary non-fiction, blinding the essay to persona, observer's gaze, and truth-claims",
+          "It violates an IB rule forbidding candidates from mentioning figurative imagery in non-fiction texts",
+          "It suggests the passage uses poetic metre rather than prose sentences and paragraph breaks",
+          "It prevents the candidate from commenting on sentence length, pacing, or visual metaphors",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Check what analytical tools you lose if you treat a travelogue or personal essay as fictional plot.",
+          "Think about the contextual blurb and genre-specific conventions rewarded under Criteria A and B.",
+        ],
+        explanation:
+          "Calling a personal essay or travelogue 'a story' signals genre misreading right away, leading students to hunt for fictional plot arcs instead of analysing crafted persona, structural turns, observer's gaze, and negotiated truth-claims. A common trap is assuming genre labels are superficial once figurative devices are identified.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m3-q17",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "prose-time-setting-symbolism",
+        question:
+          "In a Paper 1 prose commentary, a student quotes a hesitant line of dialogue (*'I thought perhaps we might... never mind'*) and calls the three dots *'Genette's temporal ellipsis showing years of story time erased'*. What is the precise correction?",
+        options: [
+          "Three punctuation dots are actually called analepsis because they glance backward in time",
+          "Genette reserved temporal ellipsis exclusively for spoken political oratory and letters",
+          "Temporal ellipsis occurs only when a narrator spends several pages describing one silent second",
+          "Narratological ellipsis omits an unvoiced span of story time, whereas three dots mark typographical hesitation",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Separate punctuation syntax ('...' inside a spoken sentence) from narratological duration across paragraphs or chapters.",
+          "Recall how many lines of text narrate skipped years in a temporal ellipsis.",
+        ],
+        explanation:
+          "In narratology, temporal ellipsis is a pacing device where a span of story time passes unnarrated (e.g., skipping five years across a blank line), whereas typographical three dots ('...') indicate vocal hesitation or trailing speech. Confusing punctuation ellipses with narratological temporal ellipsis is a classic Paper 1 terminology trap.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m3-q18",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        guideRef: "rhetoric-persona-truth-claims",
+        question:
+          "Read this unseen memoir excerpt:\n\n> *At nine I flinched whenever Uncle Victor pressed banknotes into my palm while smiling at my silent father; only at forty, after twenty years of defending his 'generosity', have I finally relearned the accuracy of my childhood dread.*\n\nWhat nuanced form of the **double-self** appears here?",
+        options: [
+          "The retrospective adult mocks the naive child for failing to appreciate practical financial kindness",
+          "The retrospective adult concedes that the younger experiencing self perceived an ethical truth later rationalised away",
+          "The two temporal selves vanish into neutral external focalisation with zero moral commentary",
+          "The experiencing child speaks from future hindsight using omniscient proleptic authority",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Ask who saw more clearly — the nine-year-old who flinched, or the adult during those intervening twenty years?",
+          "Look closely at the phrase 'relearned the accuracy of my childhood dread'.",
+        ],
+        explanation:
+          "Rather than portraying adult hindsight as automatically wiser than childhood naivety, the retrospective self confesses that adult rationalisation obscured a moral truth the experiencing child sensed immediately. Students frequently fall into the trap of assuming the older memoir voice always corrects a 'foolish' younger self.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m3-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        guideRef: "narrative-perspective-focalization",
+        question:
+          "A candidate is planning a Paper 1 commentary on an unseen prose extract about a retired archivist packing censored files. Which body-paragraph structure best meets **Band 5 Criterion C (Focus and Organisation)**?",
+        options: [
+          "Organising paragraphs around progressive conceptual tensions — such as institutional compliance versus quiet memory — tracking shifts across the passage",
+          "Walking strictly sentence-by-sentence from Paragraph 1 to Paragraph 5 so every chronological event is retold thoroughly",
+          "Dedicating one paragraph solely to metaphors, a second solely to verbs, and a third solely to punctuation marks",
+          "Summarising the archivist's entire imagined backstory before briefly mentioning two stylistic devices near the conclusion",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Recall the core Paper 1 exam mistake regarding structure: chronological summary and isolated technique-lists cap Criterion C.",
+          "Think about how strong essays cluster evidence around evolving ideas and tensions rather than line order.",
+        ],
+        explanation:
+          "Band 5 Criterion C rewards a cohesive conceptual architecture built around evolving tensions (tracking how focalisation, pacing, and symbolism interact across the whole text). Both chronological plot retelling and isolated 'device-by-device' checklists fragment argument and trap essays in lower bands.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m3-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        guideRef: "rhetoric-persona-truth-claims",
+        question:
+          "Under the May 2026 IB Paper 2 rubric (25 marks total across Criteria A, B1, B2, C, and D — 5 marks each), which comparative move most directly secures Band 5 on **Criterion B2 (Comparison and Contrast)** when pairing a prose novel and a memoir?",
+        options: [
+          "Analysing the novel thoroughly in the first half of the essay and reserving the memoir cleanly for the second half",
+          "Listing five identical plot events shared by both texts before concluding that both writers value personal honesty",
+          "Weaving point-by-point evaluation of how fictional FID versus memoirist hedging reshapes a shared thematic tension",
+          "Arguing that the memoir automatically carries superior moral weight because non-fiction records historical reality",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Criterion B2 (5 marks out of 25) specifically assesses sustained, form-sensitive comparison and contrast rather than isolated analyses.",
+          "Look for integrated comparison that connects distinct literary forms directly to divergent effects.",
+        ],
+        explanation:
+          "Because Paper 2 allocates a dedicated 5-mark Criterion B2 (out of 25 total) to Comparison and Contrast, Band 5 essays integrate both works continuously, showing how medium-specific craft (such as fictional free indirect discourse versus memoirist epistemic hedging) produces distinct ethical effects. Writing two separate block mini-essays or treating non-fiction as inherently truer than fiction caps comparative evaluation.",
+      },
+    ],
+  },
+
+  {
+    id: "5-prose-fiction-nonfiction-m4",
+    title: "MCQ Paper 4 — Narrative Consciousness, Unreliability & Psychic Distance",
+    level: "SL",
+    questions: [
+      {
+        id: "5-prose-fiction-nonfiction-m4-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        guideRef: "narrative-perspective-focalization",
+        question:
+          "A third-person short story follows a suspicious landlord watching his quiet tenant carry a locked violin case upstairs, filtering every sound and glance exclusively through the landlord's distrust. Why is labelling this narration *'objective because it is third-person'* analytically wrong?",
+        options: [
+          "Third-person narration is forbidden from using past-tense verbs when describing suspicion",
+          "Third-person voice paired with internal focalisation still traps readers inside one flawed character's bias",
+          "Third-person stories automatically use external camera-eye focalisation with zero emotional colouring",
+          "Only second-person narration can introduce subjective bias or flawed inference into prose fiction",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Separate Genette's two axes: grammatical voice ('he/she') versus focalisation (whose mind perceives).",
+          "Does replacing 'I' with 'he' remove prejudice if the reader sees strictly through one suspicious consciousness?",
+        ],
+        explanation:
+          "Grammatical person never guarantees neutrality: third-person narration governed by fixed internal focalisation funnels every detail through a single biased consciousness. The classic student trap is assuming first-person automatically equals bias while third-person automatically equals omniscient objectivity.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m4-q02",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        guideRef: "narrative-perspective-focalization",
+        question:
+          "Read this unseen prose sentence:\n\n> *Mina paused on the attic stairs, staring at the blistered ceiling plaster: *I should never have signed this lease before checking the rafters.**\n\nWhich technique presents Mina's italicised thought?",
+        options: [
+          "Free indirect discourse blending narrator grammar with unspoken character idiom",
+          "External focalisation restricting the narration solely to observable ceiling plaster",
+          "Zero omniscient focalisation explaining the landlord's concealed maintenance history",
+          "Direct interior monologue quoting first-person present-tense thought explicitly",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Look at the pronoun ('I') and verb form ('should never have signed') inside the italicised clause.",
+          "Contrast explicit first-person thought in italics with third-person past-tense free indirect discourse.",
+        ],
+        explanation:
+          "Because the thought switches explicitly into italicised first-person ('I') without third-person grammatical transposition, it is direct interior monologue rather than free indirect discourse. A pervasive IB misconception is assuming that any italicised or quoted thought counts as free indirect discourse.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m4-q03",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        guideRef: "narrative-perspective-focalization",
+        question:
+          "Read this unseen opening sentence:\n\n> *During the severe winter of 1938, the prairie junction lost its last operating grain elevator and half its seasonal freight traffic.*\n\nWhich level of John Gardner's **psychic distance** scale operates here?",
+        options: [
+          "Level 1 (Cosmic / Panoramic), establishing broad historical perspective from far above any individual mind",
+          "Level 3 (Close Third / Internal), anchoring sensory details inside one resident's intimate anxiety",
+          "Level 4 (Free Indirect Discourse), merging character exclamations seamlessly into past-tense narration",
+          "Level 5 (Stream of Consciousness), reproducing unfiltered associative impressions in fractured syntax",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Notice that no individual character even appears yet — the narration surveys an entire town and season from a wide historical lens.",
+          "Place this sweeping historical overview at the very top (most distant) rung of Gardner's 1–5 ladder.",
+        ],
+        explanation:
+          "Level 1 (Cosmic / Panoramic) psychic distance stands furthest from private interiority, surveying collective history across wide temporal and geographic scale with detached authority. Students sometimes mislabel Level 1 as 'Level 2 social exterior', which zooms in to name a specific character performing visible actions.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m4-q04",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        guideRef: "narrative-perspective-focalization",
+        question:
+          "Read this unseen sentence:\n\n> *Old Mateo sat on the limestone curb outside the shuttered foundry, turning a bent copper washer slowly between his thumb and forefinger.*\n\nWhich level of Gardner's **psychic distance** scale best fits this sentence?",
+        options: [
+          "Level 1 (Cosmic / Panoramic), summarising national industrial decline without naming any person",
+          "Level 5 (Stream of Consciousness), abandoning standard syntax for raw associative grief",
+          "Level 2 (Social Exterior), naming a character and recording outward gesture from just outside consciousness",
+          "Level 4 (Free Indirect Discourse), fusing unspoken curses directly into past-tense reporting",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Unlike Level 1, a named individual ('Old Mateo') appears; unlike Level 3, we are not told what he feels or thinks internally.",
+          "Think of a camera positioned across the street watching Mateo's fingers turn the copper washer.",
+        ],
+        explanation:
+          "Level 2 (Social Exterior) narrows from panoramic history onto a specific named character and physical setting while remaining just outside private thought, letting tangible gesture ('turning a bent copper washer') imply mood indirectly. A common error is jumping straight to Level 3 even though no internal verb ('felt', 'dreaded', 'remembered') grants access to Mateo's mind.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m4-q05",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "narrative-perspective-focalization",
+        question:
+          "Read this unseen sentence:\n\n> *Here in the echoing conservatory nobody would dare interrupt her rehearsal — surely even the new dean respected a bolted oak door.*\n\nWhich pair of linguistic features most cleanly proves **free indirect discourse** here?",
+        options: [
+          "The concrete nouns 'conservatory' and 'oak door' anchoring realistic architectural setting",
+          "The proximal spatial deictic 'Here' and subjective modal 'surely' embedded inside third-person past tense",
+          "The absence of any personal pronouns or evaluative attitude toward the conservatory administration",
+          "The reporting clause introducing spoken dialogue between the musician and the new dean",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Look at the opening spatial pointer ('Here') and the hopeful value judgement ('surely') paired with past tense ('would dare', 'respected').",
+          "In objective past-tense narration, 'Here' would normally shift to 'There', and 'surely' would vanish.",
+        ],
+        explanation:
+          "Free indirect discourse embeds the character's proximal spatial deictic ('Here') and hopeful modal colouring ('surely') directly inside third-person past-tense grammar without quotation marks or reporting verbs. Students often misidentify mere descriptive nouns as proof of FID while missing the deictic and modal fingerprints.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m4-q06",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "narrative-perspective-focalization",
+        question:
+          "In an unseen first-person confession, the narrator begins recounting the instant his younger brother slipped off a wet pier — then abruptly spends half a page praising the varnish quality of the harbour's cedar pilings before skipping to the next morning. Which cue of **unreliable narration** operates here?",
+        options: [
+          "Selective omission and abrupt digression steering away from the exact moment of moral accountability",
+          "Zero omniscient focalisation inserting historical facts about timber craftsmanship for balance",
+          "Comic hyperbole proving the narrator feels relieved that the pier was properly varnished",
+          "Proleptic foreshadowing revealing the exact verdict of a maritime safety inquiry years later",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Ask WHY the speaker suddenly obsesses over wood varnish at the exact second his brother falls into the water.",
+          "Look among Wayne Booth's classic cues of unreliability: evasion right at the point of guilt.",
+        ],
+        explanation:
+          "Abrupt digression into trivia and selective omission right at a crisis of responsibility is a prime cue of unreliable narration, signalling suppressed guilt or trauma-driven avoidance. A common trap is mistaking evasive detour for harmless descriptive filler or omniscient background detail.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m4-q07",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "narrative-perspective-focalization",
+        question:
+          "Drawing on Wayne Booth's framework — classically illustrated by Stevens in Kazuo Ishiguro's *The Remains of the Day* `[Example text — not a set text]` — why can a scrupulously polite, rule-obeying narrator still be deeply **unreliable**?",
+        options: [
+          "Because polite formal grammar is automatically classified as satirical parody in prose fiction",
+          "Because every first-person narrator in IB Literature deliberately invents criminal falsehoods",
+          "Because courteous narrators always rely on Level 5 stream of consciousness without punctuation",
+          "Because ideological conditioning, vanity, or self-deception can distort judgement without deliberate lying",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Does unreliability require conscious deceit, or can a narrator genuinely believe their own narrow rationalisations?",
+          "Think about how devotion to status, duty, or decorum can blind a speaker to human cost.",
+        ],
+        explanation:
+          "Wayne Booth emphasises that unreliability stems just as often from ideological conditioning, trauma, naivety, or self-deception as from intentional falsehood — making the narrator's blind spots tragically self-revealing. A frequent misconception is equating 'unreliable narrator' strictly with a malicious liar.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m4-q08",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "narrative-perspective-focalization",
+        question:
+          "Read this unseen prose extract:\n\n> *Mayor Pelton folded his notes serenely. Of course the ratepayers had clapped for barely three seconds; true civic vision always stunned provincial minds into reverent silence.*\n\nHow does **double-voiced irony** in the second sentence — echoing Jane Austen's *Emma* `[Example text — not a set text]` — operate?",
+        options: [
+          "The narrator steps forward explicitly to lecture readers about the mayor's foolish vanity",
+          "External camera focalisation withholds Pelton's thoughts so readers must guess his reaction",
+          "Pelton's flattering self-justification inhabits narrative grammar while ironic framing quietly convicts him",
+          "Chronological summary compresses three years of municipal elections into a neutral factual report",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Notice that two voices share Sentence 2: Pelton's self-flattering spin ('Of course... reverent silence') and the narrator's dry ironic framing ('barely three seconds').",
+          "Why is letting vanity convict itself sharper than an explicit authorial scolding?",
+        ],
+        explanation:
+          "Because free indirect discourse merges character consciousness with third-person narrative grammar, double-voiced irony allows Pelton's grandiose rationalisation ('reverent silence') to collide against the stark fact ('barely three seconds'), exposing ego without overt narratorial preaching. Students often miss the irony and assume the narrator endorses Pelton's flattering explanation.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m4-q09",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "narrative-perspective-focalization",
+        question:
+          "Read this unseen three-sentence progression:\n\n> *(1) Every autumn the quarantine jetty handled forty timber schooners from the northern straits. (2) Nurse Halima wiped salt mist from her spectacles and checked the fever tally beside the lantern. (3) Could the harbour master truly sign clearance papers before sunrise when three deckhands were still shivering below deck?*\n\nWhat is the analytical effect of this shift in **psychic distance**?",
+        options: [
+          "Progressive inward zoom (Level 1 → Level 3 → Level 4) draws readers from institutional scale into urgent moral conscience",
+          "Steady outward retreat (Level 5 → Level 1) cools empathy by turning Halima into an anonymous statistic",
+          "Unchanging external focalisation keeps readers clinically locked outside Halima's ethical dilemma",
+          "Abrupt temporal prolepsis reveals that the northern schooners will sink later in the winter",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Track Gardner's scale sentence by sentence: wide shipping overview → named nurse with physical action → unquoted urgent question.",
+          "Notice how each sentence pulls the narrative camera closer to Halima's ethical unease.",
+        ],
+        explanation:
+          "Zooming steadily inward from panoramic trade statistics (Level 1) through individual action (Level 2/3) into unquoted free indirect discourse (Level 4) funnels abstract maritime bureaucracy down into one conscience grappling with human risk. A common Paper 1 mistake is assigning one static perspective label to an entire passage instead of tracking directional shifts.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m4-q10",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "narrative-perspective-focalization",
+        question:
+          "Read this unseen extract:\n\n> *Downstairs in the velvet showroom, Mr Solis smiled smoothly as he slipped the forged hallmark punch behind his ledger, confident his apprentice remained oblivious; upstairs in the loft, young Reza pressed his eye to the ventilation grate, silently counting every stamp.*\n\nWhich focalisation mode governs this extract, and what effect does it create?",
+        options: [
+          "Fixed internal focalisation through Mr Solis, trapping the reader inside his misplaced confidence",
+          "Zero focalisation moving simultaneously across minds and floors to generate taut dramatic irony",
+          "External focalisation observing only velvet surfaces while hiding both characters' intentions",
+          "Second-person narration implicating the reader directly in forging silver hallmarks",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Check whose private mental states are revealed in a single sentence: both Solis's confidence AND Reza's silent watchfulness.",
+          "What narratological term describes an omniscient viewpoint knowing more than any single character?",
+        ],
+        explanation:
+          "Zero (omniscient) focalisation penetrates both rooms and both minds simultaneously — exposing Solis's complacent illusion right beside Reza's silent witness — to generate crisp dramatic irony. Students often mistake simultaneous access to two minds inside one sentence for 'fixed internal focalisation'.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m4-q11",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "narrative-perspective-focalization",
+        question:
+          "Read this unseen extract:\n\n> *Magistrate Okafor pressed the purple seal onto the eviction notice, squared the corners of the docket with both thumbs, and sliced a ripe pear cleanly into four wedges with his pocketknife.*\n\nHow does **external focalisation** sharpen the passage's ethical tension?",
+        options: [
+          "By pouring out Okafor's guilty memories so the reader immediately forgives his legal duty",
+          "By using pathetic fallacy to make the fruit symbolise stormy weather outside the courtroom",
+          "By deploying first-person direct monologue to confess secret remorse over the eviction",
+          "By withholding all interior feeling so calm domestic routine collides chillingly against administrative cruelty",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Notice zero emotional words ('guilty', 'callous', 'tired') appear — only clinical physical surfaces: stamping, squaring paper, slicing a pear.",
+          "How does emotional withholding force the reader into active moral judgement?",
+        ],
+        explanation:
+          "Camera-eye external focalisation refuses to confirm whether Okafor feels numbness, malice, or routine detachment; juxtaposing an eviction seal with meticulous pear-slicing generates chilling moral ambiguity and compels active ethical scrutiny from the reader. A common trap is calling external focalisation 'unemotional bad writing' instead of recognising withholding as deliberate craft.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m4-q12",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "narrative-perspective-focalization",
+        question:
+          "In a first-person novel, the narrator initially accuses her sister of hoarding their father's pension — then pauses two pages later to quote her sister's faded hospital receipts, confessing: *'My resentment had invented a villain where only exhaustion lived.'* What narratological principle does this illustrate?",
+        options: [
+          "First-person narration is structurally incapable of achieving any measure of self-critique",
+          "Any narrator who revises an early assumption automatically switches into zero focalisation",
+          "Grammatical person does not fix reliability; a reflective first-person voice can actively test and correct bias",
+          "Quoting hospital receipts converts prose fiction permanently into historical autobiography",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Test the common IB misconception that 'first-person = always unreliable, third-person = always reliable'.",
+          "Notice how candid evidence-testing actually builds narrative credibility inside first-person voice.",
+        ],
+        explanation:
+          "Reliability depends on textual scrutiny rather than grammatical pronoun: a reflective first-person narrator who cross-checks prejudice against counter-evidence earns nuanced credibility, overturning the reductive myth that 'I' automatically signals untrustworthy bias.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m4-q13",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "narrative-perspective-focalization",
+        question:
+          "A student analysing an unseen prose passage quotes a character's prejudiced sentence delivered in free indirect discourse — *'After all, migrants from the floodplains never understood how to maintain proper stonework'* — and writes: *'The author clearly believes floodplain migrants lack architectural discipline.'* What critical error has occurred?",
+        options: [
+          "Mistaking direct quoted speech for an omniscient temporal ellipsis across chapters",
+          "Ignoring free indirect discourse and misattributing a character's ironic bias to the author",
+          "Failing to identify the sentence as an example of Level 5 stream of consciousness",
+          "Confusing a prose fiction novel extract with an epistolary travelogue addressed to architects",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Look at the conversational justification marker 'After all' tucked inside third-person past tense ('never understood').",
+          "Whose prejudice is being staged — the focalised character's, or the author's own endorsement?",
+        ],
+        explanation:
+          "Because free indirect discourse drops quotation marks and tags ('he scoffed'), careless readers frequently attribute a character's bigoted rationalisations straight to the author rather than reading them as ironically framed interiority. Separating character focalisation from authorial stance is essential for Band 5 Criterion A and B.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m4-q14",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "narrative-perspective-focalization",
+        question:
+          "Read this unseen prose fiction opening:\n\n> *We watched the surveyor's brass tripod climb the pasture ridge in April and assured one another that no motorway could survive our winter mudslides.*\n\nHow does **first-person plural voice** (*We*) function distinctively compared with singular *I*?",
+        options: [
+          "It constructs a shared communal consciousness whose collective reassurance hints at shared vulnerability or denial",
+          "It establishes unrestricted omniscient zero focalisation knowing the motorway engineers' confidential plans",
+          "It guarantees historical accuracy by transforming fictional villagers into verified non-fiction witnesses",
+          "It removes all subjective attitude by functioning strictly like external camera-eye focalisation",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Think about what 'We... assured one another' signals about solidarity — and about group wishful thinking.",
+          "Remember that 'we' is still a first-person participating voice, not omniscient zero focalisation.",
+        ],
+        explanation:
+          "First-person plural narration ('We') stages a collective voice bound by shared identity and mutual self-reassurance ('assured one another'), subtly foreshadowing collective denial or shared complicity. A common trap is confusing plural 'we' with omniscient third-person authority simply because multiple people are included.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m4-q15",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        guideRef: "narrative-perspective-focalization",
+        question:
+          "A first-person survivor recounting a tenement fire catalogues the exact floral wallpaper pattern and brass stair-rods across two meticulous paragraphs, yet skips abruptly past the moment the landing collapsed with one clipped phrase (*'Then there was smoke, and later tea at the parish hall'*). How should a Band 5 commentary interpret this unreliability?",
+        options: [
+          "As proof of dishonest fabrication intended to commit insurance fraud against the landlord",
+          "As careless authorial pacing showing the writer forgot to draft the central action scene",
+          "As trauma-driven cognitive shielding, where obsessive surface detail and abrupt omission enact unspeakable shock",
+          "As clinical external focalisation demonstrating that the survivor felt indifferent to the fire",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Remember Wayne Booth's spectrum of unreliability: not all omission stems from villainy or deceit.",
+          "Why might a traumatised consciousness cling to safe decorative details ('floral wallpaper') while blacking out catastrophe?",
+        ],
+        explanation:
+          "Band 5 readings recognise psychological causes of unreliability: hyper-fixating on safe peripheral ornament while jumping silently over collapse enacts trauma-induced dissociation rather than malicious deception. Labelling every unreliable narrator 'a liar' misses the poignant ethical dimension of fractured testimony.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m4-q16",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        guideRef: "narrative-perspective-focalization",
+        question:
+          "How can an IB candidate reliably distinguish a novel section using **zero focalisation** from two successive sections using **multiple internal focalisation**?",
+        options: [
+          "Zero focalisation always uses first-person pronouns, whereas multiple internal focalisation uses second-person address",
+          "Zero focalisation permits figurative imagery, whereas multiple internal focalisation strictly bans metaphors completely",
+          "Multiple internal focalisation always narrates strictly in chronological sequence without flashbacks or temporal gaps",
+          "Zero focalisation freely crosses minds and adds overarching irony, whereas multiple internal focalisation stays bounded per segment",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Ask whether the narrator knows MORE than every character at once, or steps strictly inside Character A's limited bubble and then separately inside Character B's bubble.",
+          "Think of Woolf's shifting interior perspectives versus an overarching nineteenth-century omniscient narrator.",
+        ],
+        explanation:
+          "Zero focalisation commands unrestricted overarching knowledge across characters, eras, and ironies simultaneously, whereas multiple (or variable) internal focalisation confines perception strictly within one focaliser's blind spots at a time before switching consciousnesses. Students routinely mislabel shifting internal focalisation as 'omniscient' simply because more than one character's thoughts appear across the book.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m4-q17",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        guideRef: "narrative-perspective-focalization",
+        question:
+          "Read this unseen sentence:\n\n> *The archivist must have misfiled the treaty map deliberately; obviously no veteran clerk misplaces a folio bound in scarlet morocco.*\n\nWhy are subjective modal expressions (*'must have'*, *'obviously'*) decisive Criterion B evidence in close reading?",
+        options: [
+          "They expose speculative projection masquerading as narrative fact inside free indirect discourse",
+          "They verify through formal logical logos that the archivist committed documented sabotage",
+          "They prove the narrator has zoomed out to Level 1 panoramic distance above individual motives",
+          "They indicate direct interior monologue because modals cannot appear in third-person syntax",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Test whether 'must have' and 'obviously' express verified fact — or anxious, paranoid certainty inside a character's head.",
+          "Recall the four unmistakable textual markers of free indirect discourse in the guide.",
+        ],
+        explanation:
+          "Subjective modals ('must have', 'obviously') betray inferential bias and suspicion masquerading inside third-person narrative statements, proving the passage is internally focalised through free indirect discourse rather than delivering objective authorial truth. Accepting 'obviously' at face value as narrative fact is a classic Paper 1 trap.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m4-q18",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        guideRef: "narrative-perspective-focalization",
+        question:
+          "Read this unseen prose transition:\n\n> *Cinder on her cuff — don't glance toward the hearth — clock still ticking, stop it, stop it — why did his boots stay by the porch? Across the square, a baker lowered his striped awning and swept flour off the step.*\n\nWhat is the literary effect of this abrupt jump from **Level 5** back to **Level 2** psychic distance?",
+        options: [
+          "It shows the grieving woman has instantaneously calmed down and walked across the square to buy bread",
+          "It replaces prose fiction conventions with objective non-fiction urban reportage",
+          "It creates jarring psychic whiplash, isolating private anguish against the unbothered continuity of ordinary life",
+          "It demonstrates a temporal prolepsis jumping twenty years ahead to the baker's retirement",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Notice the violent contrast between fractured interior panic (Level 5 dashes and imperatives) and calm outward everyday gesture (Level 2).",
+          "Ask how the baker's ordinary routine alters our emotional response to the woman's unseen agony.",
+        ],
+        explanation:
+          "Snapping abruptly from raw Level 5 stream of consciousness out to a cool Level 2 exterior portrait ('a baker lowered his striped awning') creates poignant tonal recoil, underlining how indifferent daily commerce continues alongside catastrophic private grief. A common misreading assumes the sudden outward shift means the protagonist's distress has subsided.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m4-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        guideRef: "narrative-perspective-focalization",
+        question:
+          "Which analytical method meets Band 5 IB Criterion B standards when proving that a prose fiction narrator is **unreliable**?",
+        options: [
+          "Stating repeatedly that the narrator sounds untrustworthy because first-person narrators always exaggerate",
+          "Researching the biographical author's private letters to prove the fictional events never happened",
+          "Summarising the plot chronologically and noting at the end that the narrator made bad decisions",
+          "Pairing micro-quotations that expose a concrete fissure between the narrator's explicit claim and embedded counter-evidence",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Recall the guide's formula: Unreliability = Narrator's Explicit Claim ≠ Accumulated Textual Evidence.",
+          "Examiners penalise vague impressions ('seems biased') without paired textual proof.",
+        ],
+        explanation:
+          "Band 5 analysis proves unreliability strictly through textual mechanics — pairing the narrator's explicit self-description against contradicting micro-details, euphemisms, omissions, or bystanders' physical reactions. Relying on vague accusations ('seems biased') or external author biography misses the literary craft altogether.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m4-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        guideRef: "rhetoric-persona-truth-claims",
+        question:
+          "How does an **unreliable fictional narrator's** self-deception differ fundamentally from a **literary memoirist's** deliberate **epistemic hedging** (*'as I dimly recall'*, *'I may have invented the sleet'*)?",
+        options: [
+          "Fictional unreliability always uses hypotaxis, whereas memoirist hedging strictly requires paratactic fragments",
+          "Fictional unreliability creates ironic exposure behind the speaker's back, whereas epistemic hedging openly invites readers into reflective ethical honesty",
+          "Epistemic hedging proves the memoirist is lying maliciously, whereas fictional unreliability builds reliable ethos",
+          "Both techniques operate identically because readers treat fictional characters and real memoirists with identical expectations",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Ask who is AWARE of the gap in each form: does an unreliable character like Stevens know he is exposing himself, versus a memoirist who explicitly says 'I may have invented the sleet'?",
+          "Contrast unwitting dramatic irony against conscious metacognitive candour.",
+        ],
+        explanation:
+          "In prose fiction, unreliability typically operates through dramatic irony at the narrator's unwitting expense; in literary memoir, epistemic hedging is a deliberate metacognitive choice that exposes memory's fragility while paradoxically strengthening candid ethos. Conflating open self-questioning in memoir with unwitting fictional unreliability is a frequent Paper 2 comparative trap.",
+      },
+    ],
+  },
+
+  {
+    id: "5-prose-fiction-nonfiction-m5",
+    title: "MCQ Paper 5 — Temporal Architecture, Spatial Poetics & Evolving Symbols",
+    level: "SL",
+    questions: [
+      {
+        id: "5-prose-fiction-nonfiction-m5-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        guideRef: "prose-time-setting-symbolism",
+        question:
+          "A detective novel opens with an estate funeral in Chapter 1, jumps backward ten years to a forged will in Chapter 2, and closes with the police raid in Chapter 9. In narratology, what does ***syuzhet*** (discourse time) designate?",
+        options: [
+          "The strict chronological birth-to-death timeline reconstructed independently of the chapters",
+          "The actual number of hours the reader spends finishing the novel from cover to cover",
+          "The artful order and proportion in which the text delivers events to the reader",
+          "The outer biographical life of the novelist who composed the detective chapters",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Pair *syuzhet* against *fabula* (the underlying chronological order of fictional events).",
+          "Ask which term describes how the writer rearranges, stretches, or skips events on the page.",
+        ],
+        explanation:
+          "Syuzhet (discourse time) is the constructed sequence and pacing in which the text delivers narrative material — including flashbacks, flashforwards, and gaps — whereas fabula is the underlying chronological sequence. Students routinely reverse the pair, calling chronological order 'syuzhet'.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m5-q02",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        guideRef: "prose-time-setting-symbolism",
+        question:
+          "An unseen prose passage devotes two pages of crisp, unmediated dialogue and physical gesture to a five-minute confrontation between an apprentice luthier and his workshop master. Which of Genette's four **pacing modes** operates here?",
+        options: [
+          "Scene — approximating a 1:1 real-time unfolding to pull the reader directly into dramatic friction",
+          "Ellipsis — omitting the entire five-minute confrontation silently between paragraph breaks",
+          "Summary — compressing several seasons of workshop apprenticeship into one detached sentence",
+          "Descriptive pause — halting spoken interaction completely to catalogue violin varnish chemistry",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Compare story clock time (five minutes of spoken confrontation) with discourse space (live line-by-line dialogue).",
+          "Which pacing mode sits right at an approximate 1:1 ratio between story time and discourse time?",
+        ],
+        explanation:
+          "Scene approximates 1:1 real-time duration through spoken exchange and immediate gesture, placing readers right inside the dramatic confrontation. A frequent error is calling any emotionally intense dialogue 'stretch', when stretch specifically slows story time nearly to a halt while prose expands into interior sensation.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m5-q03",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        guideRef: "prose-time-setting-symbolism",
+        question:
+          "Read this unseen opening sentence:\n\n> *For six bleak winters they swept coal ash from the vestibule tiles every Tuesday morning and exchanged exactly two polite remarks about the frost.*\n\nWhich pacing mode and emotional effect operate here?",
+        options: [
+          "Temporal ellipsis — jumping silently past six winters without mentioning what occurred",
+          "Real-time scene — dramatising one specific Tuesday conversation line by line",
+          "Descriptive stretch — slowing a single morning sweep into prolonged psychological panic",
+          "Narrative summary — compressing repetitive years into one rhythm to enact deadening routine",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Notice that six full winters are condensed into a single brisk clause highlighting repeated habit ('every Tuesday').",
+          "Distinguish narrating a span briefly (summary) from leaving it totally unmentioned (ellipsis).",
+        ],
+        explanation:
+          "Narrative summary condenses a multi-year stretch into concise prose, here conveying numbing monotony, emotional chill, and habitual estrangement ('exactly two polite remarks'). Students frequently confuse summary with ellipsis; ellipsis narrates zero detail across the skipped span, whereas summary explicitly compresses recurring action.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m5-q04",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        guideRef: "prose-time-setting-symbolism",
+        question:
+          "How does a recurring **motif** (such as the faint hum of overhead fluorescent tubes reappearing across five separate scenes) differ analytically from a central **evolving symbol**?",
+        options: [
+          "A motif appears only once in the conclusion, whereas a symbol must appear in every opening paragraph",
+          "A motif repeats across scenes for cohesion, whereas a symbol condenses shifting ideas in one focal object",
+          "A motif belongs exclusively to lyric poetry, whereas symbols occur strictly in prose fiction novels",
+          "A motif carries fixed dictionary meanings, whereas symbols are realistic props with no thematic value",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Think of a motif as a repeating thread or acoustic/visual beat woven across a text, while a symbol concentrates heavy, layered thematic tension inside a concrete focal emblem.",
+          "Both gain interpretive power strictly through textual context.",
+        ],
+        explanation:
+          "A motif is a recurring image, sound, or phrase threading structural cohesion and mood across a work, whereas a symbol condenses dense, often contradictory conceptual tensions inside a concrete object or space that mutates over time. A common mistake is treating 'motif' and 'symbol' as exact synonyms or claiming motifs belong only to poetry.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m5-q05",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "prose-time-setting-symbolism",
+        question:
+          "In an unseen short story, an architect buying brass hinges inside a crowded hardware shop catches the sudden sharp smell of pine turpentine — and is pulled seamlessly into an **analepsis** recalling her late father's flooded boatyard twenty years earlier. Why does the author trigger this flashback via smell rather than an explicit chapter header?",
+        options: [
+          "To prove that chronological linearity is impossible inside realistic contemporary prose fiction",
+          "To conceal the temporal shift completely so readers remain unaware that twenty years have elapsed",
+          "To enact involuntary sensory memory, showing how unresolved grief erupts unbidden inside ordinary errands",
+          "To shift the story abruptly from third-person internal focalisation into camera-eye external focalisation",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Ask WHY the past breaks through at this exact moment inside an ordinary hardware store.",
+          "Think about how involuntary sensory cues mirror lived grief and memory better than tidy textbook transitions.",
+        ],
+        explanation:
+          "Triggering analepsis through an involuntary olfactory cue ('pine turpentine') mirrors how real memory and grief ambush consciousness without warning, dissolving any neat barrier between present routine and past loss. Saying merely that 'the flashback gives background information' misses the psychological craft of its trigger.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m5-q06",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "prose-time-setting-symbolism",
+        question:
+          "Applying Genette's pacing ratio (**Pacing Speed = Story Time Elapsed ÷ Discourse Space Spent**), if a novelist devotes three dense pages to a single heartbeat while a mountaineer's crampon slips across black ice, what happens to the ratio and what pacing technique is operating?",
+        options: [
+          "The ratio approaches infinity, creating a temporal ellipsis that conceals the mountaineer's fall",
+          "The ratio equals exactly 1:1, creating a real-time dramatic scene with balanced dialogue",
+          "The ratio stays high, creating brisk summary that accelerates the climb toward its summit",
+          "The ratio drops near zero, creating a dilated stretch that intensifies acute sensory hyper-awareness",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Divide a tiny numerator (one second of story time) by a huge denominator (three full pages of text).",
+          "Recall how near-zero pacing speed corresponds to the slowest duration mode on Genette's scale.",
+        ],
+        explanation:
+          "When tiny story duration is divided by expansive textual space, pacing speed drops near zero — producing narrative stretch (dilation) that magnifies mortal terror and perceptual hyper-focus. A common student trap is assuming dramatic danger always 'speeds up the pace' when writers often deliberately slow discourse time to intensify suspense.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m5-q07",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "prose-time-setting-symbolism",
+        question:
+          "An unseen story stages a painful parting between two siblings halfway across a swaying wooden footbridge suspended between an industrial rail yard and a quiet tidal marsh. How does this **liminal space** deepen the scene's meaning?",
+        options: [
+          "The suspended threshold physically dramatises an unresolved transition between competing loyalties and futures",
+          "The bridge acts purely as decorative regional scenery with zero connection to sibling identity",
+          "The sway of the wooden planks creates humorous slapstick that neutralises emotional tension",
+          "The industrial rail yard guarantees the scene uses omniscient zero focalisation across the city",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Recall the role of liminal spaces in prose analysis: bridges, coastlines, doorways, and platforms.",
+          "Notice that the siblings stand literally between two contrasting worlds (industrial rail yard vs tidal marsh).",
+        ],
+        explanation:
+          "Liminal spaces (bridges, borders, thresholds) externalise psychological suspension and identity transition — here holding the siblings visibly between uprooted industrial modernity and vanishing natural heritage. Treating setting merely as 'visual background' overlooks how space operates as an active semantic system.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m5-q08",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "prose-time-setting-symbolism",
+        question:
+          "Read this unseen extract:\n\n> *At noon the limestone quarry blazed beneath a cloudless white sun; nowhere across the chalk yard offered even a hand's width of shade as the detainees stood barefoot for roll-call.*\n\nWhy would writing *'The bright sunlight symbolises hope for the detainees'* fail IB Criterion B?",
+        options: [
+          "Because weather and light can never function symbolically in serious twentieth-century fiction",
+          "Because literary symbols take meaning strictly from textual context, where pitiless glare here signifies exposure and cruelty",
+          "Because cloudless skies always function as classic pathetic fallacy indicating joyful celebration",
+          "Because sunlight symbolism is restricted exclusively to Romantic lyric poetry rather than prose",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Check the surrounding lexical field: 'blazed', 'cloudless white sun', zero shade, 'barefoot for roll-call'.",
+          "Test the common misconception that 'light always = hope' regardless of narrative context.",
+        ],
+        explanation:
+          "Literary symbols never follow rigid textbook dictionaries: in this context, relentless midday glare with zero shade transforms sunlight into an instrument of pitiless surveillance and physical torment rather than warmth or hope. Applying automatic 'light = hope' equations is a hallmark lower-band error.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m5-q09",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "prose-time-setting-symbolism",
+        question:
+          "In a novel patterned like Emily Brontë's *Wuthering Heights* `[Example text — not a set text]`, an outer newcomer writes down a housekeeper's oral recollections of family events that unfolded thirty years earlier. What thematic concern does this **double frame narrative** inherently foreground?",
+        options: [
+          "Unbroken eyewitness immediacy proving every remembered dialogue is verbatim historical fact",
+          "Total absence of narratorial bias since two narrators cancel out each other's prejudices automatically",
+          "Simplified linear pacing that eliminates all flashbacks and competing interpretations",
+          "Mediated testimony, historical distance, and how hearsay mutates through each teller's class and bias",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Trace the chain of transmission: Original Event → Housekeeper's partisan memory (30 years later) → Outsider's written diary.",
+          "Does every extra mediating filter bring us closer to raw certainty or force us to question how stories get shaped?",
+        ],
+        explanation:
+          "Double frame narration makes storytelling's mediation unavoidable: each nested narrator introduces class perspective, selective memory, and audience framing, destabilising any single authoritative version of truth. A common trap is assuming multiple narrators automatically 'verify' one another into pure objectivity.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m5-q10",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "prose-time-setting-symbolism",
+        question:
+          "Read this unseen sentence:\n\n> *Freezing sleet spat vindictively across the greenhouse panes while the swollen canal gnawed sullenly at the brick retaining wall.*\n\nWhich analysis of **pathetic fallacy** here moves beyond lower-band 'gloomy mood' commentary into Band 5?",
+        options: [
+          "Noting that sleet and a swollen canal make the scene sound wintry and mildly uncomfortable for characters",
+          "Claiming that the storm reflects literal meteorological records proving the story takes place in winter",
+          "Examining how aggressive verbs ('spat vindictively', 'gnawed sullenly') project siege-like hostility onto an enclosing sanctuary",
+          "Identifying the greenhouse glass as an ironic environmental contrast celebrating serene seasonal renewal",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Look at the exact predatory/hostile diction attributed to weather and water ('spat vindictively', 'gnawed sullenly') versus fragile 'greenhouse panes'.",
+          "Ask what psychological state of vulnerability or siege those specific verbs externalise.",
+        ],
+        explanation:
+          "Band 5 analysis unpacks the exact lexical texture of pathetic fallacy: aggressive personifying verbs ('spat vindictively', 'gnawed sullenly') cast nature as an actively hostile assailant threatening fragile glass refuge, externalising acute dread rather than merely 'setting a sad mood'. Confusing hostile pathetic fallacy with ironic environmental contrast is another frequent pitfall.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m5-q11",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "prose-time-setting-symbolism",
+        question:
+          "Immediately after a consular clerk opens a sealed telegram announcing his recall, the narration halts all plot motion for two full paragraphs to catalogue the peeling gold wallpaper, trapped moths inside the globe lamp, and hairlines cracking the porcelain mantel. What is the psychological function of this **descriptive pause**?",
+        options: [
+          "It enacts stunned emotional paralysis, mirroring a mind retreating into inert surfaces to delay processing shock",
+          "It speeds up discourse pace so the clerk can pack his trunks and leave the consulate immediately",
+          "It proves the clerk feels completely indifferent to the telegram and prefers interior decorating",
+          "It introduces a frame narrative narrated from the viewpoint of the moths inside the lamp",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Ask why clock time freezes right after devastating news while the focaliser stares intensely at peeling wallpaper and trapped moths.",
+          "Notice also how the details themselves ('peeling', 'trapped', 'cracking') quietly echo his predicament.",
+        ],
+        explanation:
+          "Stopping story time for a descriptive pause right at a crisis enacts psychological freeze — a shocked consciousness fixating on decayed, trapped furnishings ('peeling', 'trapped moths', 'cracking') that silently mirror his own entrapment. Students often misread descriptive pauses after bad news as 'slow boring filler' rather than a mimetic representation of shock.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m5-q12",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "prose-time-setting-symbolism",
+        question:
+          "Read this unseen character sketch:\n\n> *Before sitting down, retired surveyor Herr Lindner nudged the pepper mill half a centimetre until it stood flush with the menu spine, checked the seam of his cuff, and answered his daughter's breathless news with three clipped words: 'Train leaves Friday.'*\n\nHow does **indirect characterisation** operate here?",
+        options: [
+          "Direct authorial adjectives explicitly tell readers that Herr Lindner is emotionally rigid and anxious",
+          "Habitual micro-gestures of rigid alignment and brusque speech rhythm reveal defensive control without explicit labels",
+          "Pathetic fallacy uses restaurant condiments to reflect stormy weather gathering outside the café",
+          "Stream-of-consciousness syntax reveals every unspoken childhood trauma driving his strict manners",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Notice zero personality adjectives ('cold', 'controlling', 'anxious') appear anywhere in the sentence.",
+          "Look at the two concrete indirect channels: micro-alignment of objects ('flush with the menu spine') and clipped speech cadence.",
+        ],
+        explanation:
+          "Indirect characterisation reveals personality through tactile micro-habits (compulsive geometric alignment) and truncated speech cadence ('Train leaves Friday'), inviting readers to infer emotional defensiveness and brittle control rather than spoon-feeding labels. Calling observable gestures 'direct characterisation' reverses the core distinction.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m5-q13",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "prose-time-setting-symbolism",
+        question:
+          "A postcolonial novel repeatedly contrasts the governor's hilltop residency — ringed by shaded eucalyptus boulevards and stone drainage channels — against the unpaved lane-ways below the railway embankment that flood every monsoon. What is the sharpest IB reading of this **spatial contrast**?",
+        options: [
+          "It demonstrates that natural topography randomly produces different architectural styles in every town",
+          "It functions solely as neutral geographic orientation helping readers picture a street map",
+          "It materialises colonial inequality in urban geography, turning elevation and infrastructure into visible ideology",
+          "It provides comic foil contrast between tidy hillside gardeners and careless valley commuters",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Connect physical elevation, shade, and engineered drainage directly to institutional privilege and neglect.",
+          "Remember the guide's guidance on colonial boulevards versus neglected alleyways: space encodes power.",
+        ],
+        explanation:
+          "Contrasting elevated, drained colonial boulevards with flood-prone lower lanes turns geography into an ideological diagram of structural inequality and selective care. A common exam weakness is reading stark urban contrasts as mere 'setting description' rather than politicised spatial architecture.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m5-q14",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "prose-time-setting-symbolism",
+        question:
+          "Read this unseen sentence:\n\n> *They clinked enamel mugs beneath the bunting to celebrate the new cooperative printshop, none of them suspecting that before November's frost bailiffs would chain the press shut.*\n\nHow does **proleptic foreshadowing** transform the emotional register of this celebratory moment?",
+        options: [
+          "It ruins narrative tension completely by eliminating all curiosity about how the printshop operates",
+          "It shifts the paragraph backward into nostalgic analepsis recalling older cooperative guilds",
+          "It proves the printshop founders are unreliable narrators lying about their cider toast",
+          "It infuses celebration with poignant dramatic irony, shifting focus from whether ruin comes to why hope proved fragile",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Notice the forward leap ('before November's frost') paired with the characters' innocence ('none of them suspecting').",
+          "How does knowing the doomed ending ahead of time colour the sound of clinking enamel mugs right now?",
+        ],
+        explanation:
+          "Prolepsis overlays doomed future knowledge onto present joy, suffusing the toast with elegiac dramatic irony and shifting reader engagement from 'what happens next?' to 'how and why does this fragile solidarity collapse?'. A common trap is claiming flashforwards 'spoil' suspense instead of recognising how they deepen tragic tension.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m5-q15",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        guideRef: "prose-time-setting-symbolism",
+        question:
+          "Across a novel, a silver tuning fork first sounds a clear A-note during joyful family quartets in Chapter 1, later serves in Chapter 6 as a cold paperweight pinning down unpaid rent arrears, and finally drops onto stone flags in Chapter 11, bending out of pitch. Which statement represents **Band 5 symbolic analysis**?",
+        options: [
+          "The tuning fork equals family music throughout the entire novel, reminding readers of the characters' hobby",
+          "Under economic pressure the tuning fork mutates from audible familial harmony into silent financial burden and irreparable dissonance",
+          "Because the tuning fork bends in Chapter 11, it ceases to be a symbol and becomes an ordinary broken utensil",
+          "The tuning fork is strictly a narrative prolepsis predicting that the family will buy a new piano later",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Apply the Evolving Symbol Formula: Initial Concrete Image → Contextual Pressure → Shifted / Ironic Resonance.",
+          "Track both the object's changed function (music → pinning unpaid bills) and its physical distortion (bent out of pitch).",
+        ],
+        explanation:
+          "Tracking the tuning fork across three pressure points reveals an evolving symbol: an instrument of resonant unity degrades into a mute anchor for debt and finally into permanent dissonance, embodying how poverty fractures domestic harmony. Reducing it to a static equation ('tuning fork = music') misses its tragic evolution.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m5-q16",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        guideRef: "prose-time-setting-symbolism",
+        question:
+          "Chapter 7 of a novel closes with military boots halting outside an apartment landing at dawn; Chapter 8 opens four years later with the protagonist flinching uncontrollably whenever anyone lifts a brass door-knocker. How does the **temporal ellipsis** between chapters operate?",
+        options: [
+          "The unnarrated four-year void enacts trauma too devastating for direct speech, letting bodily reflex testify to what remains silenced",
+          "The skip proves the arrest at dawn had no lasting significance for the protagonist's adult development",
+          "The jump represents a descriptive pause slowing dawn down to examine brass metalwork in minute detail",
+          "The break marks an opening in medias res because the novel has not introduced any prior conflict",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Look at what sits inside the white space between Chapter 7 and Chapter 8: four whole years of captivity or terror left completely unwritten.",
+          "How does the flinch at brass door-knockers make the silence louder than graphic description?",
+        ],
+        explanation:
+          "By leaving four years of implied arrest and suffering inside an unvoiced temporal ellipsis, the text lets narrative silence mirror unspeakable trauma while the conditioned bodily flinch testifies to its enduring scar. Students often misread major ellipses as mere 'plot shortcuts' rather than psychologically charged silences.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m5-q17",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        guideRef: "prose-time-setting-symbolism",
+        question:
+          "A short story opens ***in medias res*** mid-whisper aboard a snowbound night train (*'You swore you would burn the transit pass before the tunnel!'*) and waits three pages before introducing an **analepsis** revealing how the forged paper was stolen. How do these two structural choices work together?",
+        options: [
+          "They flatten dramatic tension by giving readers complete exposition before any conflict begins",
+          "They establish Level 1 panoramic distance so readers feel calmly detached from the travellers' panic",
+          "They convert the short story into a chronological autobiography obeying strict diary sequence",
+          "Immediate disorientation plunges readers into shared panic before delayed retrospection reframes urgency with ethical complexity",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Trace the reader's experience across two stages: first dropped straight into urgent panic without context, then given moral backstory three pages later.",
+          "Ask how delaying exposition transforms our initial snap judgements of both passengers.",
+        ],
+        explanation:
+          "Pairing an *in medias res* opening with delayed analepsis manipulates reader alignment in two beats: urgent disorientation forces us to share the passengers' claustrophobic dread immediately, while the deferred flashback later complicates our ethical verdict on the theft. Assuming *in medias res* is simply 'an exciting hook' ignores how delayed analepsis reshapes moral interpretation.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m5-q18",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        guideRef: "prose-time-setting-symbolism",
+        question:
+          "In a novel about state censorship, two archivists act as structural **foils**: Priya smuggles banned pamphlets beneath coal sacks at visible personal risk, while Jonah signs every loyalty pledge publicly so he can retain vault keys and conceal rare originals inside mislabelled tax boxes. Why is calling Priya *'heroic'* and Jonah *'cowardly'* a weak foil reading?",
+        options: [
+          "Because foils in prose fiction must always be biological siblings living in the same house",
+          "Because complex foils dramatise competing moral strategies rather than flat good-versus-evil labels",
+          "Because Jonah's compliance proves he is an unreliable frame narrator narrating Priya's trial",
+          "Because foil characters only contrast physical height and clothing rather than ethical choices",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Compare both characters' actual goals: both risk ruin to save forbidden knowledge, using radically opposing tactics (overt defiance vs covert infiltration).",
+          "Ask what complex ethical question their contrast forces the reader to debate.",
+        ],
+        explanation:
+          "Complex foil pairs rarely sort neatly into hero and villain: Priya's overt defiance and Jonah's compromised covert preservation dramatise the agonising moral cost of resistance under authoritarian surveillance. Flattening nuanced foils into simplistic moral binaries caps Criterion A and B evaluation.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m5-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        guideRef: "prose-time-setting-symbolism",
+        question:
+          "After spending four dilated pages stretching a five-minute courtroom sentencing, a novelist compresses the next fourteen months of solitary appeals into a single flat clause: *'Fourteen months passed in identical grey soup and rejected petitions.'* What does this abrupt pacing shift from **stretch to summary** enact?",
+        options: [
+          "It contrasts the searing shock of the defining verdict against the deadened, featureless blur of institutional endurance",
+          "It shows the novelist ran out of time and hastily summarised the remaining chapters carelessly",
+          "It creates comic relief by contrasting formal courtroom language with casual kitchen imagery",
+          "It signals a shift from prose fiction into non-fiction travel writing about prison architecture",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Look at the ratio reversal: 5 minutes = 4 pages (intense stretch) → 14 months = 10 words (flat summary).",
+          "Ask how lived consciousness experiences a terrifying moment versus fourteen monotonous months of repetition.",
+        ],
+        explanation:
+          "Snapping from hyper-dilated stretch straight into flat, compressed summary mimics lived psychological time: the catastrophic instant of sentencing looms huge in consciousness, while fourteen months of identical institutional deprivation blur into numbed endurance. Treating rapid compression as 'rushed writing' overlooks deliberate temporal craft.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m5-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        guideRef: "literary-nonfiction-genres",
+        question:
+          "How does an evolving concrete object — such as a broken brass compass in a short story versus a handless grandfather's pocket watch in a personal essay — operate across **prose fiction** and **literary non-fiction**?",
+        options: [
+          "In fiction objects carry rich evolving symbolism, whereas in literary non-fiction objects remain strictly literal inventory items",
+          "In personal essays objects must stand for one unchanging moral lesson, whereas in novels symbols never evolve",
+          "Both forms turn a tactile object into a dynamic conceptual lens, yet non-fiction anchors that resonance inside lived historical memory and the autobiographical pact",
+          "Both forms prohibit sensory patina around everyday objects in order to focus strictly on abstract argument",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Remember the guide's worked example of the grandfather's handless pocket watch alongside the brothers' brass compass.",
+          "Identify BOTH the shared literary craft (concrete particular → shifting conceptual resonance) AND the form-specific difference in truth-claim.",
+        ],
+        explanation:
+          "Both prose fiction and literary non-fiction transform concrete domestic artefacts into evolving conceptual anchors; however, literary non-fiction invests that object with the ethical weight of lived witness under the autobiographical pact ('this object really belonged to my grandfather'). Claiming literary non-fiction lacks symbolism is a major IB misconception.",
+      },
+    ],
+  },
+
+  {
+    id: "5-prose-fiction-nonfiction-m6",
+    title: "MCQ Paper 6 — Literary Non-Fiction Craft, Syntax & IB Exam Synthesis",
+    level: "SL",
+    questions: [
+      {
+        id: "5-prose-fiction-nonfiction-m6-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        guideRef: "literary-nonfiction-genres",
+        question:
+          "Alongside Poetry, Drama, and Prose Fiction, what is the **fourth official literary form** assessed across IB Diploma English A: Literature — and how must candidates approach it on Paper 1?",
+        options: [
+          "Prose: Non-Fiction — analysed with full literary rigour for imagery, persona, structure, syntax, and tone",
+          "Visual Advertising — analysed exclusively for marketing slogans, logo colours, and consumer demographics",
+          "Technical Manuals — summarised strictly for factual accuracy without examining metaphor or cadence",
+          "Oral Folktales — evaluated solely by tracing anonymous historical transmission without close reading",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Recall the four official IB Literature forms outlined in the guide: Poetry, Drama, Prose Fiction, and _____.",
+          "Think about why reducing this fourth form to 'just opinions and facts' caps Paper 1 marks.",
+        ],
+        explanation:
+          "Prose: Non-Fiction (encompassing personal essays, memoirs, autobiographies, travelogues, letters, diaries, and speeches) is the fourth official IB English A: Literature form and demands close analysis of narrative arc, figurative language, persona, tone, and structural turns. Treating non-fiction as plain factual opinion is a fatal exam error.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m6-q02",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        guideRef: "rhetoric-persona-truth-claims",
+        question:
+          "When a memoirist openly admits mid-chapter that she cannot recall whether her grandmother wore a red or grey shawl on the evening of their departure, how does this admission interact with **Philippe Lejeune's autobiographical pact**?",
+        options: [
+          "It breaks the pact completely, reclassifying the memoir legally as fantasy fiction",
+          "It proves the author, narrator, and protagonist must be three separate fictional strangers",
+          "It honours the pact's shared historical identity while foregrounding memory's fallibility and strengthening ethical ethos",
+          "It eliminates the need to analyse persona because honest writers speak without stylistic artifice",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Remember what Lejeune's autobiographical pact promises: real historical identity uniting author, narrator, and protagonist — NOT infallible photographic memory.",
+          "Ask how admitting a small blank spot shapes the reader's trust in the writer's candour.",
+        ],
+        explanation:
+          "Under Lejeune's autobiographical pact, readers trust that author, narrator, and protagonist share a real historical identity; candidly flagging memory gaps honours that ethical contract while exposing recall as fragile reconstruction. A common trap is assuming that admitting imperfect memory 'breaks' non-fiction or exposes deceit.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m6-q03",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        guideRef: "literary-nonfiction-genres",
+        question:
+          "Read this unseen speech opening delivered on the wet steps of a riverfront council hall the morning after a contested flood-barrier vote:\n\n> *Look behind me before you read another projection: mud still coats the fourth sandstone step, and last night's ballot ink has barely dried.*\n\nHow does the speaker harness ***kairos*** here?",
+        options: [
+          "By retreating into abstract timeless philosophy unrelated to the council's vote or floodwater",
+          "By anchoring moral urgency inside the immediate physical and political threshold of this exact morning",
+          "By adopting Level 1 panoramic distance to detach listeners emotionally from the riverfront",
+          "By relying exclusively on nostalgic childhood anecdotes unconnected to civic action",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Notice the twin immediate time-and-place anchors: wet 'mud' still on the steps and 'last night's ballot ink' still barely dry.",
+          "Recall that *kairos* refers to seizing the exact urgent historical moment and civic occasion.",
+        ],
+        explanation:
+          "By pointing directly to drying flood mud and freshly cast ballots, the orator exploits *kairos* — fusing physical immediacy with political timeliness so delay feels morally indefensible. Students often confuse *kairos* (situational timeliness) with *logos* (logical structure) or ignore live civic context when analysing speeches.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m6-q04",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        guideRef: "rhetoric-persona-truth-claims",
+        question:
+          "A student writes in a Paper 1 commentary: *'The memoirist's short paratactic sentences sound simple and immature, showing weaker craft than the long hypotactic sentences in Paragraph 2.'* Why does this claim reflect a major **syntactic misconception**?",
+        options: [
+          "Because parataxis uses extensive subordinating conjunctions that make prose overly complicated",
+          "Because hypotaxis is banned from serious IB literary non-fiction and appears only in textbooks",
+          "Because sentence syntax has zero bearing on psychological tone or Criterion B literary evaluation",
+          "Because both modes are sophisticated tools enacting distinct states — stark shock versus layered nuance",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Test the myth that 'short sentences = unsophisticated writing' and 'long sentences = advanced writing'.",
+          "Ask what emotional states (grief, stoic restraint, crisis) stripped-down parataxis enacts far better than ornate subordination.",
+        ],
+        explanation:
+          "Neither parataxis nor hypotaxis is inherently 'more advanced': parataxis strips away causal cushioning to enact shock, defiance, or stark stoicism, whereas hypotaxis maps layered qualification and tangled reflection. Judging short paratactic prose as 'simple or immature' is a classic lower-band trap.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m6-q05",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "literary-nonfiction-genres",
+        question:
+          "In an unseen **travelogue**, the writer spends two paragraphs playfully mocking her jammed suitcase zipper and hopelessly outdated pocket phrasebook — then drops abruptly into hushed, sparse prose upon stepping inside a deserted salt-miners' burial ground. What is the analytical significance of this **tonal modulation**?",
+        options: [
+          "The jarring shift from self-mocking comedy to elegiac stillness signals ethical awakening and punctures tourist frivolity",
+          "The writer lacked a consistent voice and carelessly spliced two incompatible drafts together",
+          "The humorous opening proves the burial ground is meant to be read as lighthearted satire",
+          "The shift eliminates the writer's first-person persona in favour of third-person omniscient fiction",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Track the emotional trajectory: trivial tourist inconvenience (suitcase zipper, phrasebook) → stark confrontation with forgotten labour and death.",
+          "Remember that in literary non-fiction, the tonal shift itself signals thematic pressure.",
+        ],
+        explanation:
+          "Modulating abruptly from wry self-deprecation into stark elegiac silence forces the reader to feel the triviality of tourist annoyance beside historical suffering, signalling deep thematic gravity. Mistaking deliberate tonal modulation for 'inconsistent tone' misses one of non-fiction's sharpest structural tools.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m6-q06",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "rhetoric-persona-truth-claims",
+        question:
+          "Read this unseen essay extract:\n\n> *To preserve a neighbourhood is not to embalm it behind velvet rope; conservation keeps workshops affordable for living tenants, whereas museumification prices out the very craftspeople whose skill built the street. Developers rightly note that timber frames require costly reinforcement — yet ten years of hotel tax exemptions already exceed the full repair bill.*\n\nHow does the writer craft **logos** here?",
+        options: [
+          "Through pure emotional melodrama designed to overpower factual scrutiny with tearful anecdotes",
+          "Through disciplined definition of terms, structured concession, and concrete fiscal comparison",
+          "Through incantatory anaphora repeating the same rallying slogan across four parallel clauses",
+          "Through epistemic hedging admitting that the writer has never checked municipal budget records",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Identify the three analytical moves inside the two sentences: crisp distinction ('conservation' vs 'museumification'), fair concession ('Developers rightly note...'), and cost comparison.",
+          "Notice how classical *logos* operates as rigorous intellectual architecture rather than dry statistics alone.",
+        ],
+        explanation:
+          "The essayist builds persuasive *logos* through sharp conceptual definition ('conservation' versus 'museumification'), disciplined counter-argument concession, and proportional fiscal comparison — showing that reasoned architecture is itself a refined literary craft choice. A common error is reducing *logos* merely to quoting percentages.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m6-q07",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "literary-nonfiction-genres",
+        question:
+          "Read this unseen **diary** entry:\n\n> *14 November — Told everyone at supper I scarcely minded losing the conservatory fellowship. Strange how even alone at midnight with a closed ledger, I still straighten my handwriting as though an examiner were watching.*\n\nWhich genre-specific tension of literary diaries does this passage illuminate?",
+        options: [
+          "Public vocal cadence tailored for live civic delivery before a crowded parliament",
+          "Broad chronological retrospect surveying seventy years of accomplished public legacy",
+          "The friction between private confession and lingering self-performance even before an imagined reader",
+          "The imperial observer's gaze romanticising an unfamiliar coastal geography abroad",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Compare the outward mask at supper ('scarcely minded') with the revealing admission about handwriting ('as though an examiner were watching').",
+          "Recall the guide's Criterion B focus for letters and diaries: intimacy versus performance.",
+        ],
+        explanation:
+          "Even in supposedly private dated diary writing, the diarist catches herself performing composure for an internalised observer ('straighten my handwriting as though an examiner were watching'), dramatising the tension between raw intimacy and self-conscious performance. Assuming diaries offer completely unperformed raw truth ignores persona craft.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m6-q08",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "rhetoric-persona-truth-claims",
+        question:
+          "Four candidates analyse the unseen speech line *'We laid the rails; we quarried the slate; we built the wealth this chamber guards.'* Which analytical sentence best obeys the Band 5 **Criterion B rhetorical formula**?",
+        options: [
+          "The orator uses anaphora and tricolon very effectively to engage the listeners and make the speech memorable",
+          "Repeating the word 'we' three times shows the speaker cares passionately about railway workers and stone quarries",
+          "This persuasive sentence relies on logos, pathos, and ethos together to convince everyone inside the chamber",
+          "Anaphoric tricolon ('We laid... we built') turns manual toil into civic claim, confronting an exclusionary 'chamber'",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Apply the guide's formula: Device + Embedded Micro-Quote + Psychological / Ideological Effect on Implied Reader.",
+          "Eliminate vague feature-spotting phrases like 'engages the reader' or 'uses ethos, pathos, and logos' without textual precision.",
+        ],
+        explanation:
+          "Band 5 Criterion B fuses exact craft naming (anaphoric tricolon), concise embedded quotation, and sharp ideological implication (turning manual verbs into an indictment of the exclusionary 'chamber'). Generic claims like 'engages the listeners' or unsupported lists of Aristotelian appeals constitute empty feature-spotting.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m6-q09",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "literary-nonfiction-genres",
+        question:
+          "In the tradition of the **personal / familiar essay** — exemplified by Michel de Montaigne, James Baldwin, and Joan Didion `[Example text — not a set text]` — why does the writer often progress through associative leaps and self-questioning rather than a rigid five-paragraph persuasive formula?",
+        options: [
+          "Because personal essayists avoid conceptual focus and drift randomly between unrelated hobbies",
+          "Because the form dramatises a thinking mind testing lived particulars against wider cultural tensions in real time",
+          "Because associative essays forbid the use of recurring motifs, metaphors, or structural turns",
+          "Because the familiar essay is a private diary draft never intended to address wider public dilemmas",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Recall how the guide describes the personal essay: moving from a small concrete trigger outward into cultural or philosophical inquiry.",
+          "Think about the difference between announcing pre-packaged conclusions versus inviting readers to think alongside an inquiring persona.",
+        ],
+        explanation:
+          "The familiar personal essay stages active intellectual inquiry — letting associative leaps, self-interrogation, and recurring metaphors scale private experience into cultural critique while inviting readers to think alongside the persona. Confusing associative craft with 'disorganised rambling' misreads the genre's deliberate architecture.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m6-q10",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "rhetoric-persona-truth-claims",
+        question:
+          "Read this unseen civic essay excerpt:\n\n> *Whereas two engineering panels drafted cautionary appendices, and although harbour wardens petitioned for reinforced sluice gates before autumn while municipal treasurers debated matching grants, the sea-wall gave way at dawn.*\n\nHow does the **syntactic architecture** sharpen the writer's indictment?",
+        options: [
+          "Stacking protracted hypotactic clauses mimics sluggish bureaucratic delay before one stark main clause lands with devastating finality",
+          "Balanced paratactic clauses mimic sudden chaotic panic as water floods through the harbour sluices",
+          "Epistrophe repeats the word 'dawn' across three parallel clauses to evoke hopeful morning renewal",
+          "Direct second-person address blames individual harbour wardens for ignoring financial grant applications",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Notice how long you must wait through three nested subordinate clauses ('Whereas... although... while...') before finally reaching the main verb ('gave way').",
+          "Link that grammatical delay directly to the real-world institutional delay being critiqued.",
+        ],
+        explanation:
+          "Protracted hypotaxis forces the reader to wade through three layers of bureaucratic deferral ('Whereas... although... while...') before the crisp main clause ('the sea-wall gave way at dawn') snaps shut — making syntax itself perform the fatal cost of institutional procrastination. Calling a single sprawling subordinate sentence 'parataxis' reverses the two syntactic modes.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m6-q11",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "literary-nonfiction-genres",
+        question:
+          "Compare two travelogue observations of a highland weaving workshop:\n\n> **Passage 1:** *Inside the dim doorway, silent artisans bend over ancient looms in timeless devotion, untouched by our frantic modern century.*\n> **Passage 2:** *Beneath humming LED tubes, three weavers pause their shuttle rhythm to check shipping invoices on cracked phone screens, glancing irritably at visitors photographing their hands without asking.*\n\nHow does Passage 2 subvert the **observer's gaze** operating in Passage 1?",
+        options: [
+          "By removing all concrete visual details so the workshop becomes an abstract political essay",
+          "By replacing travel writing with third-person omniscient fiction set in an imaginary city",
+          "By rejecting romantic exoticisation ('timeless', 'untouched') to restore modern agency and expose intrusive tourist framing",
+          "By celebrating traditional tourism while mocking local weavers for adopting modern smartphones",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Contrast Passage 1's passive, frozen stereotypes ('silent', 'timeless', 'untouched') with Passage 2's contemporary details and returned gaze ('glancing irritably').",
+          "Notice who gets agency and contemporaneity in Passage 2.",
+        ],
+        explanation:
+          "Passage 1 reproduces an exoticising imperial gaze that freezes living workers in a mute, 'timeless' past; Passage 2 dismantles that myth through contemporary detail (LED tubes, shipping invoices) and a returned critical glance exposing invasive tourist voyeurism. Accepting 'timeless devotion' as complimentary praise overlooks its dehumanising framing.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m6-q12",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "rhetoric-persona-truth-claims",
+        question:
+          "In a memoir recounting forced migration, the writer skips tearful farewell speeches and describes only how her father folded his obsolete regional railway timetable into neat quarters, slid it into his jacket lining, and oiled the front gate hinges before leaving the keys on the sill. Why does this choice generate intense **pathos**?",
+        options: [
+          "Because melodramatic exclamation marks and explicit grief adjectives always guarantee top emotional resonance",
+          "Because omitting dialogue proves the father felt no emotional attachment to his family home",
+          "Because oiling hinges introduces comic absurdity that distracts readers from forced displacement",
+          "Because quiet understated ritual and concrete tactile particulars invite readers to feel devastating loss without coercion",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Compare shouting 'My father was heartbroken!' against showing him oiling the gate hinges of a house he will never enter again.",
+          "Recall how Aristotelian *pathos* in high-craft literary non-fiction relies heavily on restraint and sensory specificity.",
+        ],
+        explanation:
+          "Restraint amplifies pathos: tending the hinges of an abandoned home and pocketing an obsolete timetable dramatise heartbreaking devotion and denial through quiet gesture, allowing the reader's imagination to supply the grief without resisting sentimental melodrama. Students often misjudge quiet understatement as 'lacking emotion'.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m6-q13",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "rhetoric-persona-truth-claims",
+        question:
+          "Read this unseen memoir sentence:\n\n> *Even though I still tell friends I remained calm during the citizenship interview, and because no official transcript captures the tremor in my knees while the clerk stamped each page, I suspect my legendary poise existed chiefly in later retelling.*\n\nHow does **hypotaxis** perform the writer's psychology here?",
+        options: [
+          "Layered subordinate clauses ('Even though... because... while...') enact painstaking self-qualification and the tangled revision of memory",
+          "Clipped independent clauses convey sudden speechless numbness inside the immigration office",
+          "Balanced antithesis proves conclusively that official interview transcripts are more accurate than memory",
+          "Rhythmic anaphora unites the audience in collective protest against citizenship clerks",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Trace the chain of subordinating conjunctions ('Even though', 'because', 'while') structuring a single complex sentence.",
+          "Notice how each subordinate layer qualifies and doubts the speaker's own public story.",
+        ],
+        explanation:
+          "Hypotaxis arranges concessions, causes, and temporal overlaps inside one nested grammatical hierarchy, mimetically enacting a retrospective mind peeling back its own self-protective myth ('my legendary poise'). Confusing layered hypotactic self-doubt with blunt parataxis misses how sentence architecture mirrors cognition.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m6-q14",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        guideRef: "literary-nonfiction-genres",
+        question:
+          "In a wartime **literary letter** from an older sister working abroad, she devotes three breezy paragraphs to marmalade recipes and tram timetables before closing with one abrupt postscript: *'P.S. Please tell Mother I never received the winter coat from October — and keep this page out of the hallway.'* How should a Paper 1 commentary interpret this structure?",
+        options: [
+          "As proof that the sister cares far more about culinary recipes than about her family's safety",
+          "As a formal autobiography charting her chronological culinary education in a foreign city",
+          "As strategic epistolary restraint where cheerful domestic surface conceals urgent unspoken danger until the terse postscript",
+          "As external camera-eye focalisation removing all interpersonal intimacy between siblings",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Ask WHY an anxious wartime letter buries a warning ('keep this page out of the hallway') inside a terse P.S. after three cheerful domestic paragraphs.",
+          "Recall the guide's focus for letters: unspoken shared context, intimacy versus performance, and what remains unsaid between lines.",
+        ],
+        explanation:
+          "Literary letters frequently encode emotional urgency inside what remains unsaid: brisk domestic trivia performs reassuring normalcy (perhaps even evading censorship or parental panic) until the clipped postscript fractures that facade and reveals acute vulnerability. Reading the cheerful paragraphs literally misses epistolary subtext.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m6-q15",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        guideRef: "rhetoric-persona-truth-claims",
+        question:
+          "In a personal essay on family inheritance, the writer pauses after an impassioned paragraph to write: *'I am no longer certain my grandfather's silence was noble stoicism; perhaps it was simply exhaustion dressed up by a grandson eager for legends.'* Why does this self-undercutting turn paradoxically strengthen **ethos**?",
+        options: [
+          "Because acknowledging error erases the writer's persona and shifts the essay into zero focalisation",
+          "Because doubting one's own narrative proves the grandfather never actually existed historically",
+          "Because dogmatic certainty is banned in all forms of public oratory and autobiographical writing",
+          "Because transparent vulnerability and willingness to revise romantic myths win deeper reader trust than rigid self-righteousness",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Ask how you react to a writer who tests and corrects their own comforting myth versus one who lectures dogmatically.",
+          "Recall how classical *ethos* in literary non-fiction is often forged through concession and candid self-scrutiny.",
+        ],
+        explanation:
+          "In literary non-fiction, *ethos* thrives on intellectual honesty: openly dismantling a sentimental family legend ('exhaustion dressed up by a grandson eager for legends') signals ethical rigour and disarms sceptical readers far more effectively than dogmatic certainty. Students frequently mistake candid self-doubt for a 'weakened argument'.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m6-q16",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        guideRef: "literary-nonfiction-genres",
+        question:
+          "An unseen Paper 1 personal essay spends Paragraphs 1–3 celebrating the gleaming marble arches of a newly renovated central station before Paragraph 4 pivots sharply: *'Yet inspect the oak benches closely — every seat now carries a welded brass armrest down its middle so no weary commuter can stretch flat.'* Why does anchoring your essay around this **structural turn** elevate BOTH Criterion B and Criterion C?",
+        options: [
+          "It lets you ignore Paragraphs 1–3 completely and focus exclusively on the final bench image",
+          "It links structural arc (Criterion C) with ironic contrast between marble praise and exclusion (Criterion B)",
+          "It proves the essayist accidentally contradicted their thesis and deserves lower critical praise",
+          "It converts your Paper 1 commentary into a chronological summary listing each bench in sequence",
+        ],
+        answerIndex: 1,
+        hints: [
+          "See how Paragraph 4 retrospectively ironises all the gleaming marble praise in Paragraphs 1–3.",
+          "Recall the guide's Paper 1 tip: locating and unpacking the exact *prose volta* unlocks Band 5 across both analysis and organisation.",
+        ],
+        explanation:
+          "Treating the *prose volta* ('Yet inspect the oak benches closely') as an analytical hinge unites Criterion B (evaluating how welded brass armrests ironise earlier architectural praise) with Criterion C (organising commentary around the text's conceptual arc rather than flat paraphrase). Overlooking late pivots in essays is one of the commonest Paper 1 pitfalls.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m6-q17",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        guideRef: "rhetoric-persona-truth-claims",
+        question:
+          "On IB Diploma English A: Literature **Paper 1** (SL: 1 unseen guided analysis worth 20 marks; HL: 2 unseen guided analyses worth 40 marks total), how should a candidate deploy the **Guiding Question** when presented with an unseen literary memoir or speech?",
+        options: [
+          "Treat the Guiding Question as a rigid list of two devices and refuse to discuss any other textual feature",
+          "Ignore the Guiding Question completely and write a broad historical biography of the passage's era instead",
+          "Deploy it as a focused conceptual lens — or equivalent technical focus — uniting craft choices into one argument",
+          "Answer the Guiding Question in one isolated opening line before summarising every paragraph chronologically",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Think about how Paper 1 rewards a unified conceptual thesis grounded in form-specific craft across Criteria A, B, C, and D (5 marks each per passage).",
+          "Notice the balance between using the Guiding Question strategically and building holistic close analysis.",
+        ],
+        explanation:
+          "On Paper 1 (20 marks SL; 40 marks HL across two essays), the Guiding Question offers an analytical entry lens helping unify micro-level stylistic choices (persona, syntax, imagery, structural turns) inside one focused argument rather than scattered feature-spotting. Treating the Guiding Question either as a narrow checklist or discarding focus for plot summary limits Criteria A and C.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m6-q18",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        guideRef: "literary-nonfiction-genres",
+        question:
+          "In the IB **Individual Oral** (40 marks: 10-minute prepared presentation + 5 minutes of teacher questions), a candidate pairs a 40-line extract from a studied literary travelogue with a prose novel in translation around a shared Global Issue. What ensures their analysis of the travelogue stays authentically **literary** rather than drifting into sociology?",
+        options: [
+          "Tracing how observer's gaze, tonal modulation, and syntax construct the Global Issue across extract and whole work",
+          "Spending eight minutes reciting external historical statistics about global tourism before reading one brief quote",
+          "Treating the travelogue strictly as factual eyewitness testimony while reserving literary terms solely for the novel",
+          "Summarising every geographical destination visited in the travelogue in chronological itinerary order without craft analysis",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Remember that the IO assesses how *literary choices* present a Global Issue equally across BOTH works (and across both extract and whole work).",
+          "Ask what happens when a student treats non-fiction as sociological background data rather than crafted literature.",
+        ],
+        explanation:
+          "A Band 5 Individual Oral (40 marks, 10 + 5 minutes) grounds the Global Issue relentlessly in authorial choices across both texts — showing how the travelogue's observer's gaze, figurative framing, and tonal turns construct meaning just as deliberately as the novel's narrative craft. Drifting into sociological summary or denying literary craft to non-fiction severely caps Criterion B.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m6-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        guideRef: "rhetoric-persona-truth-claims",
+        question:
+          "Which line of inquiry for an **HL Essay** (1200–1500 words, 20 marks) on a studied collection of personal essays or a literary memoir demonstrates the sharpest formal and conceptual focus?",
+        options: [
+          "What happened during the author's childhood and why is their life story inspiring for modern readers?",
+          "How do epistemic hedging, split-self tension, and syntactic pivots interrogate familial memory across this memoir?",
+          "Why does the author use metaphors, similes, and short sentences throughout the book to make essays engaging?",
+          "Compare how two different memoirs and one novel all explore the theme of memory across three separate centuries",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Recall core HL Essay constraints: focused on ONE literary work (or collection by one author), 1200–1500 words, anchored in a narrow formal/conceptual line of inquiry.",
+          "Eliminate biographical summary, vague feature-spotting, and multi-work Paper 2 comparison prompts.",
+        ],
+        explanation:
+          "A Band 5 HL Essay (1200–1500 words, 20 marks) investigates ONE work through a tight, debatable formal-conceptual inquiry — here linking exact non-fiction craft (epistemic hedging, double-self tension, syntactic pivots) to an overarching interrogation of familial archive. Biographical summaries, vague device lists, and multi-text comparisons violate core HL Essay focus.",
+      },
+      {
+        id: "5-prose-fiction-nonfiction-m6-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        guideRef: "rhetoric-persona-truth-claims",
+        question:
+          "Read this unseen excerpt from a harbour redevelopment address:\n\n> *We all celebrate the glass promenade replacing those rotting boat-sheds with a skyline worthy of our collective ambition.*\n\nHow would a perceptive **critical IB reader** interrogate this sentence's **truth-claims** without reducing analysis to dismissive labelling?",
+        options: [
+          "By accepting 'We all' as empirical proof that every waterfront resident voted unanimously for demolition",
+          "By dismissing the entire address as worthless propaganda without analysing a single grammatical or lexical choice",
+          "By identifying 'glass promenade' as an accidental temporal ellipsis erasing future harbour construction plans",
+          "By showing how 'We all' manufactures consensus while 'rotting' silences displaced boat-builders excluded from that 'we'",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Examine TWO paired rhetorical moves: who does 'We all' silently speak for (and leave out), and what ideological work does the adjective 'rotting' do?",
+          "Balance critical interrogation of performative authority with precise textual evidence rather than crude dismissal.",
+        ],
+        explanation:
+          "Perceptive evaluation interrogates performative authority through exact language: universalising pronouns ('We all', 'our') manufacture false unanimity while loaded decay diction ('rotting boat-sheds') delegitimises working harbour livelihoods silently erased from the speaker's collective 'we'. Neither credulous acceptance nor lazy dismissal ('just propaganda') achieves Band 5 critique.",
       },
     ],
   },
