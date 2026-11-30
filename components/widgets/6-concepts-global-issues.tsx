@@ -77,7 +77,7 @@ const FIELD_BLUEPRINTS: Record<FieldKey, FieldBlueprint> = {
   f4: {
     key: "f4",
     shortLabel: "F4 Art",
-    fullTitle: "Field 4: Art, creativity & imagination",
+    fullTitle: "Field 4: Art, creativity & the imagination",
     vagueTheme: "Art and storytelling",
     conceptAnchor: "Creativity & Representation",
     craftHook: "metafictional framing, poetic refrains, motifs of memory and voice",
@@ -800,8 +800,8 @@ function IoPacingPlannerWidget() {
               value={level}
               onChange={setLevel}
               options={[
-                { value: "SL", label: "SL (30% · 9 works)" },
-                { value: "HL", label: "HL (20% · 13 works)" },
+                { value: "SL", label: "SL (30% · 7 works)" },
+                { value: "HL", label: "HL (20% · 10 works)" },
               ]}
             />
           </div>

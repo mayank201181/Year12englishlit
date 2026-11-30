@@ -771,15 +771,15 @@ function Paper2PromptRubricCalibrator() {
   const pData = P2_PROMPTS[promptId];
   const lensInfo = pData.lenses[lens];
 
-  // Paper 2: A & B are out of 10 (band * 2); C & D are out of 5 (band) -> max 30
+  // Paper 2 (from May 2026): A out of 5 (band); B out of 10 = B1 5 + B2 5 (band * 2); C & D out of 5 (band) -> max 25
   // Paper 1: A, B, C, D are out of 5 (band) -> max 20
-  const scoreA = rubricPaper === "p2" ? bandA * 2 : bandA;
+  const scoreA = bandA;
   const scoreB = rubricPaper === "p2" ? bandB * 2 : bandB;
   const scoreC = bandC;
   const scoreD = bandD;
-  const maxA = rubricPaper === "p2" ? 10 : 5;
+  const maxA = 5;
   const maxB = rubricPaper === "p2" ? 10 : 5;
-  const maxTotal = rubricPaper === "p2" ? 30 : 20;
+  const maxTotal = rubricPaper === "p2" ? 25 : 20;
   const total = scoreA + scoreB + scoreC + scoreD;
   const pct = Math.round((total / maxTotal) * 100);
   const estBand =
@@ -799,11 +799,11 @@ function Paper2PromptRubricCalibrator() {
       title="Paper 2 Prompt Deconstructor & Criterion A–D Calibrator"
       tryThis={[
         "Select any unseen Paper 2 prompt and click **Hidden Assumption** to see how Band 5 candidates complicate rather than simplistically agree with the wording.",
-        "Switch between **Paper 2 (30m)** and **Paper 1 (20m)** and move **Crit A** and **Crit B** from Band 3 to Band 5 — watch why Criteria A + B dominate two-thirds of Paper 2!",
+        "Switch between **Paper 2 (25m)** and **Paper 1 (20m)** and move **Crit B** from Band 3 to Band 5 — watch why Criterion B (B1 analysis 5 + B2 comparison 5) carries 40% of Paper 2!",
       ]}
       caption={
         rubricPaper === "p2"
-          ? `Paper 2 (30 marks: A10 / B10 / C5 / D5): Criteria A and B supply ${Math.round(((scoreA + scoreB) / Math.max(total, 1)) * 100)}% of your current score — lifting A & B from Band 3 to Band 5 adds +8 marks instantly.`
+          ? `Paper 2 (25 marks from May 2026: A5 / B10 as B1 5 + B2 5 / C5 / D5): Criterion B supplies ${Math.round((scoreB / Math.max(total, 1)) * 100)}% of your current score — lifting B1 and B2 from Band 3 to Band 5 adds +4 marks.`
           : "Paper 1 (20 marks per essay: A5 / B5 / C5 / D5): all four criteria carry equal 25% weight — conceptual cohesion (C) and surgical register (D) protect top-band totals."
       }
     >
@@ -866,7 +866,7 @@ function Paper2PromptRubricCalibrator() {
               value={rubricPaper}
               onChange={setRubricPaper}
               options={[
-                { value: "p2", label: "Paper 2 (30m)" },
+                { value: "p2", label: "Paper 2 (25m)" },
                 { value: "p1", label: "Paper 1 (20m)" },
               ]}
             />
@@ -917,7 +917,7 @@ function Paper2PromptRubricCalibrator() {
               <Stepper label={`Crit A (/${maxA})`} value={bandA} min={1} max={5} onChange={setBandA} format={(v) => `Band ${v}`} />
             </div>
             <div className="rounded-xl border border-line bg-surface px-3 py-2">
-              <Stepper label={`Crit B (/${maxB})`} value={bandB} min={1} max={5} onChange={setBandB} format={(v) => `Band ${v}`} />
+              <Stepper label={rubricPaper === "p2" ? "Crit B (B1 5 + B2 5 = /10)" : `Crit B (/${maxB})`} value={bandB} min={1} max={5} onChange={setBandB} format={(v) => `Band ${v}`} />
             </div>
             <div className="rounded-xl border border-line bg-surface px-3 py-2">
               <Stepper label="Crit C (/5)" value={bandC} min={1} max={5} onChange={setBandC} format={(v) => `Band ${v}`} />
