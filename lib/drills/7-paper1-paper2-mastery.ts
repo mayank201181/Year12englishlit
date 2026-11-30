@@ -17,7 +17,7 @@ interface FeedbackItem {
 const CRIT_FEEDBACK_T1: FeedbackItem[] = [
   { crit: "A", comment: "You summarise the literal events accurately, yet miss the subtle irony beneath the speaker's calm tone.", reason: "Understanding literal meaning vs interpreting subtle implications belongs to Criterion A." },
   { crit: "A", comment: "Your references to the passage are relevant, but your conclusions remain on the surface without exploring wider implications.", reason: "Drawing reasoned conclusions from implications with well-chosen references is Criterion A." },
-  { crit: "A", comment: "You show sound knowledge of both works, yet treat their similarities as identical without interpreting subtle divergences.", reason: "Interpreting similarities, differences, and implications across works is Paper 2 Criterion A." },
+  { crit: "A", comment: "You show sound knowledge of both works, yet your reading of each stays literal and misses the implications of key moments.", reason: "Knowledge, understanding, and interpretation of each work's implications is Paper 2 Criterion A (from May 2026 comparison itself is credited under B2)." },
   { crit: "A", comment: "Several quotations are misread literally when the narrator is clearly speaking with bitter understatement.", reason: "Perceptive comprehension and interpretation of textual nuance sit in Criterion A." },
   { crit: "A", comment: "Your essay captures the plot arc cleanly, though deeper psychological ambiguities remain unexplored.", reason: "Moving from literal plot grasp to subtle ambiguity defines Band 5 Criterion A." },
   { crit: "A", comment: "Strong familiarity with key scenes, yet textual references only illustrate obvious surface themes.", reason: "Using judicious textual knowledge to reach insightful interpretations is Criterion A." },
@@ -62,7 +62,7 @@ const CRIT_CONTEXTS_T1 = [
 
 const CRIT_BAND5_PRAISE: FeedbackItem[] = [
   { crit: "A", comment: "Perceptive grasp of subtle ironies and unresolved ambiguity backed by judicious micro-references.", reason: "Perceptive understanding, subtle implications, and well-chosen textual support define Band 5 Criterion A." },
-  { crit: "A", comment: "Persuasive interpretation of nuanced similarities and sharp divergences in relation to the unseen prompt.", reason: "Insightful comparative interpretation of implications defines Band 5 Paper 2 Criterion A." },
+  { crit: "A", comment: "Persuasive interpretation of both works' implications in relation to the unseen prompt.", reason: "Insightful interpretation of implications in relation to the question defines Band 5 Paper 2 Criterion A." },
   { crit: "A", comment: "Interrogates the prompt's hidden assumptions convincingly instead of offering a simplistic literal agreement.", reason: "Nuanced critical interpretation of implications and complexity belongs to Criterion A." },
   { crit: "A", comment: "Sustains compelling conclusions about unspoken psychological motives across both studied works.", reason: "Drawing reasoned, insightful conclusions from textual implications is Criterion A." },
   { crit: "B", comment: "Consistently insightful evaluation of how interlocking syntax, imagery, and structural shifts shape meaning.", reason: "Consistently insightful analysis and evaluation of authorial choices define Band 5 Criterion B." },
@@ -281,7 +281,7 @@ export const drills: Drill[] = [
         const fact = rng.pick([
           { q: `In IB English A: Literature (FA2021), **SL Paper 1** counts for what percentage (%) of the final SL grade?`, v: 35, disp: "35%", exp: "SL weightings are Paper 1: 35%, Paper 2: 35%, Individual Oral: 30%." },
           { q: `In IB English A: Literature (FA2021), **HL Paper 2** counts for what percentage (%) of the final HL grade?`, v: 25, disp: "25%", exp: "HL weightings are Paper 1: 35%, Paper 2: 25%, HL Essay: 20%, Individual Oral: 20%." },
-          { q: `In IB English A: Literature (FA2021), how many total marks is **Paper 2** marked out of (A10 + B10 + C5 + D5)?`, v: 30, disp: "30 marks", exp: "Paper 2 totals 10 + 10 + 5 + 5 = 30 marks at both SL and HL." },
+          { q: `In IB English A: Literature (FA2021), how many total marks is **Paper 2** marked out of from May 2026 (A5 + B1 5 + B2 5 + C5 + D5)?`, v: 25, disp: "25 marks", exp: "From May 2026 Paper 2 totals 5 + 5 + 5 + 5 + 5 = 25 marks at both SL and HL (it was 30 before May 2026)." },
           { q: `In IB English A: Literature (FA2021), how many total marks is **HL Paper 1** marked out of across BOTH unseen passages?`, v: 40, disp: "40 marks", exp: "HL candidates write 2 separate 20-mark essays (2 × 20 = 40 marks)." },
           { q: `Across **Paper 1 + Paper 2** combined, what total percentage (%) of the final **SL** grade comes from external exams?`, v: 70, disp: "70%", exp: "SL Paper 1 (35%) + SL Paper 2 (35%) = 70% external exams (30% IO)." },
           { q: `Across **Paper 1 + Paper 2** combined, what total percentage (%) of the final **HL** grade comes from timed exam papers (excluding the 20% HL Essay)?`, v: 60, disp: "60%", exp: "HL Paper 1 (35%) + HL Paper 2 (25%) = 60% timed external exams." },
@@ -454,7 +454,7 @@ export const drills: Drill[] = [
       const band3 = rng.pick(CRIT_FEEDBACK_T1);
       const matchingPraise = CRIT_BAND5_PRAISE.filter((x) => x.crit === band3.crit);
       const band5 = rng.pick(matchingPraise);
-      const paper = rng.pick(["Paper 1 (20m)", "HL Paper 1 Passage 2 (20m)", "Paper 2 (30m)"]);
+      const paper = rng.pick(["Paper 1 (20m)", "HL Paper 1 Passage 2 (20m)", "Paper 2 (25m)"]);
       return {
         prompt: `**${paper} Moderation Upgrade:**\n- *Draft 1 (Band 3):* "${band3.comment}"\n- *Draft 2 (Band 5):* "${band5.comment}"\n\nWhich single IB Criterion (**A**, **B**, **C**, or **D**) was upgraded from Band 3 to Band 5?`,
         answer: {

@@ -246,7 +246,7 @@ export const paper: ExamPaper = {
       guideRef: "voice-tone-ambiguity",
       question: `${DRAMA_PASSAGE}\n\n**Examine** how theatrical silences, pauses, and the closing nautical metaphor (*“thrown overboard”* / *“sink with the press”*) expose both characters’ unspoken vulnerability beneath their defensive confrontation. *(5 marks)*`,
       hints: [
-        "Map the structural silences: the ‘three full seconds’ at the opening, the midpoint ‘Beat’, Meera’s pause gazing at the shutter, and the closing ‘Long silence’ broken by rain on corrugated iron.",
+        "Map the structural silences: the ‘three full seconds’ at the opening, the midpoint ‘Beat’, Meera’s pause gazing at the shutter, and the closing ‘Long silence’ broken by rain on the corrugated roof.",
         "Notice how Meera *adopts and turns* Dev’s maritime metaphor back on him—exposing not contempt, but tender dread about his failing physical strength.",
       ],
       modelAnswer:
@@ -356,7 +356,7 @@ From the opening tableau, visual stagecraft materialises the ideological clash b
 
 Layered over this visual architecture, tightly controlled dialogue dynamics reveal how everyday domestic remarks disguise raw emotional terror. Initially, Dev deflects eviction onto a rusted latch and ‘damp… paper stock’, firing the barbed aphorism ‘Oil fixes rust. Leaving fixes nothing.’ Here, piercing subtext converts household maintenance into a quiet indictment of filial abandonment. As urgency intensifies, syntax compresses into rapid stichomythia—‘You haven’t read the date.’ / ‘I know the date.’ / ‘Thirty days.’—whose clipped, prosecutorial tempo tightens dramatic tension until Dev defends the obsolete parish almanac as an act of neighbourhood witness against ‘the overpass’. Later, an even starker stichomythic triad (‘White walls.’ / ‘Dry walls.’ / ‘No ink.’) distils the two characters’ opposing definitions of survival into six monosyllables: where Meera hears hygienic safety (‘Dry walls’), Dev hears sterile erasure (‘No ink’). Through such extreme verbal economy, the playwright ensures the audience weighs both imperatives simultaneously rather than siding comfortably with either speaker.
 
-Ultimately, acoustic cues, strategic pauses, and an inverted extended metaphor dissolve defensive hostility into painful mutual vulnerability. Bookended by an opening ‘three full seconds’ of averted eyes and a closing ‘Long silence’, the dialogue continually yields to offstage weather—the rattling upstage shutter and finally the heavy ‘sheet of rain’ striking corrugated iron—creating an encroaching sensory urgency neither character can silence. When Dev retreats upstage into half-shadow and snaps the shutter hook with a ‘sharp metallic click’, his physical withdrawal mirrors his dread of obsolescence, voiced through a stark nautical conceit accusing Meera of throwing ‘everything heavy… overboard’ for speed. Yet Meera’s response transforms confrontation into anguished devotion: stepping verbally inside her father’s own metaphor, she counters that he would ‘rather sink with the press’ than confess he can no longer lift the heavy type-cases alone. Suddenly, her insistence on a ground-level flat without stairs is re-illuminated not as cultural amnesia, but as protective fear for an aging parent’s body. Refusing sentimental resolution, the final stage picture leaves the envelope untouched and holds the slow fade-to-black exclusively upon the covered brass stick, suspending the audience inside an unresolved elegy for what must yield to time.
+Ultimately, acoustic cues, strategic pauses, and an inverted extended metaphor dissolve defensive hostility into painful mutual vulnerability. Bookended by an opening ‘three full seconds’ of averted eyes and a closing ‘Long silence’, the dialogue continually yields to offstage weather—the rattling upstage shutter and finally the heavy ‘sheet of rain’ striking the corrugated roof—creating an encroaching sensory urgency neither character can silence. When Dev retreats upstage into half-shadow and snaps the shutter hook with a ‘sharp metallic click’, his physical withdrawal mirrors his dread of obsolescence, voiced through a stark nautical conceit accusing Meera of throwing ‘everything heavy… overboard’ for speed. Yet Meera’s response transforms confrontation into anguished devotion: stepping verbally inside her father’s own metaphor, she counters that he would ‘rather sink with the press’ than confess he can no longer lift the heavy type-cases alone. Suddenly, her insistence on a ground-level flat without stairs is re-illuminated not as cultural amnesia, but as protective fear for an aging parent’s body. Refusing sentimental resolution, the final stage picture leaves the envelope untouched and holds the slow fade-to-black exclusively upon the covered brass stick, suspending the audience inside an unresolved elegy for what must yield to time.
 
 Through seamless synergy between visual theatre, spare verbal combat, and resonant silence, *The Monsoon Ledger* elevates a local eviction notice into a universal drama of transition. Rather than adjudicating between Dev’s fidelity to memory and Meera’s fidelity to survival, the playwright makes the darkened stage itself hold the unbearable weight of both.`,
       markScheme: [
@@ -365,7 +365,7 @@ Through seamless synergy between visual theatre, spare verbal combat, and resona
         { point: "[Crit A 2/5] Explores Dev’s attachment to the press as cultural witness, dignity, and terror of personal obsolescence.", keywords: ["artisanal permanence", "obsolescence", "neighbourhood witness", "dignified"] },
         { point: "[Crit A 3/5] Recognises Meera’s conflicting motives: pragmatic protection, filial guilt, and anxious love for her aging father.", keywords: ["protective fear", "filial", "anguished devotion", "survival"] },
         { point: "[Crit A 4/5] Interprets the unresolved ending perceptively—neither character moves the envelope, preserving ethical balance.", keywords: ["sentimental resolution", "unresolved elegy", "adjudicating", "suspending"] },
-        { point: "[Crit A 5/5] Embeds crisp, apposite textual details from both dialogue and stage directions smoothly throughout.", keywords: ["coat still buttoned", "methodical slowness", "parish almanac", "corrugated iron"] },
+        { point: "[Crit A 5/5] Embeds crisp, apposite textual details from both dialogue and stage directions smoothly throughout.", keywords: ["coat still buttoned", "methodical slowness", "parish almanac", "corrugated roof"] },
         // Criterion B (5 marks)
         { point: "[Crit B 1/5] Evaluates chiaroscuro lighting (amber bulb, blue-grey shadow, midpoint flicker) in theatrical terms for a live audience.", keywords: ["chiaroscuro", "auditorium", "flicker", "beleaguered"] },
         { point: "[Crit B 2/5] Analyses proxemics and spatial blocking (halting outside light, retreating upstage into half-shadow).", keywords: ["proxemics", "withdrawal", "illuminated zone", "tableau"] },
@@ -482,8 +482,8 @@ Through seamless synergy between visual theatre, spare verbal combat, and resona
           feedback: "20 marks is the total for *one* Paper 1 essay (or the entire SL Paper 1); HL candidates write TWO essays for 2 × 20 = 40 marks.",
         },
         {
-          spec: { type: "number", value: 30 },
-          feedback: "30 marks is the Paper 2 Comparative Essay total (A10/B10/C5/D5); HL Paper 1 totals 40 marks across two 20-mark commentaries.",
+          spec: { type: "number", value: 25 },
+          feedback: "25 marks is the Paper 2 Comparative Essay total from May 2026 (A5/B1 5/B2 5/C5/D5; it was 30 before 2026); HL Paper 1 totals 40 marks across two 20-mark commentaries.",
         },
       ],
       hints: [
@@ -494,8 +494,8 @@ Through seamless synergy between visual theatre, spare verbal combat, and resona
         "Each Paper 1 commentary is marked out of 20 (Criterion A: 5, B: 5, C: 5, D: 5).",
         "Because HL candidates analyse **both** unseen passages, HL Paper 1 carries 2 × 20 = **40 marks** in total (35% of the HL grade).",
       ],
-      commonError: "Confusing HL Paper 1’s 40-mark double-passage ceiling with SL Paper 1 (20 marks) or Paper 2 (30 marks).",
-      strategy: "Remember: SL P1 = 20m (1 essay) · HL P1 = 40m (2 essays) · P2 = 30m · HL Essay = 20m · IO = 40m",
+      commonError: "Confusing HL Paper 1’s 40-mark double-passage ceiling with SL Paper 1 (20 marks) or Paper 2 (25 marks from May 2026).",
+      strategy: "Remember: SL P1 = 20m (1 essay) · HL P1 = 40m (2 essays) · P2 = 25m · HL Essay = 20m · IO = 40m",
     },
     {
       id: "exam-p1-hl-q11",
@@ -726,7 +726,7 @@ Ultimately, *On Cartography and Forgetting* exemplifies the quiet power of liter
         { point: "[Crit D 2/5] Employs exact literary non-fiction and rhetorical terminology organically in service of meaning.", keywords: ["ideological artefact", "cadence", "testimony", "syntactic"] },
         { point: "[Crit D 3/5] Varies sentence construction effectively to sharpen contrast and analytical poise.", keywords: ["against this mature", "by confessing", "pausing dramatically", "addressing the reader"] },
         { point: "[Crit D 4/5] Displays high lexical precision in capturing tonal subtlety and reader impact.", keywords: ["seduced", "unsparing", "mundane", "symmetrical"] },
-        { point: "[Crit D 5/5] Weaves embedded micro-quotations cleanly into grammatical sentences free from mechanical phrasing.", keywords: ["recruits the reader", "breathes anatomical", "elevates mundane", "models a clear-eyed"] },
+        { point: "[Crit D 5/5] Weaves embedded micro-quotations cleanly into grammatical sentences free from mechanical phrasing.", keywords: ["recruits the reader", "breathes anatomical", "elevates mundane", "modelling a clear-eyed"] },
       ],
       markbands: P1_HL_MARKBANDS_20,
       commonError: "Summarising the essayist’s childhood memories or neglecting non-fiction specific features such as ethos, pronoun shifts (‘I’ → ‘We’ → ‘you’), and self-interrogating truth-claims.",

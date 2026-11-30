@@ -43,7 +43,7 @@ export const IA_GUIDE = {
   weightSL: "30% (IO)",
   weightHL: "20% IO + 20% HL Essay",
   keyChanges2025: [
-    "**Strict Non-Overlap Work Rule (SL & HL):** Any literary work chosen for your **Individual Oral** (2 works) OR your **HL Essay [HL]** (1 work) **CANNOT** be reused in **Paper 2**! Map your 9 (SL) or 13 (HL) works inside your Learner Portfolio early so you never trap yourself.",
+    "**Strict Non-Overlap Work Rule (SL & HL):** Any literary work chosen for your **Individual Oral** (2 works) OR your **HL Essay [HL]** (1 work) **CANNOT** be reused in **Paper 2**! Map your 7 (SL) or 10 (HL) works (minimums from May 2026) inside your Learner Portfolio early so you never trap yourself.",
     "**Individual Oral (40 marks = A10 + B10 + C10 + D10):** Choose **1 work originally written in English** + **1 work in translation** + **1 focused Global Issue** (wide-scale significance, transnational, felt in everyday local contexts). Select two clean extracts of **≤ 40 lines each** and bring ONLY the unmarked extracts plus a **maximum 10-bullet-point outline** into the recording.",
     "**Equal Balance Is Non-Negotiable in the IO:** Divide your 10-minute prepared talk evenly (~4.5 min English work + ~4.5 min translated work + ~1 min intro/synthesis), and inside EACH work balance **close-reading of your ≤40-line extract** (~2.5 min) with **macro-analysis of the whole work** (~2 min).",
     "**HL Essay [HL Only] (20 marks = A5 + B5 + C5 + D5, 20% of HL grade):** A formal **1,200–1,500 word** literary inquiry on **ONE** studied work (may be English or translated, provided it is NOT used in your IO or Paper 2), exploring an original, narrow line of inquiry often anchored to one of the **7 IB Concepts**. Exceeding 1,500 words loses Criterion C/D credit!",
@@ -150,7 +150,7 @@ export const IA_GUIDE = {
       phase: "1. Learner Portfolio Harvest & Non-Overlap Map",
       timing: "DP1 Term 3 – DP2 Term 1",
       tasks: [
-        "Map ALL 9 (SL) or 13 (HL) studied works into three strictly non-overlapping buckets: IO (1 English + 1 Translated), HL Essay [HL] (1 distinct work), and Paper 2 Reserve (≥3 distinct works across varied themes).",
+        "Map ALL 7 (SL) or 10 (HL) studied works into three strictly non-overlapping buckets: IO (1 English + 1 Translated), HL Essay [HL] (1 distinct work), and Paper 2 Reserve (≥3 distinct works across varied themes).",
         "Tag candidate ≤40-line extracts rich in authorial choices (tension, turning points, stylistic density) inside your Learner Portfolio.",
       ],
     },
@@ -166,7 +166,7 @@ export const IA_GUIDE = {
       phase: "3. 10-Bullet Outline, Timed IO Rehearsals & HL Essay Polish",
       timing: "DP2 Term 2",
       tasks: [
-        "Condense your IO notes into a crisp **10-bullet outline** (≤300 words total; no full scripted paragraphs) and run 3 timed rehearsals hitting 4:30 / 4:30 balance.",
+        "Condense your IO notes into a crisp **10-bullet outline** (brief cues only; no full scripted paragraphs) and run 3 timed rehearsals hitting 4:30 / 4:30 balance.",
         "Practise 5-minute Q&A probing questions (counter-readings, structural endings, translator choices, alternative authorial techniques).",
         "[HL] Edit the HL Essay ruthlessly to land squarely in **1,350–1,480 words** (safely under the 1,500-word ceiling!) with zero plot-summary bloat.",
       ],

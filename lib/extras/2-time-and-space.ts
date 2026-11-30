@@ -8,7 +8,7 @@ export const extras: TopicExtras = {
     "For over forty years, Anglophone readers met the opening of Albert Camus's *L'Étranger* `[Example text — not a set text]` as *“Mother died today”*; later translators restored the intimate French *“Maman died today”*, subtly shifting global debates over Meursault's emotional coldness.",
     "Over sixty complete English translations of Homer's *The Odyssey* `[Example text — not a set text]` exist—ranging from grand Victorian archaisms to brisk twenty-first-century iambic pentameter—proving that every era re-translates classics through its own cultural voice.",
     "Untranslatable cultural nouns—such as Portuguese *saudade*, Japanese *mono no aware*, and Welsh *hiraeth*—encode entire philosophies of time, impermanence, and belonging inside a single word.",
-    "IB English A: Literature is one of the few secondary literature diplomas globally that mandates studying works in translation across multiple continents (min 3 at SL, min 4 at HL) and requires pairing 1 original English work with 1 translated work inside every Individual Oral.",
+    "IB English A: Literature is one of the few secondary literature diplomas globally that mandates studying works in translation across multiple continents (min 2 at SL, min 3 at HL from the Prescribed Reading List) and requires pairing 1 original English work with 1 translated work inside every Individual Oral.",
   ],
   activities: [
     {
@@ -84,21 +84,21 @@ export const extras: TopicExtras = {
     {
       title: "IB Learner Portfolio: Global Works Map (SL vs HL)",
       svg:
-        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 230" role="img" aria-label="Comparison chart of IB English A Literature SL minimum 9 works versus HL minimum 13 works and non-overlap assessment buckets">' +
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 230" role="img" aria-label="Comparison chart of IB English A Literature SL minimum 7 works versus HL minimum 10 works and non-overlap assessment buckets">' +
         '<rect x="6" y="6" width="588" height="218" rx="14" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5"/>' +
-        '<text x="300" y="28" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--ink)">IB LITERATURE COURSE PORTFOLIO &amp; NON-OVERLAP MAP (FA2021)</text>' +
+        '<text x="300" y="28" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--ink)">IB LITERATURE COURSE PORTFOLIO &amp; NON-OVERLAP MAP (EXAMS FROM MAY 2026)</text>' +
         '<rect x="24" y="46" width="264" height="108" rx="10" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="1.4"/>' +
-        '<text x="156" y="67" text-anchor="middle" font-size="12" font-weight="800" fill="var(--brand)">Standard Level (SL) — Min 9 Works</text>' +
-        '<text x="156" y="88" text-anchor="middle" font-size="10.5" fill="var(--ink)">≥ 4 Original English (PRL)</text>' +
-        '<text x="156" y="106" text-anchor="middle" font-size="10.5" font-weight="800" fill="var(--brand)">≥ 3 Works in Translation (PRL)</text>' +
+        '<text x="156" y="67" text-anchor="middle" font-size="12" font-weight="800" fill="var(--brand)">Standard Level (SL) — Min 7 Works</text>' +
+        '<text x="156" y="88" text-anchor="middle" font-size="10.5" fill="var(--ink)">≥ 3 Original English (PRL)</text>' +
+        '<text x="156" y="106" text-anchor="middle" font-size="10.5" font-weight="800" fill="var(--brand)">≥ 2 Works in Translation (PRL)</text>' +
         '<text x="156" y="124" text-anchor="middle" font-size="10.5" fill="var(--ink)">2 Free Choice · ≥ 3 Forms · ≥ 3 Regions</text>' +
-        '<text x="156" y="143" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">IO uses 2 (1 Eng + 1 Trans) → ≥ 7 left for P2</text>' +
+        '<text x="156" y="143" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">IO uses 2 (1 Eng + 1 Trans) → ≥ 5 left for P2</text>' +
         '<rect x="312" y="46" width="264" height="108" rx="10" fill="var(--info-soft)" stroke="var(--info)" stroke-width="1.4"/>' +
-        '<text x="444" y="67" text-anchor="middle" font-size="12" font-weight="800" fill="var(--info)">Higher Level (HL) — Min 13 Works</text>' +
-        '<text x="444" y="88" text-anchor="middle" font-size="10.5" fill="var(--ink)">≥ 5 Original English (PRL)</text>' +
-        '<text x="444" y="106" text-anchor="middle" font-size="10.5" font-weight="800" fill="var(--info)">≥ 4 Works in Translation (PRL)</text>' +
-        '<text x="444" y="124" text-anchor="middle" font-size="10.5" fill="var(--ink)">4 Free Choice · All 4 Forms · ≥ 4 Regions</text>' +
-        '<text x="444" y="143" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">IO (2) + HL Essay (1) → ≥ 10 left for P2</text>' +
+        '<text x="444" y="67" text-anchor="middle" font-size="12" font-weight="800" fill="var(--info)">Higher Level (HL) — Min 10 Works</text>' +
+        '<text x="444" y="88" text-anchor="middle" font-size="10.5" fill="var(--ink)">≥ 4 Original English (PRL)</text>' +
+        '<text x="444" y="106" text-anchor="middle" font-size="10.5" font-weight="800" fill="var(--info)">≥ 3 Works in Translation (PRL)</text>' +
+        '<text x="444" y="124" text-anchor="middle" font-size="10.5" fill="var(--ink)">3 Free Choice · All 4 Forms · ≥ 3 Regions</text>' +
+        '<text x="444" y="143" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">IO (2) + HL Essay (1) → ≥ 7 left for P2</text>' +
         '<rect x="24" y="168" width="552" height="40" rx="8" fill="var(--surface-2)" stroke="var(--accent)" stroke-width="1.4"/>' +
         '<text x="300" y="185" text-anchor="middle" font-size="10.5" font-weight="800" fill="var(--accent)">STRICT NON-OVERLAP RULE (SL &amp; HL)</text>' +
         '<text x="300" y="200" text-anchor="middle" font-size="10" fill="var(--ink)">No work used in your Individual Oral (1 Eng + 1 Trans) or HL Essay [HL] may be reused in Paper 2!</text>' +

@@ -9,7 +9,7 @@ import type { TopicExtras } from "../types.ts";
 const SVG_NON_OVERLAP_MAP = `<svg viewBox="0 0 640 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="IB Diploma English A Literature Non-Overlap Work Allocation Map showing strictly separated buckets for Individual Oral, HL Essay, and Paper 2">
   <rect x="0" y="0" width="640" height="250" rx="14" fill="var(--surface-2)" />
   <text x="320" y="24" text-anchor="middle" font-size="13" font-weight="800" fill="var(--ink)">The IB Strict Non-Overlap Work Map (Zero Reuse Across Assessments!)</text>
-  <text x="320" y="42" text-anchor="middle" font-size="10.5" fill="var(--ink-2)">SL Minimum: 9 Studied Works (≥3 Translated) · HL Minimum: 13 Studied Works (≥4 Translated)</text>
+  <text x="320" y="42" text-anchor="middle" font-size="10.5" fill="var(--ink-2)">SL Minimum: 7 Studied Works (≥2 Translated) · HL Minimum: 10 Studied Works (≥3 Translated)</text>
 
   <rect x="20" y="58" width="188" height="172" rx="12" fill="var(--surface)" stroke="var(--brand)" stroke-width="2" />
   <rect x="20" y="58" width="188" height="34" rx="12" fill="var(--brand)" />
@@ -36,7 +36,7 @@ const SVG_NON_OVERLAP_MAP = `<svg viewBox="0 0 640 250" xmlns="http://www.w3.org
   <rect x="432" y="58" width="188" height="172" rx="12" fill="var(--surface)" stroke="var(--good)" stroke-width="2" />
   <rect x="432" y="58" width="188" height="34" rx="12" fill="var(--good)" />
   <text x="526" y="80" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--brand-ink)">BUCKET 3 · Paper 2 Pool</text>
-  <text x="526" y="112" text-anchor="middle" font-size="12" font-weight="800" fill="var(--ink)">SL ≥7 · HL ≥10 Eligible</text>
+  <text x="526" y="112" text-anchor="middle" font-size="12" font-weight="800" fill="var(--ink)">SL ≥5 · HL ≥7 Eligible</text>
   <text x="526" y="132" text-anchor="middle" font-size="10" fill="var(--ink-2)">Prepare 3–4 varied works</text>
   <text x="526" y="148" text-anchor="middle" font-size="10" fill="var(--ink-2)">Write on 2 in the exam</text>
   <line x1="448" y1="162" x2="604" y2="162" stroke="var(--line)" stroke-width="1" />

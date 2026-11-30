@@ -349,7 +349,7 @@ Weak essays force a literary work into a pre-decided theoretical verdict (*"This
         "Examiners reward authentic critical voice over ventriloquised theory. Translating a lens into plain, razor-sharp literary questions ensures that 90%+ of your word budget stays focused on the primary work's artistry — maximising both Criterion A (personal insight) and Criterion B (authorial craft).",
       strategies: [
         "Apply the **'One-Sentence Plain English' Rule**: if you cannot explain a theoretical term in one crisp sentence tied to a specific quotation, delete the jargon and keep the insight.",
-        "Pair a **ideological lens** (e.g. postcolonial or feminist) with a **formal lens** (narratological or poetic form) so your claims always stay rooted in *how* the work is built.",
+        "Pair an **ideological lens** (e.g. postcolonial or feminist) with a **formal lens** (narratological or poetic form) so your claims always stay rooted in *how* the work is built.",
         "Cap any quoted secondary criticism at **under 5% of your essay's word count** so your own analytical voice dominates.",
       ],
       thinkDeeper:
@@ -366,13 +366,13 @@ Weak essays force a literary work into a pre-decided theoretical verdict (*"This
       },
       body: `### 1. The Micro–Macro Double Helix
 A 1,200–1,500 word HL Essay must zoom smoothly between two focal lengths in every body movement:
-- **Micro Close-Reading (Zoom In):** Seamlessly embedded **2–8 word quotations** unpacked at the level of diction, connotations, syntax, acoustic rhythm, stage direction, or focalisation. Avoid bulky 4-line block quotes — a single 50-word block quote devours 3.5% of your entire word limit!
+- **Micro Close-Reading (Zoom In):** Seamlessly embedded **2–8 word quotations** unpacked at the level of diction, connotations, syntax, acoustic rhythm, stage direction, or focalisation. Avoid bulky 4-line block quotes — a single 50-word block quote devours over 3% of your entire word limit!
 - **Macro Whole-Work Awareness (Zoom Out):** Showing how that micro moment participates in a **structural pattern across the entire work** — echoing an opening motif, inverting an earlier scene, foreshadowing the climax, or complicating the resolution.
 
 ### 2. Weaving Quotations Grammatically (Zero 'Dropped Quotes')
 Never drop a standalone quotation between sentences like a loose brick. Synthesise short quoted phrases directly into your own analytical syntax:
-- **Weak (Dropped + Bloated):** *The narrator feels alienated. "I stood at the frosted pane watching the lantern-light fracture across the yard, knowing no voice inside would summon me back." This shows he is lonely.* (35 words, zero craft analysis!)
-- **Band 5 (Embedded + Evaluative):** *Positioned behind the "frosted pane," the narrator registers belonging only as light that can "fracture," his syntax quietly conceding that "no voice inside" will reclaim him — turning domestic glass into a visual barrier of self-exile.* (39 words, dissecting metaphor, verb choice, and spatial barrier!)
+- **Weak (Dropped + Bloated):** *The narrator feels alienated. "I stood at the frosted pane watching the lantern-light fracture across the yard, knowing no voice inside would summon me back." This shows he is lonely.* (30 words, zero craft analysis!)
+- **Band 5 (Embedded + Evaluative):** *Positioned behind the "frosted pane," the narrator registers belonging only as light that can "fracture," his syntax quietly conceding that "no voice inside" will reclaim him — turning domestic glass into a visual barrier of self-exile.* (35 words, dissecting metaphor, verb choice, and spatial barrier!)
 
 ### 3. Handling Counter-Interpretations & Productive Ambiguity
 One of the fastest signals of a **5/5 Criterion A** thinker is deliberate engagement with a plausible **counter-interpretation** or interpretive tension:
@@ -381,7 +381,7 @@ One of the fastest signals of a **5/5 Criterion A** thinker is deliberate engage
 - Notice you do **not** contradict your own thesis! Instead, you **refine and deepen** it, proving you have tested your argument against the work's slipperiest evidence.
 
 ### 4. Formal Citation Hygiene & IB Academic Integrity
-Because the HL Essay is externally moderated formal coursework, sloppy referencing undermines both **Criterion D** and **Academic Integrity**:
+Because the HL Essay is externally assessed formal coursework, sloppy referencing undermines both **Criterion D** and **Academic Integrity**:
 - **Choose ONE consistent citation system** (most IB schools prefer **MLA 9th edition**) and apply it uniformly from page 1 to the Works Cited list.
 - **In-text parenthetical citations:**
   - *Prose / Non-fiction:* author surname and page number, e.g. \`(Shelley 114)\` — or \`(114)\` once the single primary author is unmistakably established, per MLA guidelines.
@@ -503,7 +503,7 @@ Under IB rules, your teacher may give **general, holistic written/oral feedback 
         {
           title: "Upgrading a Band 3 Paragraph to Band 5 Across Criteria A–D",
           problem:
-            "Evaluate this 62-word draft sentence pair on Franz Kafka's *The Metamorphosis* [Example text — not a set text] and upgrade it to Band 5:\n*\"Kafka uses dark imagery and short sentences to show that Gregor's family does not care about him anymore. For example, his father throws apples at him and Gregor is hurt, which emphasizes the theme of alienation in the novella.\"*",
+            "Evaluate this 39-word draft sentence pair on Franz Kafka's *The Metamorphosis* [Example text — not a set text] and upgrade it to Band 5:\n*\"Kafka uses dark imagery and short sentences to show that Gregor's family does not care about him anymore. For example, his father throws apples at him and Gregor is hurt, which emphasizes the theme of alienation in the novella.\"*",
           steps: [
             "1. **Diagnose Criterion B & D weaknesses:** 'uses dark imagery' and 'to show' are classic technique-spotting + weak verbs; 'his father throws apples at him and Gregor is hurt' is pure plot summary; 'emphasizes the theme of alienation' states a generic theme rather than evaluating an authorial mechanism.",
             "2. **Anchor to specific craft & implication:** Focus on the grotesque literalisation of domestic violence — the ordinary fruit ('apple') becoming an embedded physical wound that festers inside Gregor's body, mirroring how bourgeois domesticity converts filial duty into bodily erasure.",
@@ -697,7 +697,7 @@ Under IB rules, your teacher may give **general, holistic written/oral feedback 
       {
         title: "Literary Reviewers & Cultural Criticism",
         detail:
-          "Long-form essays in the *London Review of Books* or *The New Yorker* typically run 1,200–2,000 words: critics must balance razor-sharp quotation of single phrases with an overarching thesis about an entire novel or poetry volume.",
+          "Newspaper and magazine book reviews often run only 1,200–2,000 words: critics must balance razor-sharp quotation of single phrases with an overarching thesis about an entire novel or poetry volume.",
         emoji: "🖋️",
       },
       {

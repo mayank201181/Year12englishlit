@@ -94,7 +94,7 @@ A Band 3 thesis merely restates the guiding question: *"The writer uses imagery 
   <text x="370" y="206" font-size="11" fill="#334155">• Move 1: Surface order vs latent unease</text>
   <text x="370" y="226" font-size="11" fill="#334155">• Move 2: Form &amp; syntax destabilising control</text>
   <text x="370" y="246" font-size="11" fill="#334155">• Move 3: Structural echo &amp; unresolved irony</text>
-  <text x="370" y="268" font-size="10" font-style="italic" fill="#065f46">Result: Cross-textual synthesis; high Crit A &amp; C.</text>
+  <text x="370" y="268" font-size="10" font-style="italic" fill="#065f46">Result: Whole-passage synthesis; high Crit A &amp; C.</text>
 </svg>`,
       diagramCaption:
         "Investing 15 minutes upfront converts scattered annotations into a cohesive three-movement conceptual argument rather than a line-by-line summary.",
@@ -127,7 +127,7 @@ A Band 3 thesis merely restates the guiding question: *"The writer uses imagery 
         "Every body paragraph must open with an arguable **conceptual topic sentence** linking authorial choice to thematic tension.",
       ],
       whyItWorks:
-        "Examiners mark Criterion C ('effectively organized and cohesive; well focused') and Criterion A ('insightful interpretation of larger implications') simultaneously. When you group evidence conceptually, you naturally compare an opening image against a closing echo, demonstrating holistic command of the text rather than reactive sentence-by-sentence paraphrase.",
+        "Examiners mark Criterion C ('effectively organized and coherent; well focused') and Criterion A ('insightful interpretation of larger implications') simultaneously. When you group evidence conceptually, you naturally compare an opening image against a closing echo, demonstrating holistic command of the text rather than reactive sentence-by-sentence paraphrase.",
       strategies: [
         "Write your 3 conceptual movement headings directly in the margin of the question paper before touching the answer booklet — if any heading says 'Beginning', 'Middle', or 'End', rewrite it immediately.",
         "Embed 2–5 word micro-quotations inside your own syntax rather than copying two-line block quotes that eat into writing time.",
@@ -324,7 +324,7 @@ Examiners know Paper 2 is closed book — they do **not** reward giant memorised
   <text x="542" y="191" text-anchor="middle" font-size="10" fill="#475569">1 Work (1,200–1,500w) · LOCKED</text>
   <rect x="444" y="214" width="196" height="54" rx="8" fill="#fff1f2" stroke="#be123c" stroke-width="1.5" />
   <text x="542" y="235" text-anchor="middle" font-size="11" font-weight="700" fill="#be123c">Paper 2 Comparative</text>
-  <text x="542" y="252" text-anchor="middle" font-size="10" fill="#334155">2 FRESH Studied Works (30m)</text>
+  <text x="542" y="252" text-anchor="middle" font-size="10" fill="#334155">2 FRESH Studied Works (25 marks)</text>
 </svg>`,
       diagramCaption:
         "Integrated point-by-point comparison sustains Criteria A, B, and C simultaneously, while the non-overlap firewall protects exam eligibility.",
@@ -357,7 +357,7 @@ Examiners know Paper 2 is closed book — they do **not** reward giant memorised
         "Criteria B1 (5m) and B2 (5m) together form **40% of Paper 2**, so analysing craft and comparing it across the works (how distinct forms/techniques shape divergent effects) is decisive.",
       ],
       whyItWorks:
-        "Paper 2 Criterion A explicitly awards top marks for 'an insightful interpretation of the similarities and differences between the works', and the dedicated Criterion B2 (Comparative analysis) rewards sustained comparison of how the two works use textual features. Integrated comparative sections prove those rubric demands on every single page.",
+        "From May 2026, Paper 2 Criterion A rewards perceptive knowledge, understanding and interpretation of both works in relation to the question (comparison is no longer assessed there), and the dedicated Criterion B2 (Comparative analysis) rewards sustained comparison of how the two works use textual features. Integrated comparative sections prove those rubric demands on every single page.",
       strategies: [
         "Build a 1-page **Closed-Book Micro-Quote Sheet** per candidate work (12 short 2–5 word quotations + 4 structural turning points + 4 signature craft devices) and drill active recall weekly.",
         "Highlight every prompt word that implies value judgement or tension (*often, only, inevitably, more powerfully, triumph*) — contesting or qualifying that word immediately elevates Criterion A.",
@@ -422,7 +422,7 @@ Swap tired Band 3 verbs immediately:
   <text x="505" y="49" text-anchor="middle" font-size="11" font-weight="700" fill="#047857">BAND 5 (Insightful / Top-Band)</text>
   <rect x="20" y="60" width="62" height="52" rx="8" fill="#be123c" />
   <text x="51" y="83" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Crit A</text>
-  <text x="51" y="100" text-anchor="middle" font-size="9" fill="#ffe4e6">P1:5 · P2:10</text>
+  <text x="51" y="100" text-anchor="middle" font-size="9" fill="#ffe4e6">P1:5 · P2:5</text>
   <rect x="90" y="60" width="232" height="52" rx="8" fill="#fffbeb" stroke="#f59e0b" />
   <text x="206" y="81" text-anchor="middle" font-size="11" font-weight="700" fill="#92400e">Literal meaning &amp; surface summary</text>
   <text x="206" y="99" text-anchor="middle" font-size="10" fill="#475569">Valid references, predictable claims</text>
@@ -560,7 +560,7 @@ Swap tired Band 3 verbs immediately:
       },
       {
         front: "Why does Integrated Point-by-Point comparison beat Block-by-Block on Paper 2?",
-        back: "Integrated structure puts **both works in active dialogue inside every movement**, sustaining balanced treatment (Crit C) and continuous craft comparison (Crit A & B).",
+        back: "Integrated structure puts **both works in active dialogue inside every movement**, sustaining balanced treatment (Crit C) and continuous craft comparison (Crit B1 & B2).",
         level: "SL",
       },
       {

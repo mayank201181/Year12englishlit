@@ -543,14 +543,14 @@ Vague transitions (*"Also"*, *"On the other hand"*, *"In contrast"* used blindly
             "*While both works expose public duty as an intrusive force that fractures private longing, Play A dramatises this collision overtly through stark transitions between public courtrooms and solitary soliloquies, whereas Novel B internalises the conflict through restrained, self-deceiving retrospective narration that reveals how thoroughly the protagonist has policed his own desire.*",
           yourTurn: {
             question:
-              "Which precision single-word comparative connective best completes this sentence to signal direct contrast inside a shared premise? 'While the play externalises guilt through stark stage lighting, ____ the novel buries remorse inside fragmented interior monologue.' (Type one word.)",
+              "Which precision single-word comparative connective best completes this sentence to signal direct contrast inside a shared premise? 'The play externalises guilt through stark stage lighting; ____, the novel buries remorse inside fragmented interior monologue.' (Type one word.)",
             answer: {
               type: "text",
-              accept: ["conversely", "whereas", "however"],
+              accept: ["conversely", "however"],
               display: "conversely",
             },
             solution:
-              "**Conversely** (or **whereas** / **however**, depending on clause punctuation; with *While...* already opening the sentence, **conversely** works cleanly as a contrastive adverb in the main clause!) signals a deliberate mirror-opposite artistic manoeuvre across the two works.",
+              "**Conversely** (or **however**) works as a contrastive adverb after the semicolon (*whereas* is a subordinating conjunction and would not fit this punctuation); it signals a deliberate mirror-opposite artistic manoeuvre across the two works.",
           },
         },
         {

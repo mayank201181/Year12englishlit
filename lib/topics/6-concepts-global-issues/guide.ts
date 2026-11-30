@@ -191,22 +191,22 @@ const SVG_IO_TIMELINE = `<svg viewBox="0 0 640 255" xmlns="http://www.w3.org/200
   <text x="324" y="146" text-anchor="middle" font-size="10.5" font-weight="800" fill="var(--s-ratio)">Work 2: Translated (~4:15)</text>
 
   <rect x="20" y="168" width="144" height="68" rx="10" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5" />
-  <text x="92" y="188" text-anchor="middle" font-size="11" font-weight="800" fill="var(--ink)">Crit A · 10m</text>
+  <text x="92" y="188" text-anchor="middle" font-size="11" font-weight="800" fill="var(--ink)">Crit A · 10 marks</text>
   <text x="92" y="205" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">Understanding &amp;</text>
   <text x="92" y="219" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">interpretation</text>
 
   <rect x="172" y="168" width="144" height="68" rx="10" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5" />
-  <text x="244" y="188" text-anchor="middle" font-size="11" font-weight="800" fill="var(--ink)">Crit B · 10m</text>
+  <text x="244" y="188" text-anchor="middle" font-size="11" font-weight="800" fill="var(--ink)">Crit B · 10 marks</text>
   <text x="244" y="205" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">Authorial choices</text>
   <text x="244" y="219" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">&amp; evaluation</text>
 
   <rect x="324" y="168" width="144" height="68" rx="10" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5" />
-  <text x="396" y="188" text-anchor="middle" font-size="11" font-weight="800" fill="var(--ink)">Crit C · 10m</text>
+  <text x="396" y="188" text-anchor="middle" font-size="11" font-weight="800" fill="var(--ink)">Crit C · 10 marks</text>
   <text x="396" y="205" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">Focus, balance &amp;</text>
   <text x="396" y="219" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">organisation</text>
 
   <rect x="476" y="168" width="144" height="68" rx="10" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5" />
-  <text x="548" y="188" text-anchor="middle" font-size="11" font-weight="800" fill="var(--ink)">Crit D · 10m</text>
+  <text x="548" y="188" text-anchor="middle" font-size="11" font-weight="800" fill="var(--ink)">Crit D · 10 marks</text>
   <text x="548" y="205" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">Clear, accurate,</text>
   <text x="548" y="219" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">persuasive register</text>
 </svg>`;
@@ -741,7 +741,7 @@ Unlike Paper 2, the Individual Oral rubric does **not** require forced sentence-
       {
         title: "Why Translation Changes Literary Reception",
         detail:
-          "Franz Kafka's *The Metamorphosis* `[Example text — not a set text]` opens with *Ungeziefer* — rendered variously as 'monstrous vermin', 'gigantic insect', or 'beetle'. Attending to translator diction immediately elevates Criterion B analysis of **Representation** and alienation.",
+          "Franz Kafka's *The Metamorphosis* `[Example text — not a set text]` opens with *Ungeziefer* — rendered variously as 'monstrous vermin', 'gigantic insect', or 'monstrous cockroach'. Attending to translator diction immediately elevates Criterion B analysis of **Representation** and alienation.",
         emoji: "🗣️",
       },
       {

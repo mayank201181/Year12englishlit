@@ -190,7 +190,7 @@ export const extras: TopicExtras = {
     },
   ],
   history: {
-    title: "From Open-Air Amphitheatres to Broken Fourth Walls: How Architecture Rewrote Drama",
+    title: "From Open-Air Theatres to Broken Fourth Walls: How Architecture Rewrote Drama",
     story:
       "Every shift in dramatic craft grew straight out of physical stage architecture. In fifth-century BCE Athens, up to 15,000 spectators sat beneath open Mediterranean sky around a circular *orchestra*, which is why classical tragedies like Sophocles's *Oedipus Rex* [Example text — not a set text] relied on amplified masks, a singing Chorus, stark **stichomythia**, and monumental offstage catastrophes rather than subtle eyebrow twitches. Two millennia later, Renaissance thrust stages pushed actors directly into a surrounding daylight crowd—making intimate **soliloquies** and conspiring **asides** feel like private whispers shared across arm's reach. When nineteenth-century gas and electric lighting finally darkened auditoriums behind a picture-frame proscenium arch, **naturalism** (pioneered by playwrights such as Henrik Ibsen in *A Doll's House* [Example text — not a set text]) invented the **fourth wall**, inviting audiences to peer silently into claustrophobic domestic parlours. Inevitably, twentieth-century innovators rebelled against that quiet voyeurism: **expressionists** bent walls and lighting to mirror fractured minds, **Bertolt Brecht** switched house lights back up to jolt spectators into political critique (*Verfremdungseffekt*), and **Harold Pinter** and **Samuel Beckett** stripped domestic rooms down to loaded pauses and existential stillness. Knowing this lineage lets you read any unseen script immediately as living architecture.",
   },

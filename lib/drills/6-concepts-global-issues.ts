@@ -715,7 +715,7 @@ const GI_LOCAL_LOCK_T1 = [
   "The 1984 miners' strike in Yorkshire, England",
   "Apartheid pass-book laws in 1960s Johannesburg",
   "Post-1945 railway rebuilding laws in Tokyo",
-  "The 1917 bread riots in St Petersburg, Russia",
+  "The 1917 bread riots in Petrograd, Russia",
   "1936 municipal theatre censorship decrees in Granada, Spain",
   "The 1929 Wall Street stock crash in New York",
 ] as const;
@@ -730,7 +730,7 @@ const GI_LOCAL_LOCK_T2 = [
 ] as const;
 
 const GI_LOCAL_LOCK_T3 = [
-  "How a widowed Norwegian bank clerk's wife forging a loan signature in winter 1879 destroys her marriage",
+  "How a Norwegian bank clerk's wife forging a loan signature in winter 1879 destroys her marriage",
   "How a 1930s Spanish matriarch locking five daughters inside an Andalusian farmhouse enforces mourning",
   "How a single municipal tax dispute in 1882 Oslo splits two brothers over public bathhouse pipes",
   "How one nineteenth-century Russian student pawning a silver watch in St Petersburg descends into guilt",

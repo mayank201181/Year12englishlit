@@ -393,7 +393,7 @@ In IB analysis, setting is never mere "background". Treat space as an active sem
             "The violent shift from seven-year temporal summary to a dilated three-second stretch shatters routine security, while pathetic fallacy (*bruised sky lean low as though eager*) turns the environment itself into a menacing spectator of catastrophe.",
           yourTurn: {
             question:
-              "What narratological term describes a sudden jump backward in discourse time to recount an earlier event?",
+              "What narratological term describes a sudden jump backward in story time to recount an earlier event?",
             answer: {
               type: "text",
               accept: ["analepsis", "flashback"],
@@ -794,7 +794,7 @@ French theorist Philippe Lejeune described the **autobiographical pact**: non-fi
       {
         title: "Free Indirect Discourse & Modernist Interiority",
         detail:
-          "Pioneered with comic precision in Jane Austen's *Emma* `[Example text — not a set text]` and pushed into fluid consciousness in Virginia Woolf's *Mrs Dalloway* `[Example text — not a set text]`, FID reshaped modern cinema's voiceover and close-up editing too.",
+          "Pioneered with comic precision in Jane Austen's *Emma* `[Example text — not a set text]` and pushed into fluid consciousness in Virginia Woolf's *Mrs Dalloway* `[Example text — not a set text]`, FID became a defining technique of the modern psychological novel.",
         emoji: "🎞️",
       },
       {

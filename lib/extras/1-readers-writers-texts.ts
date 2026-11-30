@@ -7,7 +7,7 @@ export const extras: TopicExtras = {
     "In 1967, French critic Roland Barthes published the famous essay *The Death of the Author* `[Example text — not a set text]`, arguing that a text's meaning is not sealed inside an author's private biography — instead, the birth of the active reader unlocks layered interpretations bounded by language itself.",
     "German theorist Wolfgang Iser developed his theory of **textual gaps** (*Leerstelle*) at the University of Konstanz in the 1970s, showing that if a novel explained every single motive explicitly, readers would quickly grow bored because their imagination would have no room to co-construct the world.",
     "Ernest Hemingway `[Example text — not a set text]` called deliberate omission the **Iceberg Theory**: if a writer knows the emotional weight beneath a scene and leaves seven-eighths of it underwater, an attentive reader feels the unseen mass through every clipped line of surface dialogue.",
-    "In classical Athenian drama — such as Sophocles's *Oedipus Rex* `[Example text — not a set text]` — audiences entered the amphitheatre already knowing the tragic myth by heart, turning virtually every hopeful speech on stage into razor-sharp **dramatic irony**.",
+    "In classical Athenian drama — such as Sophocles's *Oedipus Rex* `[Example text — not a set text]` — audiences entered the theatre already knowing the tragic myth by heart, turning virtually every hopeful speech on stage into razor-sharp **dramatic irony**.",
     "The IB Learner Portfolio descends directly from Renaissance and modern **commonplace books** — curated notebooks where working writers, philosophers, and critics logged arresting quotations, structural puzzles, and cross-text echoes across years of reading.",
   ],
   activities: [
@@ -48,7 +48,7 @@ export const extras: TopicExtras = {
       emoji: "🗺️",
       materials: [
         "A single blank sheet at the front of your IB Learner Portfolio",
-        "Your school's list of 9 (SL) or 13 (HL) studied works",
+        "Your school's list of at least 7 (SL) or 10 (HL) studied works",
       ],
       steps: [
         "Draw three vertical columns labelled **Individual Oral (2 works: 1 English + 1 Translated)**, **HL Essay [HL Only] (1 distinct work)**, and **Paper 2 Reserve (3–4 distinct works)**.",

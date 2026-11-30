@@ -69,13 +69,13 @@ const SVG_REDRAFT_FUNNEL = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0
 
 export const extras: TopicExtras = {
   hook:
-    "Fourteen hundred words is barely three double-spaced pages — shorter than a typical magazine feature — yet it carries **20% of your entire HL English A: Literature diploma grade**. Why do some essays feel breathless and cramped while others read like published criticism? Because top-band HL Essayists never try to say *everything* about a book: they carve out one razor-sharp question and follow its linguistic tremors from opening line to closing echo.",
+    "Fourteen hundred words is barely five double-spaced pages — shorter than a typical magazine feature — yet it carries **20% of your entire HL English A: Literature diploma grade**. Why do some essays feel breathless and cramped while others read like published criticism? Because top-band HL Essayists never try to say *everything* about a book: they carve out one razor-sharp question and follow its linguistic tremors from opening line to closing echo.",
   didYouKnow: [
     "In official IB examiner reports, **exceeding the 1,500-word ceiling** (often because students mistakenly thought primary quotations were excluded!) is one of the most preventable causes of losing Criterion C and A marks — examiners literally stop reading at word 1,500.",
     "You can score a spotless **20/20** on the HL Essay with **zero secondary critics** in your Works Cited page: the IB explicitly designates secondary criticism as optional so your own independent close reading stays centre stage.",
     "A single 60-word block quotation consumes **4% of your entire HL Essay word limit** — nearly half an introduction! Trimming block quotes into crisp 2–8 word embedded phrases routinely frees 150–250 words for genuine analysis.",
     "Two English translations of the exact same foreign-language poem can change verb tension, metre, and tonal irony completely — which is why MLA Works Cited insists on naming the **translator** alongside the original author.",
-    "Because HL students study a minimum of **13 literary works**, locking away 2 for the Individual Oral and 1 for the HL Essay still leaves **10 clean, non-overlapping works** in your Paper 2 reserve.",
+    "Because HL students study a minimum of **10 literary works** (from May 2026), locking away 2 for the Individual Oral and 1 for the HL Essay still leaves **7 clean, non-overlapping works** in your Paper 2 reserve.",
     "Many university English professors note that IB HL Essays in the 18–20/20 band already match first-year undergraduate seminar essays in structure, embedded quotation craft, and counter-reading sophistication.",
   ],
   activities: [

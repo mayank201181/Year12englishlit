@@ -124,7 +124,7 @@ const POETIC_STRUCTURE_CARDS: readonly ConceptCard[] = [
   },
   {
     term: "iambic",
-    accept: ["iambic", "iamb", "iambic foot"],
+    accept: ["iambic", "iamb", "iambic foot", "iambic pentameter", "iambic metre", "iambic meter"],
     tier1Clues: [
       "the rising two-syllable metrical foot patterned unstressed–stressed (`˘ /`), as in *'to-DAY'* or *'a-LONE'*",
       "the heartbeat-like rising metre (`˘ /`) forming the traditional baseline of English pentameter",
@@ -205,7 +205,7 @@ const POETIC_STRUCTURE_CARDS: readonly ConceptCard[] = [
     accept: ["villanelle", "a villanelle"],
     tier1Clues: [
       "a 19-line fixed poetic form of five `ABA` tercets and one `ABAA` quatrain built on two alternating refrains",
-      "the tightly woven nineteen-line form using only two rhyme sounds and repeating Lines 1 and 3 four times each",
+      "the tightly woven nineteen-line form using only two rhyme sounds and sounding Lines 1 and 3 four times each (three repeats apiece)",
       "a fixed lyrical form whose two refrains alternate across five tercets before uniting in the closing couplet",
     ],
     tier2Extracts: [
@@ -370,7 +370,7 @@ const IMAGERY_SOUND_CARDS: readonly ConceptCard[] = [
     tier3Contrasts: [
       "Unlike metonymy (which uses an external associated symbol like *'the Crown'*), which device uses a **physical component** to represent the whole?",
       "Why does referring to factory workers as *'tired hands'* dehumanise them? Name this exact part-for-whole figurative mechanism.",
-      "In *'Grey boots marched steadily past the shutters'*, using a physical part of the marching figures to stand for whole soldiers is what device?",
+      "In *'Blistered feet marched steadily past the shutters'*, using a physical part of the marching figures to stand for whole soldiers is what device?",
     ],
     explanation: "**Synecdoche** uses a physical part for the whole (or whole for part), frequently dramatising fragmentation or anonymisation.",
     hint: "Part-for-whole substitution (Greek root, spelt *syn-ec-do-che*).",
@@ -538,7 +538,7 @@ const IMAGERY_SOUND_CARDS: readonly ConceptCard[] = [
     ],
     tier3Contrasts: [
       "Unlike alliteration (limited to word-initial sounds) or assonance (vowels), which device repeats consonants inside or at the ends of words?",
-      "In *'wind bent the rusted tent'*, shared final `/nt/` consonants unify the clause despite shifting vowels—name this technique.",
+      "In *'the blunt flint went faint'*, shared final `/nt/` consonants unify the clause despite shifting vowels—name this technique.",
       "What broader acoustic term names consonant repetition across internal and closing syllables of nearby words?",
     ],
     explanation: "**Consonance** repeats consonant sounds across internal or final positions of nearby words, creating taut acoustic cohesion.",
@@ -558,7 +558,7 @@ const IMAGERY_SOUND_CARDS: readonly ConceptCard[] = [
     ],
     tier2Extracts: [
       "End-word pairing across a war quatrain: *mud / wood* and *blade / blood*.",
-      "A closing couplet pairing *pine / time* so artistic confidence retains a fragile edge of dissonance.",
+      "A closing couplet pairing *pine / pain* so artistic confidence retains a fragile edge of dissonance.",
       "Elegiac stanza endings *grief / grave* and *hall / hill*, denying soothing harmonic resolution.",
       "Satirical lines closing on *grace / grass* and *crown / crane* to undercut false certainty.",
     ],
@@ -630,9 +630,9 @@ const DRAMATIC_STAGING_CARDS: readonly ConceptCard[] = [
     ],
     tier2Extracts: [
       "*[All actors treat the downstage edge as a solid window overlooking a street, never acknowledging the audience.]*",
-      "*[MARA halts mid-sentence, turns straight to Row 2, and asks: 'Would any of you have signed that lease?']*",
+      "*[MARA dresses at an invisible mirror on the downstage edge, gazing straight out over the stalls without ever seeing them.]*",
       "*[The domestic kitchen displays three realistic walls while spectators peer silently through the open front frame.]*",
-      "*[Stepping onto the apron, the chorus leader points at the audience and flips a printed placard.]*",
+      "*[The family eats supper facing an unseen hearth at the stage front; no actor ever looks beyond it into the auditorium.]*",
     ],
     tier3Contrasts: [
       "What invisible architectural boundary does naturalistic drama carefully preserve and Brechtian Epic Theatre deliberately shatter?",
@@ -771,9 +771,9 @@ const DRAMATIC_STAGING_CARDS: readonly ConceptCard[] = [
       "the architectural script cues IB drama essays analyse alongside spoken dialogue (never miscalled 'the narrator')",
     ],
     tier2Extracts: [
-      "*[Harsh winter daylight falls through one high window onto the cracked clock; downstage corners lie in slate shadow.]*",
+      "The playwright's bracketed, unspoken lines in a printed script, e.g. *[Morning. A bare kitchen. LENA enters upstage-right with a suitcase and sits.]*",
       "*[Pause. He aligns the silver pen parallel to the blotter without raising his eyes.]*",
-      "*[Distant pile-drivers hammer rhythmically offstage as the mayor smiles and pours water.]*",
+      "The italicised instructions printed between speeches, e.g. *[The MAYOR crosses to the sideboard, pours water, and turns to face the delegation.]*",
       "*[Exits upstage-left. The door does not slam; it clicks shut cleanly.]*",
     ],
     tier3Contrasts: [
@@ -1114,7 +1114,7 @@ const RHYME_POOLS: readonly (readonly [string, string])[] = [
   ["rain", "pane"], ["grey", "sway"], ["door", "shore"], ["flame", "name"],
   ["tide", "wide"], ["frost", "lost"], ["mist", "list"], ["clock", "dock"],
   ["sand", "hand"], ["song", "long"], ["snow", "glow"], ["ash", "flash"],
-  ["dark", "spark"], ["glass", "pass"], ["bell", "shell"], ["wind", "blind"],
+  ["dark", "spark"], ["glass", "pass"], ["bell", "shell"], ["mind", "blind"],
 ];
 
 const METRE_NAMES: readonly { foot: string; pattern: string; syl: number; example: string }[] = [

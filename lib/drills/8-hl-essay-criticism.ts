@@ -225,8 +225,8 @@ const CONCEPT_BANK: readonly ConceptPrompt[] = [
   {
     concept: "Creativity",
     accept: ["creativity"],
-    inquiry: "How do recurring motifs of painting and framing critique the aestheticisation of human suffering?",
-    why: "Questioning the ethics of artistic representation and invention centres on Creativity.",
+    inquiry: "How do recurring motifs of painting and framing celebrate the artist's power to remake experience through imagination?",
+    why: "Foregrounding art-making and imaginative invention within the work centres on Creativity.",
   },
 ];
 
@@ -280,8 +280,8 @@ const TIER3_INQUIRY_CASES: readonly Tier3InquiryCase[] = [
   { flaw: "overlap", accept: ["overlap", "non-overlap", "reuse"], scenario: "An HL student crafts a sharp inquiry on a translated tragedy they already used in their Individual Oral, promising to pick a brand-new Concept.", why: "Breaches the strict IB non-overlap rule: no work used in the IO or Paper 2 may be reused in the HL Essay even under a new Concept." },
   { flaw: "overlap", accept: ["overlap", "non-overlap", "reuse"], scenario: "An HL candidate writes an eloquent 1,400w HL Essay on an English novel and later compares that exact novel with a play in Paper 2.", why: "Breaches the absolute IB non-overlap rule prohibiting reuse of an HL Essay work inside Paper 2." },
   { flaw: "overlap", accept: ["overlap", "non-overlap", "reuse"], scenario: "A candidate analyses 3 poems from a studied collection in their HL Essay and uses 2 other poems from the SAME collection in their Individual Oral.", why: "The entire collection counts as ONE studied work — splitting poems from the same collection across IO and HL Essay violates non-overlap." },
-  { flaw: "overlap", accept: ["overlap", "non-overlap", "reuse"], scenario: "A student compares TWO separate studied novels in their 1,450-word HL Essay to strengthen intertextual breadth.", why: "Violates the single-work rule: the HL Essay must analyse ONE distinct studied work, not a two-work Paper 2 comparison." },
-  { flaw: "over-scoped", accept: ["over-scoped", "overscoped", "too broad", "over-broad", "overbroad"], scenario: "A candidate proposes analysing 14 separate poems from a translated poetry volume within 1,400 words to prove whole-book knowledge.", why: "Over-scoped! ~1,100 body words ÷ 14 poems leaves ~78 words per poem — choose 2–4 cohesive poems instead." },
+  { flaw: "overlap", accept: ["overlap", "non-overlap", "reuse"], scenario: "An HL student writes the HL Essay on a studied memoir, then chooses a 40-line extract from that same memoir as the English-language work for the Individual Oral.", why: "Breaches the IB non-overlap rule: a work used for the HL Essay cannot also be used for the Individual Oral (or Paper 2)." },
+  { flaw: "over-scoped", accept: ["over-scoped", "overscoped", "too broad", "over-broad", "overbroad"], scenario: "A candidate proposes analysing 14 separate poems from a translated poetry volume within 1,400 words to prove whole-book knowledge.", why: "Over-scoped! ~1,100 body words ÷ 14 poems leaves ~79 words per poem — choose 2–4 cohesive poems instead." },
   { flaw: "over-scoped", accept: ["over-scoped", "overscoped", "too broad", "over-broad", "overbroad"], scenario: "A student plans to cover all 11 essays in a literary non-fiction anthology evenly across a 1,380-word HL Essay.", why: "Over-scoped! Skimming 11 essays yields superficial paraphrase; narrow to 2–3 cohesive essays." },
   { flaw: "over-scoped", accept: ["over-scoped", "overscoped", "too broad", "over-broad", "overbroad"], scenario: "A working inquiry asks: 'How do imagery, sound, rhythm, structure, tone, and symbolism construct Identity, Culture, and Power across the collection?'", why: "Over-scoped! Stacking six devices and three concepts guarantees shallow technique-spotting across 1,400 words." },
   { flaw: "over-scoped", accept: ["over-scoped", "overscoped", "too broad", "over-broad", "overbroad"], scenario: "A candidate attempts to trace all 12 short stories in a single-author cycle one paragraph at a time inside 1,420 words.", why: "Over-scoped! Twelve mini-paragraphs prevent micro close-reading; focus deeply on a cohesive 3-story arc." },
@@ -943,7 +943,7 @@ const CITATION_CASES: readonly CitationIntegrityCase[] = [
   {
     label: "citation error",
     accept: ["citation error", "citation", "mla error", "formatting error"],
-    snippet: "The narrator reflects on \"leaden circles dissolving in the air.\" (Woolf, p. 4).",
+    snippet: "The narrator notes that the \"leaden circles dissolved in the air.\" (Woolf, p. 4).",
     why: "MLA omits commas and `p.` inside parenthetical citations and places the single full stop *after* the parenthesis: `(Woolf 4).`",
   },
   {
@@ -1338,7 +1338,7 @@ export const drills: Drill[] = [
         return {
           prompt: `${lead} ${ctx}, is **${item.item}** officially **included** or **excluded** from the IB counted word total? (Reply: **included** or **excluded**.)`,
           answer: { type: "text", accept: [item.status], display: item.status },
-          hint: "Remember the clean rule: ONLY essay title, parenthetical citations, and Works Cited are excluded — all prose and embedded quotes count!",
+          hint: "Remember the clean rule: ONLY the essay title, citations (parenthetical or purely referencing footnotes), and Works Cited are excluded — all prose and embedded quotes count!",
           solution: [
             `Official status: **${item.status}**.`,
             item.why,

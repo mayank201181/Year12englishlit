@@ -421,7 +421,7 @@ Different readers bring different **interpretive lenses** — psychological, fem
       },
       body: `Although the **IB Learner Portfolio** is not formally graded by the IBO, it is a **mandatory course requirement** across all two years of DP1–DP2 — and in practice it is the single strongest predictor of top marks across your **Individual Oral (IA)**, **HL Essay [HL]**, and **Paper 2**.
 
-### The Official IB Work Counts & Non-Overlap Work Rule (FA 2021)
+### The Official IB Work Counts & Non-Overlap Work Rule (work counts from May 2026)
 Understanding the exact syllabus architecture protects you from last-minute assessment disasters:
 
 | Course Level | Minimum Studied Works | Works in Translation (Min) | Works Originally in English (Min) | Assessment Allocation (STRICT NON-OVERLAP) |
@@ -590,7 +590,7 @@ Whenever you finish reading a work (novel, play, poetry collection, or literary 
         back: "No literary work used in your **Individual Oral** (2 works) or **HL Essay [HL]** (1 work) may be reused in **Paper 2** — nor may your HL Essay repeat an IO work.",
       },
       {
-        front: "How many minimum studied works are required at SL vs HL (FA 2021)?",
+        front: "How many minimum studied works are required at SL vs HL (from May 2026)?",
         back: "**SL:** minimum **7 works** (≥5 PRL: ≥2 translated, ≥3 original English). **HL:** minimum **10 works** (≥7 PRL: ≥3 translated, ≥4 original English).",
       },
       {
@@ -773,9 +773,9 @@ Whenever you finish reading a work (novel, play, poetry collection, or literary 
         note: "Both implied and resisting readings must stay bounded by concrete textual evidence.",
       },
       {
-        name: "Minimum Studied Works (FA 2021)",
+        name: "Minimum Studied Works (from May 2026)",
         formula: "SL: ≥ 7 works (≥ 5 PRL: ≥ 2 translated, ≥ 3 English) · HL: ≥ 10 works (≥ 7 PRL: ≥ 3 translated, ≥ 4 English)",
-        note: "Remaining 2 (SL) or 4 (HL) works are free-choice additions set by your school syllabus.",
+        note: "Remaining 2 (SL) or 3 (HL) works are free-choice additions set by your school syllabus.",
       },
       {
         name: "Individual Oral Extract & Outline Limits",

@@ -132,7 +132,7 @@ const focalizationMode: Drill = {
 
     if (pick === "zero") {
       const variants = [
-        `In the dry autumn of 1962, nobody in the ${place} suspected how swiftly the guild would collapse. ${a.name} gripped the ${obj} believing ${a.subj} stood safe, while across town the solicitor was already drafting the eviction writ that neither sister would see until spring.`,
+        `In the dry autumn of 1962, nobody in the ${place} suspected how swiftly the guild would collapse. ${a.name} gripped the ${obj} believing ${a.subj} stood safe, while across town the solicitor was already drafting the eviction writ that nobody in the guild would see until spring.`,
         `From the harbour ridge to the ${place}, every clerk cherished a private illusion that winter. ${a.name} assumed the ${obj} guaranteed promotion, unaware that three floors above, the directors had already voted to close the branch in April.`,
       ];
       return {
@@ -347,7 +347,7 @@ const temporalStructure: Drill = {
           `Read this sentence: *"Across ${span} of quiet rationing, ${a.name} crossed the ${place} every dusk carrying the ${obj}, speaking scarcely ten words a month."*`,
         ];
         return {
-          prompt: `${rng.pick(prompts)}\n\nIn Genette's four pacing modes (ellipsis, summary, scene, stretch/pause), which mode compresses years of routine into one brief sentence?`,
+          prompt: `${rng.pick(prompts)}\n\nOn the narrative-speed scale (ellipsis, summary, scene, stretch/pause), which mode compresses years of routine into one brief sentence?`,
           answer: { type: "text", accept: ["summary", "narrative summary"], display: "summary" },
           traps: [
             { spec: { type: "text", accept: ["ellipsis"] }, feedback: "Ellipsis omits the years completely without narrating them; compressing recurring events into brief lines is summary." },
@@ -363,7 +363,7 @@ const temporalStructure: Drill = {
           `A single heartbeat before the door of the ${place} swings shut takes half a page of suspended sensory inventory as ${a.name} counts cracks in the paint and hears rain bead on the window.`,
         ];
         return {
-          prompt: `${rng.pick(prompts)}\n\nIn Genette's four pacing modes, name the mode where discourse time expands far beyond story clock time.`,
+          prompt: `${rng.pick(prompts)}\n\nOn the narrative-speed scale (Genette's ellipsis, summary, scene and pause, plus Chatman's stretch), name the mode where discourse time expands far beyond story clock time.`,
           answer: { type: "text", accept: ["stretch", "pause", "descriptive pause", "dilation", "stretch / pause"], display: "stretch" },
           traps: [
             { spec: { type: "text", accept: ["summary"] }, feedback: "Summary shrinks long story time into short text; expanding seconds across many lines is stretch (or pause)." },
@@ -397,7 +397,7 @@ const temporalStructure: Drill = {
         return {
           prompt: `${rng.pick(prompts)}\n\nWhat literary term designates a character structured in deliberate contrast to illuminate another figure's defining traits?`,
           answer: { type: "text", accept: ["foil", "foil character", "character foil"], display: "foil" },
-          hint: "A four-letter craft term (originally from jewellers setting dark metal behind a gem to make it stand out).",
+          hint: "A four-letter craft term (originally from jewellers setting a thin leaf of metal behind a gem to make it shine).",
           solution: ["A character constructed in deliberate contrast to throw another character's values or flaws into sharper relief is a **foil**."],
         };
       }

@@ -126,7 +126,7 @@ export const paper: ExamPaper = {
         "Ignoring the translation process completely and treating every English pun as though the original author had written it verbatim.",
         "Recognising translation as an interpretive act that mediates register, rhythm, and cultural idioms while analysing the translated text closely.",
         "Dismissing stylistic analysis of diction and imagery because translated literature can only be assessed through plot and historical summary.",
-        "Rewriting the translator’s sentences into informal slang so that all culturally specific honourifics disappear from the discussion.",
+        "Rewriting the translator’s sentences into informal slang so that all culturally specific honorifics disappear from the discussion.",
       ],
       answerIndex: 1,
       hints: [
@@ -134,7 +134,7 @@ export const paper: ExamPaper = {
         "Think about what a translator negotiates: social register, cadence, idioms, and cultural resonance.",
       ],
       explanation:
-        "Treating translation as an interpretive mediation allows candidates to perform rigorous close reading of the English version while staying alert to culturally embedded honourifics, idioms, rhythm, and footnotes rather than pretending English is a transparent mirror.",
+        "Treating translation as an interpretive mediation allows candidates to perform rigorous close reading of the English version while staying alert to culturally embedded honorifics, idioms, rhythm, and footnotes rather than pretending English is a transparent mirror.",
       strategy: "Close-read the English text with cultural sensitivity to translation choices",
     },
     {
@@ -230,7 +230,7 @@ export const paper: ExamPaper = {
       ],
       answerIndex: 3,
       hints: [
-        "Consider Criterion A (sustained comparison) and Criterion C (cohesive organisation) on Paper 2.",
+        "Consider Criterion B2 (comparative analysis) and Criterion C (cohesive organisation) on Paper 2.",
         "What happens when Work A is discussed alone for two pages before Work B even appears?",
       ],
       explanation:
@@ -274,7 +274,7 @@ export const paper: ExamPaper = {
         "Read this original couplet:\n\n> *Salt-stiffened sails snap sharply on the spar;*\n> *the harbour hisses softly round the pier.*\n\nWhich analysis of **acoustic texture** avoids empty technique-spotting and demonstrates Band 5 Criterion B craft?",
       options: [
         "The poet puts lots of S and P sounds into both lines so that the poem flows nicely and sounds memorable when read aloud.",
-        "Harsh plosives in the first line enact violent maritime strain, contrasting with hushed sibilance in the second that evokes eerie, insidious calm.",
+        "Plosive stops (t, p) cutting across the first line’s sibilance enact violent maritime strain, contrasting with hushed sibilance in the second that evokes eerie, insidious calm.",
         "Alliteration proves the speaker enjoys sailing because repeated consonants always create a cheerful and rhythmic atmosphere in lyric verse.",
         "The couplet uses sibilance strictly to imitate a snake, showing that the harbour represents biblical temptation rather than coastal weather.",
       ],
@@ -559,7 +559,7 @@ export const paper: ExamPaper = {
         "Both Criterion A and Criterion B require insightful argument rather than mechanical listing.",
       ],
       explanation:
-        "Criterion A rewards perceptive understanding and persuasive interpretation of subtle implications (and, on Paper 2, comparison across works); Criterion B specifically evaluates *how* textual, stylistic, and structural choices construct meaning and effect.",
+        "Criterion A rewards perceptive understanding and persuasive interpretation of subtle implications; Criterion B specifically evaluates *how* textual, stylistic, and structural choices construct meaning and effect (on Paper 2 from May 2026 it is split into B1, analysis and evaluation, and B2, comparative analysis).",
       strategy: "Crit A = perceptive interpretation · Crit B = authorial craft → effect",
     },
     {

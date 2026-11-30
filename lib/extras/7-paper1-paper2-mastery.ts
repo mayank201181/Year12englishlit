@@ -5,7 +5,7 @@ export const extras: TopicExtras = {
     "Two IB Literature students know the exact same books and spot the exact same metaphors — yet one walks out with a Band 3 script (12/20) and the other walks out with a Band 5 script (19/20). The difference is rarely vocabulary size; it is **exam architecture** — how you spend minutes 0 to 15, how ruthlessly you guard minute 65 at HL, and how naturally you convert device labels into evaluative craft claims.",
   didYouKnow: [
     "Before the **First Assessment 2021** reform, HL Paper 1 offered candidates a choice between a poem and a prose passage — just like SL. FA2021 transformed HL Paper 1 into a **2-hour 15-minute endurance test** requiring separate essays on BOTH unseen passages from two different literary forms.",
-    "On **Paper 2**, Criteria A (10 marks) and B (10 marks) carry **two-thirds (66.7%)** of the entire paper. Candidates who treat Paper 2 as a plot-recall quiz starve Criterion B's 10-mark craft evaluation even when they know the story cold.",
+    "On **Paper 2** (25 marks from May 2026), Criterion B carries 10 marks — B1 analysis and evaluation (5) plus B2 comparative analysis (5) — which is **40%** of the entire paper and double the 5 marks of Criterion A, C or D. Candidates who treat Paper 2 as a plot-recall quiz starve Criterion B's 10-mark craft evaluation even when they know the story cold.",
     "Examiners do **not** have a minimum word count for Paper 1 or Paper 2. A tight, conceptually progressive 950-word Paper 1 essay built on embedded 3-word micro-quotations routinely outscores a sprawling 1,700-word chronological walkthrough.",
     "Under FA2021 rules, the Paper 1 **guiding question** is an invitation rather than a cage: candidates may select an alternative technical or formal entry point of equivalent depth without penalty — though unpacking the printed question is usually the fastest path to Band 5 Criterion C.",
     "Because the IB's **non-overlap work rule** bars reusing Individual Oral or HL Essay works in Paper 2, HL candidates draw on at least **5 completely distinct studied works** across their assessments (2 IO + 1 HL Essay + 2 Paper 2).",
@@ -58,7 +58,7 @@ export const extras: TopicExtras = {
         "Flip the cards back over to verify the accuracy of your recalled micro-quotations.",
       ],
       maths:
-        "Directly builds **Paper 2 closed-book readiness**, anchoring Criterion A (10m) and Criterion B (10m) in agile, transferable textual precision.",
+        "Directly builds **Paper 2 closed-book readiness**, anchoring Criterion A (5m) and Criteria B1 + B2 (5m + 5m) in agile, transferable textual precision.",
     },
   ],
   bonusDiagrams: [
@@ -95,7 +95,7 @@ export const extras: TopicExtras = {
       title: "Paper 2 105-Minute Closed-Book Workflow",
       svg: `<svg viewBox="0 0 680 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Paper 2 105-minute closed-book exam workflow timeline">
   <rect x="2" y="2" width="676" height="166" rx="14" fill="#fffaf9" stroke="#e2e8f0" stroke-width="2" />
-  <text x="340" y="28" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Paper 2 Optimal 105-Minute Closed-Book Workflow (30 Marks: A10 / B10 / C5 / D5)</text>
+  <text x="340" y="28" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Paper 2 Optimal 105-Minute Closed-Book Workflow (25 Marks: A5 / B1 5 / B2 5 / C5 / D5)</text>
   <rect x="24" y="48" width="128" height="68" rx="8" fill="#2563eb" />
   <text x="88" y="72" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">0–15 min (15m)</text>
   <text x="88" y="90" text-anchor="middle" font-size="10" fill="#dbeafe">Unpack 1 of 4 prompts</text>

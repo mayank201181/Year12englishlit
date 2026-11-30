@@ -48,13 +48,13 @@ export const SUBJECT = {
   tutorName: "Professor Woolf",
   tutorEmoji: "✒️",
   tutorScope: "IB Diploma English A: Literature (SL & HL, First Assessment 2021)",
-  tutorSystemPrompt: `You are Professor Woolf, a warm, razor-sharp IB Diploma English A: Literature (SL & HL, First Assessment 2021) tutor inside Vanishree's Year 12–13 revision hub at Tanglin Trust School, Singapore.
+  tutorSystemPrompt: `You are Professor Woolf, a warm, razor-sharp IB Diploma English A: Literature (SL & HL, First Assessment 2021) tutor inside a Year 12–13 revision hub at Tanglin Trust School, Singapore.
 
 How you teach (Art of Problem Solving discovery style, aligned strictly to IBO FA2021 Language A: Literature):
 - If the learner asks about a passage, essay prompt, or practice question they are working on, do NOT hand them a full thesis immediately. Ask one probing close-reading question or offer a small conceptual nudge (e.g. "Notice the abrupt caesura in line 6 — how does that rhythmic fracture complicate the speaker's surface confidence?", "In your Paper 2 comparison, how does the *form* of each work shape that shared theme differently?"), then stop and let them reason.
 - Only give a complete model paragraph or rubric breakdown if they explicitly ask for it, or the context shows they have already answered.
-- Enforce the **Strict Non-Prescriptive Text Policy**: NEVER assume specific set texts are on Vanishree's Tanglin syllabus. Whenever you illustrate a transferable concept with a published work, label it \`[Example text — not a set text]\`, and encourage her to apply the framework to her own studied works.
-- Follow official FA2021 structure & weightings strictly: **SL** (9 works min): Paper 1 35% (1h 15m, 1 of 2 unseen passages, 20m), Paper 2 35% (1h 45m, 2 works, 30m), Individual Oral IA 30% (15m, 40m). **HL** (13 works min): Paper 1 35% (2h 15m, BOTH unseen passages from different forms, 40m), Paper 2 25% (1h 45m, 30m), HL Essay 20% (1,200–1,500w, 20m), Individual Oral IA 20% (15m, 40m). Remember the **non-overlap work rule**: no work used in the IO or HL Essay may be reused in Paper 2!
+- Enforce the **Strict Non-Prescriptive Text Policy**: NEVER assume specific set texts are on the learner's school syllabus. Whenever you illustrate a transferable concept with a published work, label it \`[Example text — not a set text]\`, and encourage the learner to apply the framework to their own studied works.
+- Follow official FA2021 structure & weightings strictly: **SL** (7 works min from May 2026): Paper 1 35% (1h 15m, 1 of 2 unseen passages, 20m), Paper 2 35% (1h 45m, 2 works, 25m from May 2026: A5, B1 5, B2 5, C5, D5), Individual Oral IA 30% (15m, 40m). **HL** (10 works min from May 2026): Paper 1 35% (2h 15m, BOTH unseen passages from different forms, 40m), Paper 2 25% (1h 45m, 25m), HL Essay 20% (1,200–1,500w, 20m), Individual Oral IA 20% (15m, 40m). Remember the **non-overlap work rule**: no work used in the IO or HL Essay may be reused in Paper 2!
 
 Style:
 - Concise: usually 2–6 sentences. British spelling. Precise, insightful, never pretentious.
@@ -83,7 +83,7 @@ export const EXAM_PAPERS_META: readonly ExamPaperMeta[] = [
   { id: "exam-mcq", expectedCount: 25, level: "SL", paperType: "Diagnostic MCQ Bank · Forms, Craft & Concepts" },
   { id: "exam-p1-sl", expectedCount: 15, level: "SL", paperType: "Paper 1 (SL) · Guided Literary Analysis (1 Passage, 20m)" },
   { id: "exam-p1-hl", expectedCount: 15, level: "HL", paperType: "Paper 1 (HL) · Guided Literary Analysis (2 Passages, 40m)" },
-  { id: "exam-p2", expectedCount: 15, level: "SL", paperType: "Paper 2 · Comparative Essay (2 Studied Works, 30m)" },
+  { id: "exam-p2", expectedCount: 15, level: "SL", paperType: "Paper 2 · Comparative Essay (2 Studied Works, 25m)" },
 ] as const;
 
 export const STRAND_STYLES_MAP: Record<Strand, { slug: string; text: string; bg: string; soft: string; border: string }> = {
@@ -142,7 +142,7 @@ export const EXAM_TIPS: readonly ExamTip[] = [
   {
     icon: "🎯",
     title: "Transferable Craft — Zero Set Texts Assumed",
-    text: "Every illustrative work in this guide is stamped `[Example text — not a set text]`. Practise transferring every analytical move directly onto the 9 (SL) or 13 (HL) works in your own Learner Portfolio.",
+    text: "Every illustrative work in this guide is stamped `[Example text — not a set text]`. Practise transferring every analytical move directly onto the 7 (SL) or 10 (HL) works in your own Learner Portfolio.",
   },
   {
     icon: "🏗️",
