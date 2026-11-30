@@ -323,10 +323,10 @@ For **HL students**, anchoring your 1,200–1,500 word **HL Essay [HL]** to one 
 1. **Culture, identity and community** — Explores how belonging, exclusion, migration, diaspora, family structures, gender roles, class, race, ethnicity, sexuality, and linguistic heritage shape human experience. *(e.g., how linguistic assimilation inside immigrant households fractures intergenerational intimacy.)*
 2. **Beliefs, values and education** — Explores how religious faith, moral codes, ethical dilemmas, secular ideologies, inherited traditions, and formal or informal schooling shape conscience, conformity, and rebellion. *(e.g., how rigid moral honour codes compel individuals to conceal personal vulnerability in close-knit communities.)*
 3. **Politics, power and justice** — Explores rights, responsibility, law, state authority, institutional corruption, colonialism, war, censorship, propaganda, social hierarchy, and resistance to injustice. *(e.g., how bureaucratic euphemism normalises state violence in citizens' everyday speech.)*
-4. **Art, creativity and imagination** — Explores aesthetic inspiration, beauty, artistic censorship, the ethics of storytelling, the commodification of art, and imagination as survival or critique. *(e.g., how marginalised artists use subversive storytelling to preserve suppressed collective memory.)*
+4. **Art, creativity and the imagination** — Explores aesthetic inspiration, beauty, artistic censorship, the ethics of storytelling, the commodification of art, and imagination as survival or critique. *(e.g., how marginalised artists use subversive storytelling to preserve suppressed collective memory.)*
 5. **Science, technology and the environment** — Explores the relationship between humans and nature, ecological degradation, climate anxiety, medical or scientific ethics, industrialisation, digital surveillance, and technological alienation. *(e.g., how industrial exploitation of natural landscapes parallels the psychological alienation of displaced rural communities.)*
 
-Crucially, **you do not get extra marks for naming a Field of Inquiry**, nor are you penalised if your Global Issue bridges two fields (for example, state censorship of poets bridges *Politics, power and justice* and *Art, creativity and imagination*). What matters is using the 5 Fields as a **launchpad** to spot a genuine human concern shared across two distinct literary works — and then narrowing ruthlessly until you have a sharp, arguable Global Issue.`,
+Crucially, **you do not get extra marks for naming a Field of Inquiry**, nor are you penalised if your Global Issue bridges two fields (for example, state censorship of poets bridges *Politics, power and justice* and *Art, creativity and the imagination*). What matters is using the 5 Fields as a **launchpad** to spot a genuine human concern shared across two distinct literary works — and then narrowing ruthlessly until you have a sharp, arguable Global Issue.`,
       diagram: SVG_FIVE_FIELDS,
       diagramCaption:
         "Use the 5 IB Fields of Inquiry as brainstorming compass points to locate a shared human tension, then narrow sharply before designing your Individual Oral.",
@@ -360,15 +360,15 @@ Crucially, **you do not get extra marks for naming a Field of Inquiry**, nor are
             "Two works — an original English memoir about a banned journalist and a translated poetry collection written in exile — both explore how writing poetry or testimony keeps banned cultural memories alive. Which Field of Inquiry best captures the *function of creative expression* here?",
           steps: [
             "Check what the texts actually foreground: not merely political oppression (Field 3), but specifically *how artistic creation and storytelling* act as resistance and survival.",
-            "Match that focus to **Field 4: Art, creativity and imagination**.",
+            "Match that focus to **Field 4: Art, creativity and the imagination**.",
             "Note how anchoring in Field 4 automatically primes Criterion B analysis because you will examine self-reflexive literary choices (metaphor, form, testimony, poetic rhythm).",
           ],
           answer:
-            "**Field 4: Art, creativity and imagination** — focused on *how creative storytelling preserves silenced collective memory under conditions of exile or censorship.*",
+            "**Field 4: Art, creativity and the imagination** — focused on *how creative storytelling preserves silenced collective memory under conditions of exile or censorship.*",
         },
       ],
       keyPoints: [
-        "The 5 IB Fields of Inquiry are: **(1) Culture, identity & community; (2) Beliefs, values & education; (3) Politics, power & justice; (4) Art, creativity & imagination; (5) Science, technology & the environment**.",
+        "The 5 IB Fields of Inquiry are: **(1) Culture, identity & community; (2) Beliefs, values & education; (3) Politics, power & justice; (4) Art, creativity & the imagination; (5) Science, technology & the environment**.",
         "A Field of Inquiry is a **starting category**, NEVER a valid Individual Oral Global Issue on its own.",
         "Fields frequently **overlap** — hybrid issues (e.g., environmental injustice bridging Fields 3 and 5) often produce the richest literary discussions.",
         "Always check that your chosen field genuinely fits **both** works organically rather than forcing a tenuous link onto the second work.",
@@ -585,7 +585,7 @@ Unlike Paper 2, the Individual Oral rubric does **not** require forced sentence-
       },
       {
         front: "List all 5 official IB Fields of Inquiry.",
-        back: "1. Culture, identity & community · 2. Beliefs, values & education · 3. Politics, power & justice · 4. Art, creativity & imagination · 5. Science, technology & the environment.",
+        back: "1. Culture, identity & community · 2. Beliefs, values & education · 3. Politics, power & justice · 4. Art, creativity & the imagination · 5. Science, technology & the environment.",
         level: "SL",
       },
       {
@@ -651,7 +651,7 @@ Unlike Paper 2, the Individual Oral rubric does **not** require forced sentence-
     ],
     mustKnow: [
       "The **7 Central Concepts** are **Identity, Culture, Creativity, Communication, Perspective, Transformation, and Representation** — always use them as dynamic *how* questions, never passive labels.",
-      "The **5 Fields of Inquiry** are **(1) Culture, identity & community; (2) Beliefs, values & education; (3) Politics, power & justice; (4) Art, creativity & imagination; (5) Science, technology & the environment**.",
+      "The **5 Fields of Inquiry** are **(1) Culture, identity & community; (2) Beliefs, values & education; (3) Politics, power & justice; (4) Art, creativity & the imagination; (5) Science, technology & the environment**.",
       "Every IO Global Issue MUST pass all 3 IBO gates: **wide-scale significance**, **transnational** reach, and **impact felt in everyday local contexts**.",
       "The Individual Oral pairs **1 work originally written in English** + **1 work in translation**, using two clean unmarked extracts of **≤ 40 lines each** and a **≤ 10-bullet-point** outline.",
       "IO timing is strictly **10 minutes uninterrupted talk + 5 minutes teacher Q&A** (15 minutes total), scored out of **40 marks** (**A10, B10, C10, D10**).",
@@ -720,7 +720,7 @@ Unlike Paper 2, the Individual Oral rubric does **not** require forced sentence-
         topic: "The 5 IB Fields of Inquiry",
         device: "C-B-P-A-S (Culture, Beliefs, Politics, Art, Science)",
         explanation:
-          "**C**ulture, identity & community · **B**eliefs, values & education · **P**olitics, power & justice · **A**rt, creativity & imagination · **S**cience, technology & the environment.",
+          "**C**ulture, identity & community · **B**eliefs, values & education · **P**olitics, power & justice · **A**rt, creativity & the imagination · **S**cience, technology & the environment.",
         level: "SL",
       },
       {

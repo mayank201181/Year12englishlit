@@ -190,11 +190,11 @@ export const mcqPapers: Paper[] = [
           "Identity, nation & citizenship; Religion, conscience & ethics; War, conflict & revolution; Literature, drama & cinema; Climate, energy & progress",
           "Readers, writers & texts; Time, history & space; Intertextuality, genre & allusion; Global politics & law; Artistic craft & poetic innovation",
           "Community, migration & family; Faith, philosophy & ritual; Law, governance & rebellion; Drama, poetry & prose; Nature, ecology & modern industry",
-          "Culture, identity & community; Beliefs, values & education; Politics, power & justice; Art, creativity & imagination; Science, technology & the environment",
+          "Culture, identity & community; Beliefs, values & education; Politics, power & justice; Art, creativity & the imagination; Science, technology & the environment",
         ],
         answerIndex: 3,
         explanation:
-          "The five official IB Fields of Inquiry are: (1) Culture, identity and community; (2) Beliefs, values and education; (3) Politics, power and justice; (4) Art, creativity and imagination; (5) Science, technology and the environment.",
+          "The five official IB Fields of Inquiry are: (1) Culture, identity and community; (2) Beliefs, values and education; (3) Politics, power and justice; (4) Art, creativity and the imagination; (5) Science, technology and the environment.",
         hints: [
           "Use the C-B-P-A-S acronym: Culture, Beliefs, Politics, Art, Science.",
           "Be careful not to mix up the three Areas of Exploration with the five Fields of Inquiry.",
@@ -234,7 +234,7 @@ export const mcqPapers: Paper[] = [
           "A candidate examines how boarding-school discipline and inherited religious guilt compel adolescents to suppress honest emotional expression. Which IB Field of Inquiry is the PRIMARY starting anchor?",
         options: [
           "Science, technology and the environment, because boarding schools occupy isolated rural buildings",
-          "Art, creativity and imagination, because adolescents occasionally write private journal entries",
+          "Art, creativity and the imagination, because adolescents occasionally write private journal entries",
           "Beliefs, values and education, because formal schooling and moral codes directly shape conscience",
           "Politics, power and justice, because national parliaments draft legislation about school terms",
         ],
@@ -257,13 +257,13 @@ export const mcqPapers: Paper[] = [
           "Two works explore how displaced poets smuggle handwritten verses out of prison to preserve banned folk memory. Which Field of Inquiry captures the *distinctive role of artistic craft* here?",
         options: [
           "Science, technology and the environment, because handwritten paper depends on material timber production",
-          "Art, creativity and imagination, because poetic invention functions as aesthetic dissent and cultural preservation",
+          "Art, creativity and the imagination, because poetic invention functions as aesthetic dissent and cultural preservation",
           "Beliefs, values and education, because memorising folk songs resembles primary-school classroom drills",
           "Culture, identity and community, because every poem written in prison ignores aesthetic form completely",
         ],
         answerIndex: 1,
         explanation:
-          "While political imprisonment touches Field 3, the prompt specifically asks about the distinctive role of artistic craft and poetic invention as dissent and memory preservation — the exact heart of Field 4: Art, creativity and imagination.",
+          "While political imprisonment touches Field 3, the prompt specifically asks about the distinctive role of artistic craft and poetic invention as dissent and memory preservation — the exact heart of Field 4: Art, creativity and the imagination.",
         hints: [
           "Look closely at the italicised focus: 'the distinctive role of artistic craft'.",
           "Which Field specifically centres on aesthetic expression, storytelling, and creative resistance?",
@@ -279,8 +279,8 @@ export const mcqPapers: Paper[] = [
         question:
           "A student pairs an English novel about industrial river pollution with a translated play about townspeople silencing a doctor's contamination warning (comparable to Henrik Ibsen's *An Enemy of the People* `[Example text — not a set text]`). Which pair of intersecting Fields of Inquiry best frames this Global Issue?",
         options: [
-          "Art, creativity and imagination intersecting with Beliefs, values and education",
-          "Culture, identity and community intersecting with Art, creativity and imagination",
+          "Art, creativity and the imagination intersecting with Beliefs, values and education",
+          "Culture, identity and community intersecting with Art, creativity and the imagination",
           "Beliefs, values and education intersecting with Culture, identity and community",
           "Science, technology and the environment intersecting with Politics, power and justice",
         ],
@@ -440,9 +440,9 @@ export const mcqPapers: Paper[] = [
         question:
           "A candidate pairs an English novel about forced quarantine camps during an epidemic with a translated play where health officials falsify clinical safety trials to stay in office. Which Field of Inquiry intersection best frames this shared tension?",
         options: [
-          "Art, creativity and imagination intersecting with Culture, identity and community",
+          "Art, creativity and the imagination intersecting with Culture, identity and community",
           "Science, technology and the environment intersecting with Politics, power and justice",
-          "Beliefs, values and education intersecting with Art, creativity and imagination",
+          "Beliefs, values and education intersecting with Art, creativity and the imagination",
           "Culture, identity and community intersecting with Beliefs, values and education",
         ],
         answerIndex: 1,
@@ -1916,12 +1916,12 @@ export const mcqPapers: Paper[] = [
         options: [
           "Science, technology and the environment, because souvenir booklets are printed on industrial paper mills",
           "Politics, power and justice, because municipal tourism boards issue standard hotel operating licences",
-          "Art, creativity and imagination, because it directly probes the ethics, value, and commodification of artistic storytelling",
+          "Art, creativity and the imagination, because it directly probes the ethics, value, and commodification of artistic storytelling",
           "Beliefs, values and education, because resort visitors occasionally read brochures during summer holidays",
         ],
         answerIndex: 2,
         explanation:
-          "Field 4 (Art, creativity and imagination) explicitly encompasses aesthetic value, the ethics of storytelling, and the commodification of art. A frequent trap is placing any commercial dispute automatically under Politics, power and justice while overlooking that artistic storytelling and cultural commodification are the central creative tension here.",
+          "Field 4 (Art, creativity and the imagination) explicitly encompasses aesthetic value, the ethics of storytelling, and the commodification of art. A frequent trap is placing any commercial dispute automatically under Politics, power and justice while overlooking that artistic storytelling and cultural commodification are the central creative tension here.",
         hints: [
           "Look at the explicit trigger phrase in the guide under Field 4: 'the ethics of storytelling' and 'the commodification of art'.",
           "Match commercialising sacred oral folktales directly to the Field centred on art and imagination.",
@@ -1939,7 +1939,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "Beliefs, values and education, because formal schooling, religious faith, and moral hypocrisy anchor both works",
           "Science, technology and the environment, because rural parishes sit far from urban factories and laboratories",
-          "Art, creativity and imagination, because parish choirs rehearse traditional hymns during weekend services",
+          "Art, creativity and the imagination, because parish choirs rehearse traditional hymns during weekend services",
           "Politics, power and justice, because national parliaments occasionally debate public school holidays",
         ],
         answerIndex: 0,
@@ -2075,7 +2075,7 @@ export const mcqPapers: Paper[] = [
         question:
           "An original English memoir exposing how undocumented garment workers are denied legal protection pairs with a translated lyric sequence voiced by conscripted border guards enforcing unjust decrees. Which Field of Inquiry is the primary anchor?",
         options: [
-          "Art, creativity and imagination, because garment makers sew patterned fabrics for commercial display",
+          "Art, creativity and the imagination, because garment makers sew patterned fabrics for commercial display",
           "Politics, power and justice, because legal rights, institutional hierarchy, and coercion drive both texts",
           "Science, technology and the environment, because industrial sewing machines run on municipal electrical grids",
           "Beliefs, values and education, because conscripted guards attend short orientation briefings before deployment",
@@ -2146,12 +2146,12 @@ export const mcqPapers: Paper[] = [
         options: [
           "Science, technology and the environment intersecting with Beliefs, values and education",
           "Politics, power and justice intersecting with Science, technology and the environment",
-          "Art, creativity and imagination intersecting with Culture, identity and community",
+          "Art, creativity and the imagination intersecting with Culture, identity and community",
           "Beliefs, values and education intersecting with Science, technology and the environment",
         ],
         answerIndex: 2,
         explanation:
-          "Both works sit directly at the intersection of Field 4 (**Art, creativity and imagination** — artistic integrity, music, visual motifs, commodification/censorship of art) and Field 1 (**Culture, identity and community** — indigenous heritage, ancestral dialect, cultural belonging). A frequent mistake is missing the artistic medium and assigning the pairing solely to politics or environment.",
+          "Both works sit directly at the intersection of Field 4 (**Art, creativity and the imagination** — artistic integrity, music, visual motifs, commodification/censorship of art) and Field 1 (**Culture, identity and community** — indigenous heritage, ancestral dialect, cultural belonging). A frequent mistake is missing the artistic medium and assigning the pairing solely to politics or environment.",
         hints: [
           "Identify the two intersecting dimensions: artistic/creative expression (painting, folk music) AND linguistic/ancestral belonging.",
           "Match those two dimensions directly to the exact pair of numbered Fields.",
@@ -2236,7 +2236,7 @@ export const mcqPapers: Paper[] = [
         question:
           "A contemporary English poetry sequence depicts sleepless urban commuters isolated beneath glowing surveillance screens, paired with a translated novel about mountain villagers watching ancestral cedar forests cleared for a hydroelectric mega-dam. Which single Field of Inquiry unites BOTH technological alienation and ecological loss?",
         options: [
-          "Art, creativity and imagination, because glowing city screens display colourful commercial photographs",
+          "Art, creativity and the imagination, because glowing city screens display colourful commercial photographs",
           "Science, technology and the environment, because digital surveillance, industrial engineering, and ecological degradation anchor both works",
           "Culture, identity and community, because every urban commuter lives inside a large metropolitan postcode",
           "Beliefs, values and education, because hydroelectric engineers earn university degrees before constructing dams",

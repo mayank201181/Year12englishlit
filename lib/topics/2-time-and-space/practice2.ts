@@ -475,14 +475,14 @@ export const morePapers: Paper[] = [
         question:
           "State the official IB **Higher Level (HL)** minimum work-count breakdown (exams from May 2026) (including literary forms), and explain how the **non-overlap rule** applies if an HL student chooses a translated work for their **HL Essay**.",
         modelAnswer:
-          "An IB English A: Literature HL course requires a minimum of 10 studied works in total: at least 7 from the PRL (at least 4 originally written in English and at least 3 works in translation), and 3 free-choice works, spanning all 4 literary forms (Poetry, Drama, Prose Fiction, and Literary Non-Fiction) across at least 3 periods and at least 4 countries or regions on 2+ continents. For the 1,200–1,500 word HL Essay (20 marks), a candidate may legitimately select any single studied work—including a work in translation. However, under the strict non-overlap rule, that translated work cannot be reused in either the Individual Oral (which separately locks 1 English + 1 translated work) or Paper 2, so students must protect reserve translated works early in their Learner Portfolio.",
+          "An IB English A: Literature HL course requires a minimum of 10 studied works in total: at least 7 from the PRL (at least 4 originally written in English and at least 3 works in translation), and 3 free-choice works, spanning all 4 literary forms (Poetry, Drama, Prose Fiction, and Literary Non-Fiction) across at least 3 periods and at least 3 countries or regions on 2+ continents. For the 1,200–1,500 word HL Essay (20 marks), a candidate may legitimately select any single studied work—including a work in translation. However, under the strict non-overlap rule, that translated work cannot be reused in either the Individual Oral (which separately locks 1 English + 1 translated work) or Paper 2, so students must protect reserve translated works early in their Learner Portfolio.",
         markScheme: [
           {
             point: "Accurately states HL work counts: min 10 total = ≥7 PRL (≥4 English + ≥3 Translated) + 3 Free Choice.",
             keywords: ["10", "7", "4", "3", "free-choice", "free choice", "prl"],
           },
           {
-            point: "Accurately specifies HL breadth: all 4 literary forms (plus ≥3 periods and ≥4 countries/regions across ≥2 continents).",
+            point: "Accurately specifies HL breadth: all 4 literary forms (plus ≥3 periods and ≥3 countries/regions across ≥2 continents).",
             keywords: ["all 4", "four", "non-fiction", "continents", "periods", "regions"],
           },
           {

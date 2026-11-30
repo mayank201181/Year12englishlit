@@ -54,11 +54,11 @@ const P2_MARKBANDS_30: MarkBand[] = [
 
 export const paper: ExamPaper = {
   id: "exam-p2",
-  title: "Paper 2 · Comparative Essay (2 Studied Works, 30m)",
+  title: "Paper 2 · Comparative Essay (2 Studied Works, 25m)",
   level: "SL",
   calculator: false,
   minutes: 105,
-  paperType: "Paper 2 · Comparative Essay (2 Studied Works, 30m)",
+  paperType: "Paper 2 · Comparative Essay (2 Studied Works, 25m)",
   questions: [
     // ======================== ARCHITECTURE & RULES CHECKS (Q01–Q05) ========
     {

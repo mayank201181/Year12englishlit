@@ -450,7 +450,7 @@ const FIELD_NAMES: Record<1 | 2 | 3 | 4 | 5, string> = {
   1: "Culture, identity & community",
   2: "Beliefs, values & education",
   3: "Politics, power & justice",
-  4: "Art, creativity & imagination",
+  4: "Art, creativity & the imagination",
   5: "Science, technology & the environment",
 };
 
@@ -574,37 +574,37 @@ const FIELD_CASES: readonly FieldCase[] = [
     field: 4, tier: 1,
     issue: "how banned poets circulate clandestine verses to preserve silenced cultural memory under exile",
     nearField: 3, nearFeedback: "Censorship is present, yet the core focus is how *artistic creation* preserves memory — Field 4.",
-    why: "Poetry as aesthetic resistance and creative memory preservation anchors **Field 4: Art, creativity & imagination**.",
+    why: "Poetry as aesthetic resistance and creative memory preservation anchors **Field 4: Art, creativity & the imagination**.",
   },
   {
     field: 4, tier: 1,
     issue: "how commercial patronage pressures painters and writers into sacrificing artistic integrity for survival",
     nearField: 3, nearFeedback: "Economic pressure is present, yet artistic integrity and commodification of art anchor Field 4.",
-    why: "Artistic autonomy and commodification of art anchor **Field 4: Art, creativity & imagination**.",
+    why: "Artistic autonomy and commodification of art anchor **Field 4: Art, creativity & the imagination**.",
   },
   {
     field: 4, tier: 2,
     issue: "how imaginative storytelling offers traumatised children a fragile refuge from everyday domestic violence",
     nearField: 1, nearFeedback: "The focus is explicitly *imaginative storytelling* as psychological refuge — Field 4.",
-    why: "Imagination and storytelling as survival directly anchor **Field 4: Art, creativity & imagination**.",
+    why: "Imagination and storytelling as survival directly anchor **Field 4: Art, creativity & the imagination**.",
   },
   {
     field: 4, tier: 2,
     issue: "how aestheticising human suffering in journalism or photography numbs everyday viewers' moral empathy",
     nearField: 2, nearFeedback: "Ethical response matters, yet interrogating how *artistic representation* frames suffering anchors Field 4.",
-    why: "Aesthetics, artistic framing, and the ethics of representation sit in **Field 4: Art, creativity & imagination**.",
+    why: "Aesthetics, artistic framing, and the ethics of representation sit in **Field 4: Art, creativity & the imagination**.",
   },
   {
     field: 4, tier: 3,
     issue: "how theatrical satire exposes pompous social illusions more sharply than direct political argument",
     nearField: 3, nearFeedback: "Politics is the target, yet the mechanism foregrounded is *theatrical craft and satire* — Field 4.",
-    why: "The distinctive social force of theatrical satire and artistic craft anchors **Field 4: Art, creativity & imagination**.",
+    why: "The distinctive social force of theatrical satire and artistic craft anchors **Field 4: Art, creativity & the imagination**.",
   },
   {
     field: 4, tier: 3,
     issue: "how rewriting inherited folk tales allows marginalised storytellers to reclaim voice and imaginative agency",
     nearField: 1, nearFeedback: "Reclaiming agency specifically through *rewriting stories and imaginative craft* anchors Field 4.",
-    why: "Storytelling, re-imagination, and creative agency sit squarely in **Field 4: Art, creativity & imagination**.",
+    why: "Storytelling, re-imagination, and creative agency sit squarely in **Field 4: Art, creativity & the imagination**.",
   },
 
   // Field 5
@@ -647,7 +647,7 @@ const FIELD_CASES: readonly FieldCase[] = [
 ];
 
 const FIELD_LEGEND =
-  "Enter the primary IB Field number (1–5): 1 = Culture, identity & community | 2 = Beliefs, values & education | 3 = Politics, power & justice | 4 = Art, creativity & imagination | 5 = Science, technology & the environment.";
+  "Enter the primary IB Field number (1–5): 1 = Culture, identity & community | 2 = Beliefs, values & education | 3 = Politics, power & justice | 4 = Art, creativity & the imagination | 5 = Science, technology & the environment.";
 
 const drillFieldsOfInquiry: Drill = {
   id: "6-concepts-global-issues.fields-of-inquiry-map",

@@ -219,7 +219,7 @@ export const guide: TopicGuide = {
       body:
         "A defining pillar of IB Diploma English A: Literature (First Assessment 2021) is the mandatory study of **works in translation** (minimums revised for exams from May 2026):\n\n" +
         "- **Standard Level (SL):** Minimum **7 works total** — at least **5** from the PRL (at least **3** originally written in English and at least **2** works in translation), and **2** free-choice works (across at least 3 forms, 3 periods, and 3 countries/regions).\n" +
-        "- **Higher Level (HL):** Minimum **10 works total** — at least **7** from the PRL (at least **4** originally written in English and at least **3** works in translation), and **3** free-choice works (across all 4 forms, at least 3 periods, and at least 4 countries/regions).\n" +
+        "- **Higher Level (HL):** Minimum **10 works total** — at least **7** from the PRL (at least **4** originally written in English and at least **3** works in translation), and **3** free-choice works (across all 4 forms, at least 3 periods, and at least 3 countries/regions).\n" +
         "- **Individual Oral (IA — SL & HL):** You MUST examine your Global Issue across **1 work originally written in English** and **1 work in translation**.\n\n" +
         "Reading a translated work demands **translational awareness**. Translation scholar **Lawrence Venuti** mapped two classic orientations along a spectrum:\n\n" +
         "- **Domestication:** Adapting foreign idioms, syntax, names, and cultural references into smooth, idiomatic target-language English so the translation feels 'invisible' and native. *Gain:* immediate readability and rhythmic fluency. *Risk:* cultural flattening or erasing the distinctive worldview of the source culture.\n" +
@@ -441,7 +441,7 @@ export const guide: TopicGuide = {
       },
       {
         front: "IB HL Minimum Work Requirements (from May 2026)",
-        back: "Minimum **10 works total**: at least **7** from the PRL (≥**4** originally in English, ≥**3** in translation), and **3** free-choice works (spanning all **4 forms**, ≥3 periods, ≥4 countries/regions).",
+        back: "Minimum **10 works total**: at least **7** from the PRL (≥**4** originally in English, ≥**3** in translation), and **3** free-choice works (spanning all **4 forms**, ≥3 periods, ≥3 countries/regions).",
         level: "HL",
       },
       {
@@ -609,7 +609,7 @@ export const guide: TopicGuide = {
       {
         name: "HL Portfolio Work Counts (from May 2026)",
         formula: "Min 10 works = ≥7 PRL (≥4 English + ≥3 Translated) + 3 Free Choice",
-        note: "Must span all 4 literary forms, ≥3 time periods, and ≥4 countries/regions (≥2 continents).",
+        note: "Must span all 4 literary forms, ≥3 time periods, and ≥3 countries/regions (≥2 continents).",
         level: "HL",
       },
       {

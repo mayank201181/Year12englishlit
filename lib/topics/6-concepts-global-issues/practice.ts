@@ -72,7 +72,7 @@ export const practice: TopicPractice = {
       question:
         "A student begins exploring how algorithmic work monitoring erodes employees' dignity and connection to the natural world. Which IB Field of Inquiry is the primary launchpad?",
       options: [
-        "Art, creativity and imagination, because office interiors contain decorative wall prints",
+        "Art, creativity and the imagination, because office interiors contain decorative wall prints",
         "Science, technology and the environment, because digital automation and ecological estrangement drive the tension",
         "Beliefs, values and education, because workers completed secondary diplomas before being hired",
         "Culture, identity and community, because every modern workplace requires formal uniform policies",
@@ -326,7 +326,7 @@ export const practice: TopicPractice = {
           commandTerm: "Identify",
           guideRef: "five-fields-of-inquiry",
           question:
-            "A student examines how state propaganda slogans and politicised trials erode citizens' trust in the rule of law. Enter the official Field of Inquiry number (1 to 5):\n1 = Culture, identity & community · 2 = Beliefs, values & education · 3 = Politics, power & justice · 4 = Art, creativity & imagination · 5 = Science, technology & the environment.",
+            "A student examines how state propaganda slogans and politicised trials erode citizens' trust in the rule of law. Enter the official Field of Inquiry number (1 to 5):\n1 = Culture, identity & community · 2 = Beliefs, values & education · 3 = Politics, power & justice · 4 = Art, creativity & the imagination · 5 = Science, technology & the environment.",
           answer: { type: "number", value: 3, display: "3" },
           traps: [
             {
@@ -410,7 +410,7 @@ export const practice: TopicPractice = {
           commandTerm: "Identify",
           guideRef: "five-fields-of-inquiry",
           question:
-            "Two studied texts explore how diaspora families lose fluency in an ancestral dialect across three generations, fracturing emotional intimacy at home. Enter the primary IB Field of Inquiry number (1 to 5):\n1 = Culture, identity & community · 2 = Beliefs, values & education · 3 = Politics, power & justice · 4 = Art, creativity & imagination · 5 = Science, technology & the environment.",
+            "Two studied texts explore how diaspora families lose fluency in an ancestral dialect across three generations, fracturing emotional intimacy at home. Enter the primary IB Field of Inquiry number (1 to 5):\n1 = Culture, identity & community · 2 = Beliefs, values & education · 3 = Politics, power & justice · 4 = Art, creativity & the imagination · 5 = Science, technology & the environment.",
           answer: { type: "number", value: 1, display: "1" },
           traps: [
             {
@@ -1855,9 +1855,9 @@ export const practice: TopicPractice = {
       commandTerm: "Design",
       guideRef: "five-fields-of-inquiry",
       question:
-        "Choose **Field 4 (Art, creativity and imagination)** and **Field 5 (Science, technology and the environment)**. For EACH field, design a complete Individual Oral planning triad containing: (a) a sharpened transnational Global Issue passing all 3 IB gates, (b) ONE primary Central Concept lens, and (c) TWO specific literary craft features you would hunt for inside your ≤40-line extracts.",
+        "Choose **Field 4 (Art, creativity and the imagination)** and **Field 5 (Science, technology and the environment)**. For EACH field, design a complete Individual Oral planning triad containing: (a) a sharpened transnational Global Issue passing all 3 IB gates, (b) ONE primary Central Concept lens, and (c) TWO specific literary craft features you would hunt for inside your ≤40-line extracts.",
       modelAnswer:
-        "Field 4 Triad (Art, creativity & imagination): (a) Global Issue — *How marginalised artists deploy subversive storytelling to preserve suppressed collective memory under conditions of exile.* (b) Primary Central Concept — **Creativity** (interrogating aesthetic invention as quiet resistance). (c) Target Extract Craft — self-reflexive metafictional framing and sensory soundscapes/refrains that enact oral memory enduring beyond physical borders. Field 5 Triad (Science, technology & the environment): (a) Global Issue — *How relentless urban industrialisation estranges ordinary workers from sensory attachment to the natural environment.* (b) Primary Central Concept — **Representation** (evaluating how language mediates ecological loss). (c) Target Extract Craft — juxtaposed semantic fields (sterile mechanical imagery colliding against organic pastoral motifs) and claustrophobic spatial syntax mimicking industrial confinement.",
+        "Field 4 Triad (Art, creativity & the imagination): (a) Global Issue — *How marginalised artists deploy subversive storytelling to preserve suppressed collective memory under conditions of exile.* (b) Primary Central Concept — **Creativity** (interrogating aesthetic invention as quiet resistance). (c) Target Extract Craft — self-reflexive metafictional framing and sensory soundscapes/refrains that enact oral memory enduring beyond physical borders. Field 5 Triad (Science, technology & the environment): (a) Global Issue — *How relentless urban industrialisation estranges ordinary workers from sensory attachment to the natural environment.* (b) Primary Central Concept — **Representation** (evaluating how language mediates ecological loss). (c) Target Extract Craft — juxtaposed semantic fields (sterile mechanical imagery colliding against organic pastoral motifs) and claustrophobic spatial syntax mimicking industrial confinement.",
       markScheme: [
         {
           point: "Field 4 Global Issue is sharp, transnational, wide-scale, and locally felt.",

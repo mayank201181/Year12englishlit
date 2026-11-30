@@ -677,9 +677,9 @@ const drill5: Drill = {
   generate(rng: Rng, tier: 1 | 2 | 3) {
     const label = rng.pick(SCHOOL_LABELS);
     const isHL = rng.bool();
-    const minTotal = isHL ? 13 : 9;
-    const minEng = isHL ? 5 : 4;
-    const minTrans = isHL ? 4 : 3;
+    const minTotal = isHL ? 10 : 7; // minimum works studied from May 2026
+    const minEng = isHL ? 4 : 3;
+    const minTrans = isHL ? 3 : 2;
     const lvl = isHL ? "HL" : "SL";
 
     if (tier === 1) {
@@ -689,7 +689,7 @@ const drill5: Drill = {
         const currentTrans = rng.int(0, minTrans - 1);
         const currentEng = rng.int(minEng, minEng + 2);
         const needed = minTrans - currentTrans;
-        const altTransTrap = (isHL ? 3 : 4) - currentTrans;
+        const altTransTrap = (isHL ? 2 : 3) - currentTrans;
         const trapVal = altTransTrap > 0 && altTransTrap !== needed ? altTransTrap : needed + 1;
         return {
           prompt: `${label} is planning an IB English A: Literature **${lvl}** syllabus. So far they have selected **${currentEng}** PRL works originally in English and **${currentTrans}** PRL works in translation. What is the **minimum** number of additional PRL works in translation required to satisfy official IB ${lvl} rules?`,
@@ -697,10 +697,10 @@ const drill5: Drill = {
           traps: [
             {
               spec: { type: "number", value: trapVal },
-              feedback: `Check SL vs HL minimums carefully: SL requires at least **3** translated PRL works; HL requires at least **4**.`,
+              feedback: `Check SL vs HL minimums carefully: SL requires at least **2** translated PRL works; HL requires at least **3**.`,
             },
           ],
-          hint: `Recall the official IB ${lvl} PRL translated-work minimum (${isHL ? "4 out of 13" : "3 out of 9"}), then subtract ${currentTrans}.`,
+          hint: `Recall the official IB ${lvl} PRL translated-work minimum (${isHL ? "3 out of 10" : "2 out of 7"}), then subtract ${currentTrans}.`,
           solution: [
             `Official IB English A: Literature **${lvl}** requires at least **${minTrans}** PRL works in translation.`,
             `Additional translated works needed = ${minTrans} − ${currentTrans} = **${needed}**.`,
@@ -713,7 +713,7 @@ const drill5: Drill = {
         const currentTrans = rng.int(minTrans, minTrans + 1);
         const soFar = currentEng + currentTrans;
         const needed = minTotal - soFar;
-        const wrongLevelMin = isHL ? 9 : 13;
+        const wrongLevelMin = isHL ? 7 : 10;
         const trapVal = wrongLevelMin > soFar && wrongLevelMin - soFar !== needed ? wrongLevelMin - soFar : needed + (isHL ? -1 : 4);
         const safeTrap = trapVal >= 0 && trapVal !== needed ? trapVal : needed + 2;
         return {
@@ -722,10 +722,10 @@ const drill5: Drill = {
           traps: [
             {
               spec: { type: "number", value: safeTrap },
-              feedback: `Check the total minimum works carefully: **SL = 9** works minimum, **HL = 13** works minimum.`,
+              feedback: `Check the total minimum works carefully: **SL = 7** works minimum, **HL = 10** works minimum (from May 2026).`,
             },
           ],
-          hint: `Recall the minimum total works required at ${lvl} (SL = 9, HL = 13) and subtract ${soFar}.`,
+          hint: `Recall the minimum total works required at ${lvl} (SL = 7, HL = 10) and subtract ${soFar}.`,
           solution: [
             `IB English A: Literature **${lvl}** requires a minimum of **${minTotal}** works in total.`,
             `Remaining works needed = ${minTotal} − ${soFar} = **${needed}**.`,
@@ -733,7 +733,7 @@ const drill5: Drill = {
         };
       }
       // Variant 3: Remaining works eligible for Paper 2 after IO (+ HL Essay if HL)
-      const total = isHL ? rng.int(13, 16) : rng.int(9, 12);
+      const total = isHL ? rng.int(10, 13) : rng.int(7, 10);
       const locked = isHL ? 3 : 2;
       const rem = total - locked;
       return {
@@ -874,7 +874,7 @@ const drill5: Drill = {
     const transLines = rng.int(22, 39);
     const unused = 80 - engLines - transLines;
     return {
-      prompt: `For the Individual Oral, ${label.toLowerCase()} prepares an unmarked extract of **${engLines} lines** from an original English work and **${transLines} lines** from a translated work. Given the official IB maximum line cap per extract, how many total lines **below** the combined maximum allowance are the two extracts together?`,
+      prompt: `For the Individual Oral, ${label.charAt(0).toLowerCase() + label.slice(1)} prepares an unmarked extract of **${engLines} lines** from an original English work and **${transLines} lines** from a translated work. Given the official IB maximum line cap per extract, how many total lines **below** the combined maximum allowance are the two extracts together?`,
       answer: { type: "number", value: unused, display: String(unused) },
       traps: [
         {

@@ -1230,7 +1230,7 @@ function generateMetreRhymeItem(rng: Rng, tier: 1 | 2 | 3): DrillItem {
       ]);
       return {
         prompt: `This scansion map represents a regular line from ${context}:\n\`${bar}\`\nName its exact **two-word metre** (foot type + line length, e.g. *trochaic trimeter*).`,
-        answer: { type: "text", accept: [ans], display: ans },
+        answer: { type: "text", accept: [ans, ans.replace("anapestic", "anapaestic")], display: ans },
         solution: [
           `The repeating foot \`${m.pattern}\` is **${m.foot}** (like *${m.example}*).`,
           `There are **${len.feet}** feet across the line (**${len.name}**), giving **${ans}**.`,

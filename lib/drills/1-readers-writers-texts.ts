@@ -921,7 +921,7 @@ const portfolioNonOverlapDrill: Drill = {
     };
 
     return {
-      prompt: `**Full HL Portfolio Compliance Audit [HL]:** ${name}'s plan:\n• **IO:** ${w1} (${eng1}) + ${w2} (${tr1}), extracts ${lines} lines each\n• **HL Essay:** ${hleWork} (${eng2}), ${words} words\n• **Paper 2:** ${w4} (${tr2}) + ${p2Work2}\n\nIs this complete HL plan \`valid\` or \`invalid\`?`,
+      prompt: `**Full HL Portfolio Compliance Audit [HL]:** ${name}'s plan:\n• **IO:** ${w1} (${eng1}) + ${w2} (${tr1}), extracts ${lines} lines each\n• **HL Essay:** ${hleWork} (${flaw === "overlap-io-hle" ? tr1 : eng2}), ${words} words\n• **Paper 2:** ${w4} (${tr2}) + ${p2Work2}\n\nIs this complete HL plan \`valid\` or \`invalid\`?`,
       answer: { type: "text", accept: [isValid ? "valid" : "invalid"], display: isValid ? "valid" : "invalid" },
       hint: "Audit four constraints in order: (1) IO ≤40 lines, (2) HL Essay 1,200–1,500 words, (3) IO = 1 English + 1 Translated, (4) Zero work overlap across IO, HL Essay & Paper 2.",
       traps: [

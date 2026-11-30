@@ -45,7 +45,7 @@ export const IA_GUIDE = {
   keyChanges2025: [
     "**Strict Non-Overlap Work Rule (SL & HL):** Any literary work chosen for your **Individual Oral** (2 works) OR your **HL Essay [HL]** (1 work) **CANNOT** be reused in **Paper 2**! Map your 7 (SL) or 10 (HL) works (minimums from May 2026) inside your Learner Portfolio early so you never trap yourself.",
     "**Individual Oral (40 marks = A10 + B10 + C10 + D10):** Choose **1 work originally written in English** + **1 work in translation** + **1 focused Global Issue** (wide-scale significance, transnational, felt in everyday local contexts). Select two clean extracts of **≤ 40 lines each** and bring ONLY the unmarked extracts plus a **maximum 10-bullet-point outline** into the recording.",
-    "**Equal Balance Is Non-Negotiable in the IO:** Divide your 10-minute prepared talk evenly (~4.5 min English work + ~4.5 min translated work + ~1 min intro/synthesis), and inside EACH work balance **close-reading of your ≤40-line extract** (~2.5 min) with **macro-analysis of the whole work** (~2 min).",
+    "**Equal Balance Is Non-Negotiable in the IO:** Divide your 10-minute prepared talk evenly (~4.25 min English work + ~4.25 min translated work + ~1.5 min intro/synthesis), and inside EACH work balance **close-reading of your ≤40-line extract** (~2.5 min) with **macro-analysis of the whole work** (~1.75 min).",
     "**HL Essay [HL Only] (20 marks = A5 + B5 + C5 + D5, 20% of HL grade):** A formal **1,200–1,500 word** literary inquiry on **ONE** studied work (may be English or translated, provided it is NOT used in your IO or Paper 2), exploring an original, narrow line of inquiry often anchored to one of the **7 IB Concepts**. Exceeding 1,500 words loses Criterion C/D credit!",
   ],
   criteria: [

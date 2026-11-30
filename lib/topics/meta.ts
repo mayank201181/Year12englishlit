@@ -243,7 +243,7 @@ export const TOPIC_META: TopicMeta[] = [
         id: "five-fields-of-inquiry",
         heading: "The 5 IB Fields of Inquiry for Framing Global Issues",
         level: "SL",
-        covers: "Navigating the 5 official starting fields: (1) Culture, identity & community; (2) Beliefs, values & education; (3) Politics, power & justice; (4) Art, creativity & imagination; (5) Science, technology & the environment.",
+        covers: "Navigating the 5 official starting fields: (1) Culture, identity & community; (2) Beliefs, values & education; (3) Politics, power & justice; (4) Art, creativity & the imagination; (5) Science, technology & the environment.",
       },
       {
         id: "narrowing-global-issues",

@@ -2404,7 +2404,7 @@ export const mcqPapers: Paper[] = [
           "A student logs this Global Issue in their Learner Portfolio: *“How state surveillance and bureaucratic censorship erode private family trust inside everyday domestic spaces.”* Which of the **5 IB Fields of Inquiry** does this Global Issue most directly anchor?",
         options: [
           "Politics, power and justice.",
-          "Art, creativity and imagination.",
+          "Art, creativity and the imagination.",
           "Science, technology and the environment.",
           "Beliefs, values and education.",
         ],

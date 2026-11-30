@@ -799,10 +799,10 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Under official rules, an **SL** course (min 7 works) must span **at least 3 literary forms, at least 3 time periods, and at least 3 countries/regions across at least 2 continents**. A frequent exam mistake is confusing SL's ≥3 forms and ≥3 countries/regions with HL's stricter requirement of **all 4 forms** and **≥4 countries/regions**.",
+          "Under official rules, an **SL** course (min 7 works) must span **at least 3 literary forms, at least 3 time periods, and at least 3 countries/regions across at least 2 continents**. A frequent exam mistake is confusing SL's ≥3 forms and ≥3 countries/regions with HL's stricter requirement of **all 4 forms** (from May 2026 HL needs the same ≥3 periods and ≥3 countries/regions across ≥2 continents as SL).",
         hints: [
           "Remember the 'rule of threes' for SL breadth: forms, time periods, and countries/regions.",
-          "Distinguish carefully between SL's minimum breadth and HL's requirement of all 4 forms and 4 countries/regions.",
+          "Distinguish carefully between SL's minimum of 3 literary forms and HL's requirement of all 4 forms.",
         ],
       },
       {
@@ -881,15 +881,15 @@ export const mcqPapers: Paper[] = [
           "Which syllabus breakdown accurately satisfies ALL official IB Diploma English A: Literature **Higher Level (HL)** FA2021 breadth requirements?",
         options: [
           "10 works (4 English PRL, 3 Translated PRL, 3 Free Choice) spanning 3 literary forms, 3 periods, and 3 countries.",
-          "10 works (4 English PRL, 3 Translated PRL, 3 Free Choice) spanning all 4 literary forms, ≥3 periods, and ≥4 countries/regions across ≥2 continents.",
+          "10 works (4 English PRL, 3 Translated PRL, 3 Free Choice) spanning all 4 literary forms, ≥3 periods, and ≥3 countries/regions across ≥2 continents.",
           "12 works (6 English PRL, 4 Translated PRL, 2 Free Choice) spanning all 4 literary forms, 2 periods, and 4 European countries.",
-          "10 works (3 English PRL, 3 Translated PRL, 4 Free Choice) spanning all 4 literary forms, ≥3 periods, and ≥4 countries across ≥2 continents.",
+          "10 works (3 English PRL, 3 Translated PRL, 4 Free Choice) spanning all 4 literary forms, ≥3 periods, and ≥3 countries across ≥2 continents.",
         ],
         answerIndex: 1,
         explanation:
-          "Official **HL** requirements (from May 2026) mandate at least **10 works total**: ≥7 from the PRL (≥4 originally in English, ≥3 in translation), and 3 Free Choice, distributed across **all 4 literary forms** (Poetry, Drama, Prose Fiction, Prose Non-Fiction), **≥3 time periods**, and **≥4 countries/regions across ≥2 continents**. Students frequently stumble by mixing up SL's 3-form/3-region or 3-English/2-translated counts with HL's stricter minimums.",
+          "Official **HL** requirements (from May 2026) mandate at least **10 works total**: ≥7 from the PRL (≥4 originally in English, ≥3 in translation), and 3 Free Choice, distributed across **all 4 literary forms** (Poetry, Drama, Prose Fiction, Prose Non-Fiction), **≥3 time periods**, and **≥3 countries/regions across ≥2 continents**. Students frequently stumble by mixing up SL's 3-form or 3-English/2-translated counts with HL's stricter minimums.",
         hints: [
-          "Check EVERY single number: total works (10), English PRL (≥4), Translated PRL (≥3), forms (all 4), periods (≥3), countries/regions (≥4), continents (≥2).",
+          "Check EVERY single number: total works (10), English PRL (≥4), Translated PRL (≥3), forms (all 4), periods (≥3), countries/regions (≥3), continents (≥2).",
           "Eliminate any syllabus that drops below 4 literary forms, below 4 English PRL works, or below 2 continents.",
         ],
       },
@@ -2030,7 +2030,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Check every HL constraint carefully: 13 works (5 English PRL + 4 Translated PRL + 4 Free Choice) ✔, ≥3 periods ✔, ≥4 countries/regions across ≥2 continents ✔—but only **3 literary forms** (novels, plays, poetry) are present! Unlike SL (≥3 forms), **HL requires all 4 literary forms** (Poetry, Drama, Prose Fiction, AND Literary Non-Fiction). Forgetting the 4-form rule is a classic HL syllabus trap.",
+          "Check every HL constraint carefully: 13 works (5 English PRL + 4 Translated PRL + 4 Free Choice) ✔, ≥3 periods ✔, ≥3 countries/regions across ≥2 continents ✔—but only **3 literary forms** (novels, plays, poetry) are present! Unlike SL (≥3 forms), **HL requires all 4 literary forms** (Poetry, Drama, Prose Fiction, AND Literary Non-Fiction). Forgetting the 4-form rule is a classic HL syllabus trap.",
         hints: [
           "Count the distinct literary forms represented: novels (Prose Fiction), plays (Drama), poetry (Poetry)—which fourth IB form is missing?",
           "Verify whether ≥2 continents and ≥3 periods already satisfy HL rules (they do!).",

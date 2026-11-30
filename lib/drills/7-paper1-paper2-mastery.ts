@@ -8,38 +8,42 @@ const FORMS = ["Poetry", "Drama", "Prose Fiction", "Literary Non-Fiction"] as co
 
 type CriterionKey = "A" | "B" | "C" | "D";
 
+type CtxTag = "P2" | "P1" | "P1-poetry" | "poetry" | "drama" | "prose";
+
 interface FeedbackItem {
   crit: CriterionKey;
   comment: string;
   reason: string;
+  /** Restricts which paper/form context this comment can be shown under (omitted = any). */
+  paper?: CtxTag;
 }
 
 const CRIT_FEEDBACK_T1: FeedbackItem[] = [
   { crit: "A", comment: "You summarise the literal events accurately, yet miss the subtle irony beneath the speaker's calm tone.", reason: "Understanding literal meaning vs interpreting subtle implications belongs to Criterion A." },
-  { crit: "A", comment: "Your references to the passage are relevant, but your conclusions remain on the surface without exploring wider implications.", reason: "Drawing reasoned conclusions from implications with well-chosen references is Criterion A." },
-  { crit: "A", comment: "You show sound knowledge of both works, yet your reading of each stays literal and misses the implications of key moments.", reason: "Knowledge, understanding, and interpretation of each work's implications is Paper 2 Criterion A (from May 2026 comparison itself is credited under B2)." },
+  { crit: "A", comment: "Your references to the passage are relevant, but your conclusions remain on the surface without exploring wider implications.", reason: "Drawing reasoned conclusions from implications with well-chosen references is Criterion A.", paper: "P1" },
+  { crit: "A", comment: "You show sound knowledge of both works, yet your reading of each stays literal and misses the implications of key moments.", reason: "Knowledge, understanding, and interpretation of each work's implications is Paper 2 Criterion A (from May 2026 comparison itself is credited under B2).", paper: "P2" },
   { crit: "A", comment: "Several quotations are misread literally when the narrator is clearly speaking with bitter understatement.", reason: "Perceptive comprehension and interpretation of textual nuance sit in Criterion A." },
   { crit: "A", comment: "Your essay captures the plot arc cleanly, though deeper psychological ambiguities remain unexplored.", reason: "Moving from literal plot grasp to subtle ambiguity defines Band 5 Criterion A." },
   { crit: "A", comment: "Strong familiarity with key scenes, yet textual references only illustrate obvious surface themes.", reason: "Using judicious textual knowledge to reach insightful interpretations is Criterion A." },
   { crit: "A", comment: "You grasp the speaker's stated grief, but overlook the unspoken guilt implied by the closing image.", reason: "Uncovering unspoken implications in textual evidence is assessed under Criterion A." },
-  { crit: "A", comment: "Good literal grasp of both protagonists, though your reading forces a reductive moral instead of embracing tension.", reason: "Persuasive interpretation of complexity and tension belongs to Criterion A." },
+  { crit: "A", comment: "Good literal grasp of both protagonists, though your reading forces a reductive moral instead of embracing tension.", reason: "Persuasive interpretation of complexity and tension belongs to Criterion A.", paper: "P2" },
 
   { crit: "B", comment: "You identify metaphor, sibilance, and enjambment accurately, but stop short of evaluating how effectively they construct unease.", reason: "Moving from technique-spotting to evaluating how craft shapes meaning is Criterion B." },
   { crit: "B", comment: "Multiple devices are labelled in every paragraph, yet you rely on vague effects like 'emphasises the mood'.", reason: "Analysing and evaluating authorial choices beyond generic labels is Criterion B." },
-  { crit: "B", comment: "You compare themes clearly across both works, but rarely compare how contrasting literary forms shape audience response.", reason: "Comparing and evaluating authorial and formal choices across works is Paper 2 Criterion B." },
-  { crit: "B", comment: "Stage directions and lighting cues are quoted, yet left unanalysed as theatrical choices.", reason: "Evaluating how medium-specific authorial choices generate meaning is Criterion B." },
-  { crit: "B", comment: "Free indirect discourse is named once without explaining how shifting psychic distance alters reader sympathy.", reason: "Tracing Choice → Mechanism → Effect sits squarely in Criterion B." },
+  { crit: "B", comment: "You compare themes clearly across both works, but rarely compare how contrasting literary forms shape audience response.", reason: "Comparing and evaluating authorial and formal choices across works is Paper 2 Criterion B.", paper: "P2" },
+  { crit: "B", comment: "Stage directions and lighting cues are quoted, yet left unanalysed as theatrical choices.", reason: "Evaluating how medium-specific authorial choices generate meaning is Criterion B.", paper: "drama" },
+  { crit: "B", comment: "Free indirect discourse is named once without explaining how shifting psychic distance alters reader sympathy.", reason: "Tracing Choice → Mechanism → Effect sits squarely in Criterion B.", paper: "prose" },
   { crit: "B", comment: "Your paragraph lists rhetorical questions and tricolon as a checklist without appraising their persuasive impact.", reason: "Appraising the effectiveness of stylistic features rather than listing them is Criterion B." },
   { crit: "B", comment: "Excellent awareness of motifs, yet you describe what symbols appear rather than evaluating how syntax and imagery interact.", reason: "Evaluating interlocking textual features and craft mechanisms is Criterion B." },
-  { crit: "B", comment: "You mention the sonnet's volta accurately, but do not analyse how rhythmic disruption enacts the speaker's hesitation.", reason: "Linking formal craft mechanics directly to psychological or thematic effect is Criterion B." },
+  { crit: "B", comment: "You mention the sonnet's volta accurately, but do not analyse how rhythmic disruption enacts the speaker's hesitation.", reason: "Linking formal craft mechanics directly to psychological or thematic effect is Criterion B.", paper: "poetry" },
 
-  { crit: "C", comment: "Walking chronologically from stanza 1 to stanza 4 prevents you from cross-linking opening and closing echoes.", reason: "Conceptual organisation and cohesive focus (avoiding chronological walkthroughs) belong to Criterion C." },
-  { crit: "C", comment: "Writing three pages on Work 1 followed by three pages on Work 2 delays comparison and weakens essay cohesion.", reason: "Integrated comparative structure and balance are assessed under Criterion C." },
-  { crit: "C", comment: "Your paragraphs contain sharp sentences, yet drift away from the guiding question halfway through the essay.", reason: "Sustaining explicit focus on the guiding question or prompt is Criterion C." },
-  { crit: "C", comment: "Work 1 occupies nearly 75% of the script while Work 2 receives only one hurried paragraph before the conclusion.", reason: "Balanced treatment of both studied works is explicitly required by Paper 2 Criterion C." },
+  { crit: "C", comment: "Walking chronologically from stanza 1 to stanza 4 prevents you from cross-linking opening and closing echoes.", reason: "Conceptual organisation and cohesive focus (avoiding chronological walkthroughs) belong to Criterion C.", paper: "P1-poetry" },
+  { crit: "C", comment: "Writing three pages on Work 1 followed by three pages on Work 2 delays comparison and weakens essay cohesion.", reason: "Integrated comparative structure and balance are assessed under Criterion C.", paper: "P2" },
+  { crit: "C", comment: "Your paragraphs contain sharp sentences, yet drift away from the guiding question halfway through the essay.", reason: "Sustaining explicit focus on the guiding question or prompt is Criterion C.", paper: "P1" },
+  { crit: "C", comment: "Work 1 occupies nearly 75% of the script while Work 2 receives only one hurried paragraph before the conclusion.", reason: "Balanced treatment of both studied works is explicitly required by Paper 2 Criterion C.", paper: "P2" },
   { crit: "C", comment: "Topic sentences announce plot sequence ('Next, in paragraph three...') rather than advancing a progressive argument.", reason: "Cohesive conceptual architecture and logical progression define Criterion C." },
   { crit: "C", comment: "Transitions between movements feel abrupt, leaving insightful observations scattered rather than unified.", reason: "Cohesive flow and structured presentation of ideas sit in Criterion C." },
-  { crit: "C", comment: "A standalone paragraph of textbook history breaks the essay's focus and interrupts the comparative line of argument.", reason: "Maintaining sustained analytical focus without off-task digressions is Criterion C." },
+  { crit: "C", comment: "A standalone paragraph of textbook history breaks the essay's focus and interrupts the comparative line of argument.", reason: "Maintaining sustained analytical focus without off-task digressions is Criterion C.", paper: "P2" },
   { crit: "C", comment: "Your conclusion ends abruptly mid-thought without synthesising the conceptual threads built earlier.", reason: "Effective structural cohesion and unified focus across the whole essay belong to Criterion C." },
 
   { crit: "D", comment: "Colloquial phrases such as 'kind of shows' and 'a lot of tension' undercut the authority of your critical voice.", reason: "Appropriate academic register and lexical precision are assessed under Criterion D." },
@@ -60,17 +64,44 @@ const CRIT_CONTEXTS_T1 = [
   "Paper 2 (Comparative Essay)",
 ] as const;
 
+const P2_CONTEXT = "Paper 2 (Comparative Essay)";
+
+/** Contexts under which a feedback comment makes sense (so a two-work comment never appears under Paper 1, etc.). */
+function ctxPool(tag?: CtxTag): string[] {
+  switch (tag) {
+    case "P2":
+      return [P2_CONTEXT];
+    case "P1":
+      return CRIT_CONTEXTS_T1.filter((c) => c !== P2_CONTEXT);
+    case "P1-poetry":
+      return ["Paper 1 (Poetry)"];
+    case "poetry":
+      return ["Paper 1 (Poetry)", P2_CONTEXT];
+    case "drama":
+      return ["Paper 1 (Drama)", P2_CONTEXT];
+    case "prose":
+      return ["Paper 1 (Prose Fiction)", P2_CONTEXT];
+    default:
+      return [...CRIT_CONTEXTS_T1];
+  }
+}
+
+function sharedCtx(a?: CtxTag, b?: CtxTag): string[] {
+  const pb = ctxPool(b);
+  return ctxPool(a).filter((c) => pb.includes(c));
+}
+
 const CRIT_BAND5_PRAISE: FeedbackItem[] = [
   { crit: "A", comment: "Perceptive grasp of subtle ironies and unresolved ambiguity backed by judicious micro-references.", reason: "Perceptive understanding, subtle implications, and well-chosen textual support define Band 5 Criterion A." },
-  { crit: "A", comment: "Persuasive interpretation of both works' implications in relation to the unseen prompt.", reason: "Insightful interpretation of implications in relation to the question defines Band 5 Paper 2 Criterion A." },
-  { crit: "A", comment: "Interrogates the prompt's hidden assumptions convincingly instead of offering a simplistic literal agreement.", reason: "Nuanced critical interpretation of implications and complexity belongs to Criterion A." },
-  { crit: "A", comment: "Sustains compelling conclusions about unspoken psychological motives across both studied works.", reason: "Drawing reasoned, insightful conclusions from textual implications is Criterion A." },
+  { crit: "A", comment: "Persuasive interpretation of both works' implications in relation to the unseen prompt.", reason: "Insightful interpretation of implications in relation to the question defines Band 5 Paper 2 Criterion A.", paper: "P2" },
+  { crit: "A", comment: "Interrogates the prompt's hidden assumptions convincingly instead of offering a simplistic literal agreement.", reason: "Nuanced critical interpretation of implications and complexity belongs to Criterion A.", paper: "P2" },
+  { crit: "A", comment: "Sustains compelling conclusions about unspoken psychological motives across both studied works.", reason: "Drawing reasoned, insightful conclusions from textual implications is Criterion A.", paper: "P2" },
   { crit: "B", comment: "Consistently insightful evaluation of how interlocking syntax, imagery, and structural shifts shape meaning.", reason: "Consistently insightful analysis and evaluation of authorial choices define Band 5 Criterion B." },
-  { crit: "B", comment: "Evaluates convincingly how dramatic staging versus unreliable prose focalisation generates divergent audience sympathy.", reason: "Comparing and evaluating contrasting formal choices across works defines Band 5 Paper 2 Criterion B." },
-  { crit: "B", comment: "Appraises the aesthetic effectiveness of caesura and ironic understatement rather than listing isolated devices.", reason: "Evaluating how effectively textual features construct meaning is Criterion B." },
+  { crit: "B", comment: "Evaluates convincingly how dramatic staging versus unreliable prose focalisation generates divergent audience sympathy.", reason: "Comparing and evaluating contrasting formal choices across works defines Band 5 Paper 2 Criterion B.", paper: "P2" },
+  { crit: "B", comment: "Appraises the aesthetic effectiveness of caesura and ironic understatement rather than listing isolated devices.", reason: "Evaluating how effectively textual features construct meaning is Criterion B.", paper: "poetry" },
   { crit: "B", comment: "Connects micro-level diction seamlessly to macro-level structural pivots to appraise reader impact.", reason: "Evaluative craft synthesis across micro and macro choices is Criterion B." },
-  { crit: "C", comment: "Effectively organised around three progressive conceptual movements that keep the guiding question central.", reason: "Cohesive conceptual architecture and razor-sharp focus define Band 5 Criterion C." },
-  { crit: "C", comment: "Maintains seamless ~50/50 point-by-point comparative balance across every body section.", reason: "Balanced, structured, and focused comparative presentation defines Band 5 Paper 2 Criterion C." },
+  { crit: "C", comment: "Effectively organised around three progressive conceptual movements that keep the guiding question central.", reason: "Cohesive conceptual architecture and razor-sharp focus define Band 5 Criterion C.", paper: "P1" },
+  { crit: "C", comment: "Maintains seamless ~50/50 point-by-point comparative balance across every body section.", reason: "Balanced, structured, and focused comparative presentation defines Band 5 Paper 2 Criterion C.", paper: "P2" },
   { crit: "C", comment: "Cross-links opening motifs with closing structural echoes through organic, cumulative transitions.", reason: "Cohesive conceptual progression across the entire essay belongs to Criterion C." },
   { crit: "C", comment: "Delivers a disciplined synthesis conclusion that deepens the opening thesis without mechanical repetition.", reason: "Unified structural focus and organisation from thesis to conclusion are assessed under Criterion C." },
   { crit: "D", comment: "Very clear, concise, and surgical academic register deploying precise analytical verbs throughout.", reason: "Precise, varied, effective language and academic register define Band 5 Criterion D." },
@@ -298,19 +329,20 @@ export const drills: Drill[] = [
       if (tier === 2) {
         const mode = rng.int(0, 1);
         if (mode === 0) {
-          // Paper 2 score /30 and gap to target
-          const a = rng.int(4, 9);
-          const b = rng.int(4, 9);
+          // Paper 2 score /25 (May 2026 criteria: A5 + B1 5 + B2 5 + C5 + D5)
+          const a = rng.int(2, 5);
+          const b1 = rng.int(2, 5);
+          const b2 = rng.int(2, 5);
           const c = rng.int(2, 5);
           const d = rng.int(3, 5);
-          const total = a + b + c + d;
+          const total = a + b1 + b2 + c + d;
           return {
-            prompt: `A **Paper 2** comparative essay receives **Crit A: ${a}/10**, **Crit B: ${b}/10**, **Crit C: ${c}/5**, and **Crit D: ${d}/5**. Calculate the candidate's total Paper 2 mark out of 30.`,
+            prompt: `A **Paper 2** comparative essay (May 2026 criteria) receives **Crit A: ${a}/5**, **Crit B1: ${b1}/5**, **Crit B2: ${b2}/5**, **Crit C: ${c}/5**, and **Crit D: ${d}/5**. Calculate the candidate's total Paper 2 mark out of 25.`,
             answer: { type: "number", value: total, display: `${total}` },
-            hint: "Paper 2 uses A(10) + B(10) + C(5) + D(5) = 30.",
+            hint: "From May 2026 Paper 2 uses A(5) + B1(5) + B2(5) + C(5) + D(5) = 25.",
             solution: [
-              `Sum all four Paper 2 criteria: ${a} + ${b} + ${c} + ${d} = ${total}/30.`,
-              `Note that Criteria A + B (${a + b}/20) carry two-thirds of Paper 2.`,
+              `Sum all five Paper 2 criteria: ${a} + ${b1} + ${b2} + ${c} + ${d} = ${total}/25.`,
+              `Note that Criteria B1 + B2 (${b1 + b2}/10) carry two-fifths of Paper 2.`,
             ],
           };
         }
@@ -333,45 +365,45 @@ export const drills: Drill[] = [
       // Tier 3: Clean exact weighted SL or HL external exam percentage contribution
       const isHL = rng.bool(0.5);
       if (!isHL) {
-        // SL: P1 (/20, 35%) and P2 (/30, 35%) -> choose multiples so exact integer %!
-        // P1 pct = p1 * 5 (from 12..20 -> 60..100 step 5), P2 pct = p2_m * 10 (p2 in 18,21,24,27,30 -> 60,70,80,90,100)
-        // Wait: 0.35*(p1*5) + 0.35*(p2*10/3) = 0.35 * (p1Pct + p2Pct). Make (p1Pct + p2Pct) a multiple of 20 -> exact integer!
+        // SL: P1 (/20, 35%) and P2 (/25 from May 2026, 35%) -> choose multiples so exact integer %!
+        // P1 pct = p1 * 5 (12..20 -> 60..100), P2 pct = p2 * 4 (p2 in 15,20,25 -> 60,80,100)
+        // 0.35*(p1*5) + 0.35*(p2*4) = 0.35 * (p1Pct + p2Pct). Make (p1Pct + p2Pct) a multiple of 20 -> exact integer!
         const pairs: Array<[number, number]> = [];
         for (const p1 of [12, 14, 16, 18, 20]) {
-          for (const p2 of [18, 21, 24, 27, 30]) {
-            const sumPct = p1 * 5 + (p2 * 10) / 3;
+          for (const p2 of [15, 20, 25]) {
+            const sumPct = p1 * 5 + p2 * 4;
             if (sumPct % 20 === 0) pairs.push([p1, p2]);
           }
         }
         const [p1, p2] = rng.pick(pairs);
         const io = rng.pick([24, 28, 32, 36, 40]); // io/40 -> 60,70,80,90,100 -> * 0.30 is integer!
         const p1Pct = p1 * 5;
-        const p2Pct = (p2 * 10) / 3;
+        const p2Pct = p2 * 4;
         const ioPct = (io * 100) / 40;
         const overall = (35 * p1Pct + 35 * p2Pct + 30 * ioPct) / 100;
         return {
-          prompt: `An **SL** Literature student scores **${p1}/20** on Paper 1 (35%), **${p2}/30** on Paper 2 (35%), and **${io}/40** on the Individual Oral (30%). Calculate their exact weighted overall percentage (%).`,
+          prompt: `An **SL** Literature student scores **${p1}/20** on Paper 1 (35%), **${p2}/25** on Paper 2 (35%), and **${io}/40** on the Individual Oral (30%). Calculate their exact weighted overall percentage (%).`,
           answer: { type: "number", value: overall, display: `${overall}%` },
           hint: "Convert each score to a percentage first, then compute 0.35 × P1% + 0.35 × P2% + 0.30 × IO%.",
           solution: [
-            `Paper 1: ${p1}/20 = ${p1Pct}%; Paper 2: ${p2}/30 = ${p2Pct}%; IO: ${io}/40 = ${ioPct}%.`,
+            `Paper 1: ${p1}/20 = ${p1Pct}%; Paper 2: ${p2}/25 = ${p2Pct}%; IO: ${io}/40 = ${ioPct}%.`,
             `Weighted overall = 0.35(${p1Pct}) + 0.35(${p2Pct}) + 0.30(${ioPct}) = ${overall}%.`,
           ],
         };
       }
-      // HL: P1 (/40, 35%), P2 (/30, 25%), HLE (/20, 20%), IO (/40, 20%)
-      // Keep p1 in {24, 32, 40} (60,80,100% -> *0.35 = 21, 28, 35 exact!), p2 in {18, 24, 30} (60,80,100% -> *0.25 = 15,20,25 exact!), hle in {13..20} (65..100% -> *0.20 = hle exact!), io in {26,28,30,32,34,36,38,40} (*0.20 = io/2 exact!)
+      // HL: P1 (/40, 35%), P2 (/25 from May 2026, 25%), HLE (/20, 20%), IO (/40, 20%)
+      // Keep p1 in {24, 32, 40} (60,80,100% -> *0.35 = 21, 28, 35 exact!), p2 in {15, 20, 25} (60,80,100% -> *0.25 = 15,20,25 exact!), hle in {13..20} (65..100% -> *0.20 = hle exact!), io in {26,28,30,32,34,36,38,40} (*0.20 = io/2 exact!)
       const p1 = rng.pick([24, 32, 40]);
-      const p2 = rng.pick([18, 24, 30]);
+      const p2 = rng.pick([15, 20, 25]);
       const hle = rng.int(13, 20);
       const io = rng.pick([26, 28, 30, 32, 34, 36, 38, 40]);
       const p1Pct = (p1 * 100) / 40;
-      const p2Pct = (p2 * 100) / 30;
+      const p2Pct = p2 * 4;
       const hlePct = hle * 5;
       const ioPct = (io * 100) / 40;
       const overall = (35 * p1Pct + 25 * p2Pct + 20 * hlePct + 20 * ioPct) / 100;
       return {
-        prompt: `**[HL]** A candidate earns **${p1}/40** on Paper 1 (35%), **${p2}/30** on Paper 2 (25%), **${hle}/20** on the HL Essay (20%), and **${io}/40** on the Individual Oral (20%). Calculate their exact weighted overall percentage (%).`,
+        prompt: `**[HL]** A candidate earns **${p1}/40** on Paper 1 (35%), **${p2}/25** on Paper 2 (25%), **${hle}/20** on the HL Essay (20%), and **${io}/40** on the Individual Oral (20%). Calculate their exact weighted overall percentage (%).`,
         answer: { type: "number", value: overall, display: `${overall}%` },
         hint: "Convert each component to a percentage, then apply HL weights: 35% P1, 25% P2, 20% HL Essay, 20% IO.",
         solution: [
@@ -411,7 +443,7 @@ export const drills: Drill[] = [
 
       if (tier === 1) {
         const item = rng.pick(CRIT_FEEDBACK_T1);
-        const ctx = rng.pick(CRIT_CONTEXTS_T1);
+        const ctx = rng.pick(ctxPool(item.paper));
         return {
           prompt: `**${ctx} Examiner Feedback:**\n*"${item.comment}"*\n\nWhich single IB Criterion letter (**A**, **B**, **C**, or **D**) does this feedback directly target?`,
           answer: {
@@ -432,7 +464,7 @@ export const drills: Drill[] = [
         // Mix of Band 5 praise and Band 3 ceiling diagnoses across specific contexts
         const usePraise = rng.bool(0.5);
         const item = rng.pick(usePraise ? CRIT_BAND5_PRAISE : CRIT_FEEDBACK_T1);
-        const ctx = rng.pick(CRIT_CONTEXTS_T1);
+        const ctx = rng.pick(ctxPool(item.paper));
         const label = usePraise ? "Band 5 Moderator Praise" : "Band 3 Ceiling Note";
         return {
           prompt: `**${ctx} — ${label}:**\n*"${item.comment}"*\n\nIdentify the exact IB Criterion letter (**A**, **B**, **C**, or **D**) described here.`,
@@ -452,9 +484,16 @@ export const drills: Drill[] = [
 
       // Tier 3: Contrasting pair (Band 3 failure vs Band 5 upgrade) — diagnose the exact criterion upgraded!
       const band3 = rng.pick(CRIT_FEEDBACK_T1);
-      const matchingPraise = CRIT_BAND5_PRAISE.filter((x) => x.crit === band3.crit);
+      const matchingPraise = CRIT_BAND5_PRAISE.filter(
+        (x) => x.crit === band3.crit && sharedCtx(band3.paper, x.paper).length > 0,
+      );
       const band5 = rng.pick(matchingPraise);
-      const paper = rng.pick(["Paper 1 (20m)", "HL Paper 1 Passage 2 (20m)", "Paper 2 (25m)"]);
+      const shared = sharedCtx(band3.paper, band5.paper);
+      const paper = shared.every((c) => c === P2_CONTEXT)
+        ? "Paper 2 (25m)"
+        : !shared.includes(P2_CONTEXT)
+          ? rng.pick(["Paper 1 (20m)", "HL Paper 1 Passage 2 (20m)"])
+          : rng.pick(["Paper 1 (20m)", "HL Paper 1 Passage 2 (20m)", "Paper 2 (25m)"]);
       return {
         prompt: `**${paper} Moderation Upgrade:**\n- *Draft 1 (Band 3):* "${band3.comment}"\n- *Draft 2 (Band 5):* "${band5.comment}"\n\nWhich single IB Criterion (**A**, **B**, **C**, or **D**) was upgraded from Band 3 to Band 5?`,
         answer: {

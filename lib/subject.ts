@@ -75,8 +75,8 @@ Safety and scope:
   iaTitle: "IB Individual Oral (IA) & HL Essay Coursework Guide",
   cramBanner: "Stop losing easy IB Literature marks: NEVER summarise plot (analyse authorial choices → effect!), organise Paper 1 by conceptual ideas (not line-by-line!), keep Paper 2 comparative in EVERY paragraph, and protect the non-overlap work rule across IO, HL Essay & Paper 2!",
   searchPlaceholder: "Search, e.g. “volta”, “free indirect”, “global issue”, “Paper 2” or “HL Essay”",
-  sitcomSeriesName: "IB Literature Studio (Phase C)",
-  sitcomBlurb: "Narrated IB English A: Literature episodes and vertical Craft Shorts will arrive in Phase C once the Year 9 video batch finishes rendering.",
+  sitcomSeriesName: "IB Literature Studio",
+  sitcomBlurb: "Narrated IB English A: Literature episodes and vertical Craft Shorts are coming soon.",
 } as const;
 
 export const EXAM_PAPERS_META: readonly ExamPaperMeta[] = [
@@ -109,7 +109,7 @@ export const VAULT_QUICK_CARDS: readonly VaultQuickCard[] = [
     badge: "Individual Oral (IA)",
     level: "SL",
     lines: [
-      "**5 Fields:** (1) Culture, identity & community · (2) Beliefs, values & education · (3) Politics, power & justice · (4) Art, creativity & imagination · (5) Science, technology & the environment.",
+      "**5 Fields:** (1) Culture, identity & community · (2) Beliefs, values & education · (3) Politics, power & justice · (4) Art, creativity & the imagination · (5) Science, technology & the environment.",
       "**3 Mandatory IO Tests:** Your Global Issue MUST have (a) **wide-scale significance**, (b) **transnational** reach, and (c) **impact felt in everyday local contexts**.",
       "**Formula:** Narrow broad topic → specific tension/mechanism → human impact (e.g. *How nostalgic domestic rituals disguise intergenerational trauma in displaced families*).",
     ],
