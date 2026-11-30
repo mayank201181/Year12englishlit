@@ -367,7 +367,7 @@ export const morePapers: Paper[] = [
           },
         ],
         commonError:
-          "Writing one disconnected paragraph purely on Poem A and a second on Poem B—or claiming Poem B 'has no form' instead of analysing its deliberate visual lineation, dash caesura, and isolated closing word.",
+          "Writing one disconnected paragraph purely on Poem A and a second on Poem B—or claiming Poem B 'has no form' instead of analysing its deliberate visual lineation, line-end dash, and isolated closing word.",
         hints: [
           "Structure point-by-point across three lenses: (1) Container vs Open Architecture, (2) End-stopped Stasis vs Enjambed Overflow, (3) Sterile Perfection vs Messy Vitality.",
           "Look closely at the single isolated word ending Poem B ('uncounted.')—how does it directly answer Poem A's 'symmetry and row'?",
