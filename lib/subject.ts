@@ -76,7 +76,7 @@ Safety and scope:
   cramBanner: "Stop losing easy IB Literature marks: NEVER summarise plot (analyse authorial choices → effect!), organise Paper 1 by conceptual ideas (not line-by-line!), keep Paper 2 comparative in EVERY paragraph, and protect the non-overlap work rule across IO, HL Essay & Paper 2!",
   searchPlaceholder: "Search, e.g. “volta”, “free indirect”, “global issue”, “Paper 2” or “HL Essay”",
   sitcomSeriesName: "IB Literature Studio",
-  sitcomBlurb: "Narrated IB English A: Literature episodes and vertical Craft Shorts are coming soon.",
+  sitcomBlurb: "Animated IB English A: Literature episodes and vertical Craft Shorts covering close reading, Paper 1, Paper 2, IO, and the HL Essay.",
 } as const;
 
 export const EXAM_PAPERS_META: readonly ExamPaperMeta[] = [
