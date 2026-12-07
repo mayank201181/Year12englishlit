@@ -140,6 +140,66 @@ export const SITCOM_EPISODES: SitcomEpisode[] = [
     "chapters": [],
     "pauses": [],
     "youtubeId": "BuNdUcgYTuM"
+  },
+  {
+    "num": 9,
+    "topicId": "ep1-ia-io-hl-essay",
+    "topicShort": "Year 13 · Individual Oral (IA) & HL Essay",
+    "title": "Ten Minutes, Ten Bullets",
+    "logline": "Dad urges Vani to recycle one novel across her Individual Oral, HL Essay, and Paper 2 and speak from a three-page script about 'love' — so Quill and the Examiner break down strict non-overlap rules, Global Issue design, ten-bullet IO balance, and the fifteen-hundred-word HL Essay cap.",
+    "src": "",
+    "poster": "https://i.ytimg.com/vi/DiypIth_G_8/hqdefault.jpg",
+    "vtt": "",
+    "durationSec": 494,
+    "chapters": [],
+    "pauses": [],
+    "youtubeId": "DiypIth_G_8",
+    "yearLabel": "Year 13"
+  },
+  {
+    "num": 10,
+    "topicId": "ep2-paper1-technique",
+    "topicShort": "Year 13 · Paper 1 Guided Literary Analysis",
+    "title": "Two Passages, One Clock",
+    "logline": "Dad urges Vani to spend ninety minutes perfecting HL Paper 1 Essay One and walk stanza by stanza spotting metaphors — so Quill and the Examiner teach the hard sixty-five-minute stop, three conceptual movements, micro-quotes, and choice-to-effect-to-meaning on Blake's London.",
+    "src": "",
+    "poster": "https://i.ytimg.com/vi/hZp4yrEQBTA/hqdefault.jpg",
+    "vtt": "",
+    "durationSec": 490,
+    "chapters": [],
+    "pauses": [],
+    "youtubeId": "hZp4yrEQBTA",
+    "yearLabel": "Year 13"
+  },
+  {
+    "num": 11,
+    "topicId": "ep3-paper2-technique",
+    "topicShort": "Year 13 · Paper 2 Comparative Essay",
+    "title": "Compare Every Paragraph",
+    "logline": "Dad urges Vani to write two pages retelling Frankenstein, two pages retelling Macbeth, and recycle her HL Essay text — so Quill and the Examiner demolish the block essay and model top-band integrated comparative paragraphs across the updated 25-mark Paper 2 criteria (A, B1, B2, C, D).",
+    "src": "",
+    "poster": "https://i.ytimg.com/vi/qMxtKE2bNCA/hqdefault.jpg",
+    "vtt": "",
+    "durationSec": 512,
+    "chapters": [],
+    "pauses": [],
+    "youtubeId": "qMxtKE2bNCA",
+    "yearLabel": "Year 13"
+  },
+  {
+    "num": 12,
+    "topicId": "ep4-exam-day-plan",
+    "topicShort": "Year 13 · Final Revision & Exam Day Plan",
+    "title": "Final Draft Ready",
+    "logline": "Dad orders Vani to memorise twenty-line soliloquies from only two books and skip unseen Paper 1 practice — so Quill and the Examiner map a six-week DP2 revision plan, Learner Portfolio non-overlap pool, micro-quote structural grid, sixty-five-minute unseen drills, and the exam-day planning routine.",
+    "src": "",
+    "poster": "https://i.ytimg.com/vi/ulMXp8Y94cM/hqdefault.jpg",
+    "vtt": "",
+    "durationSec": 472,
+    "chapters": [],
+    "pauses": [],
+    "youtubeId": "ulMXp8Y94cM",
+    "yearLabel": "Year 13"
   }
 ];
 
