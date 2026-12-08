@@ -1,0 +1,556 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Focus the Lens",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 72.036,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 12.099,
+     "cap": "IB Lit Seminar L1, Singapore. Episode 6: **The 7 Central Concepts & Global Issues** (**IO: SL 30% / HL 20%** · **HL Essay [HL]**).",
+     "who": "narr"
+    },
+    {
+     "id": "claire1",
+     "start": 12.379,
+     "end": 27.653,
+     "cap": "**Claire:** Ready, Dr Rao! \"This poem explores the IB concepts of Identity and Culture through imagery and metaphors.\" My Global Issue is \"Politics, power and justice\" — 46-line marked extracts, 7 minutes on Work 1!",
+     "who": "claire"
+    },
+    {
+     "id": "rao1",
+     "start": 27.933,
+     "end": 38.067,
+     "cap": "**Dr Rao:** Concept name-dropping, confusing a Field of Inquiry with a Global Issue, oversized marked extracts, and starving Work 2. Focus the lens, Claire!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "motif1",
+     "start": 38.347,
+     "end": 45.643,
+     "cap": "**Motif:** The **7 Central Concepts** are **verbs in disguise** — active analytical lenses tying craft to conceptual tension!",
+     "who": "motif"
+    },
+    {
+     "id": "voice1",
+     "start": 45.923,
+     "end": 53.24,
+     "cap": "**Voice:** The **5 Fields** are springboards only — every Global Issue must be **wide-scale**, **transnational**, and felt in **everyday local contexts**!",
+     "who": "voice"
+    },
+    {
+     "id": "folio1",
+     "start": 53.52,
+     "end": 63.163,
+     "cap": "**Folio:** Pair **1 English + 1 translated work**: clean extracts **≤40 lines**, **≤10 bullets**, **10 min + 5 min Q&A**, **40 marks**, zero overlap!",
+     "who": "folio"
+    },
+    {
+     "id": "claire2",
+     "start": 63.443,
+     "end": 66.579,
+     "cap": "**Claire:** Stop the recorder — pass scissors and two unmarked sheets!",
+     "who": "claire"
+    },
+    {
+     "id": "title",
+     "start": 66.859,
+     "end": 70.336,
+     "cap": "**CLOSE READING CRISIS** — Episode 6: Focus the Lens.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "concepts",
+   "title": "6.1 The 7 Central Concepts as lenses",
+   "short": "6.1 7 Concepts",
+   "card": true,
+   "start": 72.036,
+   "end": 199.0,
+   "lines": [
+    {
+     "id": "drafts",
+     "start": 73.836,
+     "end": 96.279,
+     "cap": "**Dr Rao:** Draft A — **\"This poem explores the IB concepts of Identity and Culture through imagery and metaphors.\"** — stalls in Band 2. Draft B — **\"By juxtaposing untranslated culinary nouns with fragmented English syntax, the speaker constructs hybrid identity not as harmony, but as an ongoing act of linguistic negotiation.\"** — hits Band 5!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "wheel1",
+     "start": 96.559,
+     "end": 112.409,
+     "cap": "**Motif:** Make all **7 Concepts** active **how** lenses! **Identity** (selfhood, pronouns), **Culture** (customs, heritage), **Creativity** (form-breaking, **metafiction** — self-aware craft), and **Communication** (**subtext** — unspoken meaning — silences, translation gaps).",
+     "who": "motif"
+    },
+    {
+     "id": "wheel2",
+     "start": 112.689,
+     "end": 127.665,
+     "cap": "**Voice:** Complete the wheel: **Perspective** (**focalisation** — whose eyes filter events — free indirect discourse), **Transformation** (structural **volta** or turn, tragic **peripeteia** or reversal), and **Representation** (how language selectively mediates reality).",
+     "who": "voice"
+    },
+    {
+     "id": "pairs",
+     "start": 127.945,
+     "end": 142.068,
+     "cap": "**Dr Rao:** Split close pairs! **Perspective** is the **camera angle** (vantage point); **Representation** is the **painted canvas** (how language constructs reality). **Identity** targets **selfhood**; **Culture** maps the **social ecosystem**!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "roy",
+     "start": 142.348,
+     "end": 155.383,
+     "cap": "**Voice:** Depicting domestic workers only via employers' clipped remarks (like Arundhati Roy's The God of Small Things, example text): **Perspective** probes restricted focalisation; **Representation** probes structural erasure!",
+     "who": "voice"
+    },
+    {
+     "id": "upgrade",
+     "start": 155.663,
+     "end": 176.569,
+     "cap": "**Claire:** Upgrade **\"This play deals with Communication and Representation.\"** using ONE concept and **stichomythia** (rapid alternating dialogue): **\"How does the playwright juxtapose amplified state broadcasts with clipped whispered dialogue and stage silences to expose communication as an instrument of both coercion and quiet resistance?\"**",
+     "who": "claire"
+    },
+    {
+     "id": "formula",
+     "start": 176.849,
+     "end": 187.473,
+     "cap": "**Folio:** Formula: **Authorial Choice + Active Verb + 1 Concept + Tension**! Anchor your **1,200–1,500 word HL Essay [HL]** to ONE concept — and spot **form resisting content**!",
+     "who": "folio"
+    },
+    {
+     "id": "hook",
+     "start": 187.753,
+     "end": 198.1,
+     "cap": "**Claire:** Mnemonic: **\"I Can Create Clear, Persuasive Textual Readings\"** — **I**dentity, **C**ulture, **C**reativity, **C**ommunication, **P**erspective, **T**ransformation, **R**epresentation!",
+     "who": "claire"
+    }
+   ]
+  },
+  {
+   "id": "fields",
+   "title": "6.2 The 5 IB Fields of Inquiry",
+   "short": "6.2 5 Fields",
+   "card": true,
+   "start": 199.0,
+   "end": 280.223,
+   "lines": [
+    {
+     "id": "trap",
+     "start": 200.8,
+     "end": 213.173,
+     "cap": "**Dr Rao:** Starting with **\"My Global Issue today is Politics, power and justice.\"** caps Criteria A & C instantly — a **Field of Inquiry** is a brainstorming compass, NEVER a final Global Issue!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "compass1",
+     "start": 213.453,
+     "end": 226.573,
+     "cap": "**Folio:** **5 Fields!** **1. Culture, identity & community** (belonging, migration, class, language). **2. Beliefs, values & education** (faith, hypocrisy, schooling). **3. Politics, power & justice** (censorship, rights, law).",
+     "who": "folio"
+    },
+    {
+     "id": "compass2",
+     "start": 226.853,
+     "end": 238.459,
+     "cap": "**Motif:** **4. Art, creativity & the imagination** (storytelling, dissent). **5. Science, technology & the environment** (ecology, surveillance). They are **non-exhaustive** and **overlap**!",
+     "who": "motif"
+    },
+    {
+     "id": "hybrid",
+     "start": 238.739,
+     "end": 250.792,
+     "cap": "**Dr Rao:** Hybrids shine! Pairing an English dystopia with a translated play about a poisoned river (like Ibsen's An Enemy of the People, example text) bridges **Field 5** and **Field 3**!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "field24",
+     "start": 251.072,
+     "end": 264.043,
+     "cap": "**Voice:** Patriarchal schooling equating girls' silence with moral virtue anchors **Field 2** (∩ Field 1). Banned journalism plus exiled poetry preserving memory anchors **Field 4** — fuelling Criterion B on poetic form!",
+     "who": "voice"
+    },
+    {
+     "id": "strategy",
+     "start": 264.323,
+     "end": 272.941,
+     "cap": "**Claire:** Tag Learner Portfolio notes **F1–F5**, and never waste 45 seconds reciting Field names — zero bonus marks!",
+     "who": "claire"
+    },
+    {
+     "id": "hook",
+     "start": 273.221,
+     "end": 279.323,
+     "cap": "**Folio:** Lock all five compass points with **C-B-P-A-S**: **C**ulture, **B**eliefs, **P**olitics, **A**rt, **S**cience!",
+     "who": "folio"
+    }
+   ]
+  },
+  {
+   "id": "funnel",
+   "title": "6.3 Narrowing funnel & 3 IB gates",
+   "short": "6.3 3-Gate Funnel",
+   "card": true,
+   "start": 280.223,
+   "end": 403.88,
+   "lines": [
+    {
+     "id": "gates",
+     "start": 282.023,
+     "end": 293.116,
+     "cap": "**Dr Rao:** **3 mandatory IB gates:** **1. Wide-scale significance** (not a missing watch); **2. Transnational** (across borders and eras); **3. Everyday local contexts** (daily homes, schools, speech)!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "test3",
+     "start": 293.396,
+     "end": 310.996,
+     "cap": "**Claire:** **\"Gender inequality\"** is too broad. **\"The collapse of the 1929 Wall Street stock market in New York\"** fails **transnational**! Only **\"How expectations of domestic self-sacrifice pressure women into silencing personal ambition within ordinary households\"** clears all three!",
+     "who": "claire"
+    },
+    {
+     "id": "funnel",
+     "start": 311.276,
+     "end": 326.188,
+     "cap": "**Motif:** **4-Stage Funnel**: Field (Politics, Power & Justice) → Broad Theme (Authoritarian control) → Mechanism (State surveillance in private homes) → Sharp Issue: **how institutional surveillance erodes trust and speech inside everyday families**!",
+     "who": "motif"
+    },
+    {
+     "id": "diagnose",
+     "start": 326.468,
+     "end": 349.401,
+     "cap": "**Dr Rao:** **\"Power and corruption\"** (broad), **\"Apartheid pass-book laws in 1960s Johannesburg\"** (not transnational), **\"How global diplomatic summits fail to resolve multilateral trade imbalances\"** (no local feel). Repaired: **\"How state-enforced bureaucracy and movement controls strip marginalised individuals of dignity and freedom in everyday public and domestic spaces.\"**",
+     "who": "dr_rao"
+    },
+    {
+     "id": "blueprint",
+     "start": 349.681,
+     "end": 359.879,
+     "cap": "**Folio:** **15–25 words:** **How [mechanism] + [active verb: erodes, distorts] + [human impact] + [everyday local contexts]**. Pass **Two-Continent Swap** and **Kitchen-Table** tests!",
+     "who": "folio"
+    },
+    {
+     "id": "goldilocks",
+     "start": 360.159,
+     "end": 375.348,
+     "cap": "**Voice:** Never **over-narrow** into plot lock! Forging a bank loan in 1879 Norway (Ibsen's A Doll's House, example text) breaks Work 2 — whereas hidden macaroons show local power, like Atwood's The Handmaid's Tale paired with Sophocles' Antigone (example texts)!",
+     "who": "voice"
+    },
+    {
+     "id": "stress",
+     "start": 375.628,
+     "end": 393.313,
+     "cap": "**Claire:** Goldilocks winner: **\"How social pressure to maintain outward moral respectability drives individuals to conceal trauma within tight-knit communities.\"** Transnational (fitting García Márquez's Chronicle of a Death Foretold, example text) and rich in dinner-table subtext!",
+     "who": "claire"
+    },
+    {
+     "id": "disagree",
+     "start": 393.593,
+     "end": 402.98,
+     "cap": "**Dr Rao:** Works never need to agree! Contrasting tragic resignation with satiric defiance earns Band-5 insight on Criteria A and B!",
+     "who": "dr_rao"
+    }
+   ]
+  },
+  {
+   "id": "extracts",
+   "title": "6.4 Pairing works, extracts & rules",
+   "short": "6.4 Extracts & Rules",
+   "card": true,
+   "start": 403.88,
+   "end": 502.809,
+   "lines": [
+    {
+     "id": "prompt",
+     "start": 405.68,
+     "end": 418.416,
+     "cap": "**Dr Rao:** Official prompt: **\"Examine the ways in which the global issue of your choice is presented through the content and form of two of the works that you have studied.\"** Mandatory: **1 English + 1 translated work**!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "rules",
+     "start": 418.696,
+     "end": 432.904,
+     "cap": "**Folio:** Bring two **clean, unmarked** extracts (**≤40 lines**, numbered) plus **≤10 bullet cues** (~15–25 words, never paragraphs!). For poetry (like Wisława Szymborska, example text), one ≤40-line poem is the extract and 3–4 poems anchor the whole work!",
+     "who": "folio"
+    },
+    {
+     "id": "nonoverlap",
+     "start": 433.184,
+     "end": 451.275,
+     "cap": "**Dr Rao:** **Non-Overlap Rule:** zero IO reuse in **Paper 2** or **HL Essay [HL]**! **SL (30% IO)** studies ≥**7 works**; **HL (20% IO + 20% HL Essay)** studies ≥**10**. With **13 HL works**, locking 2 IO + 1 HL Essay leaves **13 − 2 − 1 = 10** for Paper 2!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "density",
+     "start": 451.555,
+     "end": 468.28,
+     "cap": "**Motif:** Look for **stylistic density** (compare Lorca's The House of Bernarda Alba, example text): **Extract 1 (38 lines)** recaps a funeral in flat exposition; **Extract 2 (34 lines)** stages rigid seating (**proxemics** — stage spacing), clinking cutlery (**aural staging**), **subtext**, and lighting cues!",
+     "who": "motif"
+    },
+    {
+     "id": "density2",
+     "start": 468.56,
+     "end": 477.264,
+     "cap": "**Claire:** Both stay ≤40 lines, yet **Extract 2** floods Criterion B with dramatic craft and zooms straight out to the play's climactic rupture!",
+     "who": "claire"
+    },
+    {
+     "id": "translate",
+     "start": 477.544,
+     "end": 493.629,
+     "cap": "**Voice:** Never treat Work 2 as transparent English! Kafka's The Metamorphosis (example text) opens with **Ungeziefer** — **'monstrous vermin'**, **'gigantic insect'**, or **'monstrous cockroach'**. Analysing translator word choice and **register** (formality and tone) elevates Criterion B on **Representation**!",
+     "who": "voice"
+    },
+    {
+     "id": "portfolio",
+     "start": 493.909,
+     "end": 501.909,
+     "cap": "**Folio:** Tag Learner Portfolio texts with Concepts and Fields early so non-overlapping IO, HL Essay [HL], and Paper 2 choices emerge naturally!",
+     "who": "folio"
+    }
+   ]
+  },
+  {
+   "id": "balance",
+   "title": "6.5 15-minute IO balance & Q&A",
+   "short": "6.5 IO Timing",
+   "card": true,
+   "start": 502.809,
+   "end": 588.341,
+   "lines": [
+    {
+     "id": "marks",
+     "start": 504.609,
+     "end": 519.201,
+     "cap": "**Dr Rao:** **40 marks**, equal 25% each: **Crit A (10)** understanding; **Crit B (10)** authorial choices; **Crit C (10)** focus & balance; **Crit D (10)** clear, persuasive spoken register!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "stopwatch",
+     "start": 519.481,
+     "end": 530.596,
+     "cap": "**Folio:** **15 minutes total** (**10 min talk + 5 min Q&A**): **0:45 Intro** → **~4:15 Work 1 (English)** → **~4:15 Work 2 (Translated)** → **0:45 Synthesis**!",
+     "who": "folio"
+    },
+    {
+     "id": "double",
+     "start": 530.876,
+     "end": 544.295,
+     "cap": "**Motif:** Guard **Double Balance**! First, **50/50 work parity** — past **5:05** on Work 1, trim! Second, inside EACH work, split **~2:30 (~60%)** extract close-reading (micro) and **~1:45 (~40%)** **whole-work** arcs (macro)!",
+     "who": "motif"
+    },
+    {
+     "id": "studentxy",
+     "start": 544.575,
+     "end": 560.063,
+     "cap": "**Claire:** Student X brings 45-line plot extracts, talks **7 min** on Work 1 and **2.5** on Work 2, stalling near **23/40**. Student Y uses dense 36-line extracts, **4:15 / 4:15** balance, ending at **9:50** (~**37/40**)!",
+     "who": "claire"
+    },
+    {
+     "id": "outline",
+     "start": 560.343,
+     "end": 569.473,
+     "cap": "**Folio:** Symmetrical **10-bullet map**: **1** Intro + **3** W1 Extract + **1** W1 Whole + **3** W2 Extract + **1** W2 Whole + **1** Synthesis = **10 bullets**!",
+     "who": "folio"
+    },
+    {
+     "id": "notp2",
+     "start": 569.753,
+     "end": 579.716,
+     "cap": "**Dr Rao:** **The IO is NOT Paper 2!** Symmetrical Work 1 → Work 2 with crisp intro, transition, and synthesis scores Band 5 on Criterion C!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "qa",
+     "start": 579.996,
+     "end": 587.441,
+     "cap": "**Voice:** Treat **5-minute teacher Q&A** as a bonus round! Teachers probe to lift Criteria A & B with missed endings, motifs, or translation nuances!",
+     "who": "voice"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 588.341,
+   "end": 669.375,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 590.141,
+     "end": 594.259,
+     "cap": "**Dr Rao:** Three memory hooks and six examiner traps — lock these in.",
+     "who": "dr_rao"
+    },
+    {
+     "id": "hooks",
+     "start": 594.539,
+     "end": 612.779,
+     "cap": "**Claire:** **7 Concepts:** \"I Can Create Clear, Persuasive Textual Readings\"! **5 Fields:** **C-B-P-A-S**! **Gates & IO:** **W-T-L + 40-10-10-5-40** (Wide-scale, Transnational, Local · ≤40 lines, ≤10 bullets, 10m + 5m, 40 marks)!",
+     "who": "claire"
+    },
+    {
+     "id": "t1",
+     "start": 613.059,
+     "end": 622.275,
+     "cap": "**Motif:** Trap 1: Concept buzzwords or naming a **Field of Inquiry** as your Global Issue! Pair ONE concept with craft and pass all 3 IB gates!",
+     "who": "motif"
+    },
+    {
+     "id": "t2",
+     "start": 622.555,
+     "end": 630.725,
+     "cap": "**Voice:** Trap 2: Country, date, or plot lock-in (1929 New York, 1879 Norway) breaking **transnational** reach! Pass Two-Continent and Kitchen-Table tests!",
+     "who": "voice"
+    },
+    {
+     "id": "t3",
+     "start": 631.005,
+     "end": 639.24,
+     "cap": "**Motif:** Trap 3: **>40-line**, marked, or flat exposition extracts! Bring clean, numbered ≤40-line passages dense with craft!",
+     "who": "motif"
+    },
+    {
+     "id": "t4",
+     "start": 639.52,
+     "end": 649.077,
+     "cap": "**Dr Rao:** Trap 4: Seven minutes on Work 1 or skipping the **whole work**! Guard **Double Balance**: ~4:15 each (~2:30 extract + ~1:45 whole)!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "t5",
+     "start": 649.357,
+     "end": 658.168,
+     "cap": "**Folio:** Trap 5: Scripting 600 words or ignoring translation! Keep concise 15–25 word cues and analyse translator choices!",
+     "who": "folio"
+    },
+    {
+     "id": "t6",
+     "start": 658.448,
+     "end": 668.475,
+     "cap": "**Voice:** Trap 6: One-word Q&A answers or breaking **Non-Overlap** across IO, **HL Essay [HL]**, and Paper 2! Plan your 7+ (SL) or 10+ (HL) works early!",
+     "who": "voice"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 669.375,
+   "end": 811.876,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 671.175,
+     "end": 677.255,
+     "cap": "**Claire:** Five rapid Concepts and Global Issues questions! Call out each answer before the timer closes.",
+     "who": "claire"
+    },
+    {
+     "id": "q1",
+     "start": 677.535,
+     "end": 686.708,
+     "cap": "**Voice:** Question 1: Which ONE of the 7 Concepts best fits free indirect discourse and an unreliable retrospective narrator destabilising moral judgement?",
+     "who": "voice"
+    },
+    {
+     "id": "a1",
+     "start": 690.988,
+     "end": 697.132,
+     "cap": "**Voice:** **Perspective!** Those choices filter events through one vantage point — whereas **Representation** shapes reality.",
+     "who": "voice"
+    },
+    {
+     "id": "q2",
+     "start": 697.412,
+     "end": 705.561,
+     "cap": "**Folio:** Question 2: Patriarchal schooling equating girls' silence with moral virtue anchors which numbered IB Field of Inquiry (1 to 5)?",
+     "who": "folio"
+    },
+    {
+     "id": "a2",
+     "start": 709.841,
+     "end": 715.9,
+     "cap": "**Folio:** **Field 2: Beliefs, values and education** (intersecting Field 1: Culture, identity and community)!",
+     "who": "folio"
+    },
+    {
+     "id": "q3",
+     "start": 716.18,
+     "end": 727.124,
+     "cap": "**Motif:** Question 3: **\"The impact of the 1917 Russian Revolution on St Petersburg bread queues.\"** Which mandatory IB Global Issue property does this violate?",
+     "who": "motif"
+    },
+    {
+     "id": "a3",
+     "start": 731.404,
+     "end": 737.719,
+     "cap": "**Motif:** **Transnational reach!** Locking the issue to 1917 Russia breaks cross-border transferability!",
+     "who": "motif"
+    },
+    {
+     "id": "q4",
+     "start": 737.999,
+     "end": 751.567,
+     "cap": "**Dr Rao:** Question 4: An **HL** student studies **13 works**, locks **2** for IO (**HL 20% / SL 30%**) and **1** for the HL Essay. How many works remain for Paper 2?",
+     "who": "dr_rao"
+    },
+    {
+     "id": "a4",
+     "start": 755.847,
+     "end": 761.692,
+     "cap": "**Dr Rao:** **10 works!** Under non-overlap, **13 − 2 − 1 = 10** distinct works remain for Paper 2!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "q5",
+     "start": 761.972,
+     "end": 770.825,
+     "cap": "**Folio:** Question 5: Unpack **40-10-10-5-40** for the Individual Oral — max lines, max bullets, talk minutes, Q&A minutes, and total marks!",
+     "who": "folio"
+    },
+    {
+     "id": "a5",
+     "start": 775.105,
+     "end": 785.153,
+     "cap": "**Claire:** **≤40 lines** per unmarked extract, **≤10 bullets**, **10 min** talk, **5 min** Q&A, and **40 marks** (**A10, B10, C10, D10**)!",
+     "who": "claire"
+    },
+    {
+     "id": "outro",
+     "start": 785.433,
+     "end": 791.705,
+     "cap": "**Dr Rao:** Crisp conceptual focus! Open **Practise** for drills, flashcards, and AI-marked commentary.",
+     "who": "dr_rao"
+    },
+    {
+     "id": "sting1",
+     "start": 791.985,
+     "end": 801.372,
+     "cap": "**Folio:** Five out of five, Claire! Clean 34-line extracts, 4:15 / 4:15 balance, zero overlap — genuine Band 5 Global Issue architecture!",
+     "who": "folio"
+    },
+    {
+     "id": "sting2",
+     "start": 801.652,
+     "end": 810.676,
+     "cap": "**Claire:** Wait — I nearly wrote Culture as my Global Issue on this card! Narrowing fast — see you in Episode 7: Paper 1 and Paper 2 Mastery!",
+     "who": "claire"
+    }
+   ]
+  }
+ ],
+ "total": 811.876
+}

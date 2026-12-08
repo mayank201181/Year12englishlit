@@ -1,0 +1,542 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Beat the Clock",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 76.111,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 16.259,
+     "cap": "IB Lit Seminar L1, Singapore. External exams carry **70% at SL** (Paper 1: 35%, Paper 2: 35%) and **60% at HL** (Paper 1: 35%, Paper 2: 25%).",
+     "who": "narr"
+    },
+    {
+     "id": "claire1",
+     "start": 16.539,
+     "end": 29.851,
+     "cap": "**Claire:** Timed mocks done, Dr Rao! Started Paper 1 at minute two, spent 85 minutes on HL Passage 1, wrote a block Paper 2 reusing my IO novel, and wrote \"This shows\" nine times!",
+     "who": "claire"
+    },
+    {
+     "id": "rao1",
+     "start": 30.131,
+     "end": 40.349,
+     "cap": "**Dr Rao:** Chronological paraphrase, HL timing collapse, an illegal IO overlap, and Band 3 filler in one breath, Claire. Plan before pen!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "motif1",
+     "start": 40.629,
+     "end": 49.056,
+     "cap": "**Motif:** Guard your first **15 minutes** with **C-A-M-T**: **Cold read**, **Annotate** the guiding question, **Map 3 movements**, and draft a **Thesis**!",
+     "who": "motif"
+    },
+    {
+     "id": "voice1",
+     "start": 49.336,
+     "end": 57.955,
+     "cap": "**Voice:** On **HL Paper 1** (2h 15m, **BOTH** passages), hit the **65 + 65 + 5** hard stop and switch **form toolkits** at minute 65!",
+     "who": "voice"
+    },
+    {
+     "id": "folio1",
+     "start": 58.235,
+     "end": 67.024,
+     "cap": "**Folio:** On closed-book **Paper 2** (1h 45m, **25 marks** from May 2026), obey **Non-Overlap** and weave both works **point-by-point**!",
+     "who": "folio"
+    },
+    {
+     "id": "claire2",
+     "start": 67.304,
+     "end": 70.696,
+     "cap": "**Claire:** Stop the clock — hand me a stopwatch and a blank plan sheet!",
+     "who": "claire"
+    },
+    {
+     "id": "title",
+     "start": 70.976,
+     "end": 74.411,
+     "cap": "**CLOSE READING CRISIS** — Episode 7: Beat the Clock.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "title": "7.1 Paper 1: SL blueprint & 15-min plan",
+   "short": "7.1 P1 Planning",
+   "card": true,
+   "start": 76.111,
+   "end": 190.208,
+   "lines": [
+    {
+     "id": "blueprint",
+     "start": 77.911,
+     "end": 93.74,
+     "cap": "**Dr Rao:** **SL Paper 1** runs **1h 15m (75m)**, **20 marks** (A5, B5, C5, D5), **35%** of SL. Pick **1 of 2 unseen passages** from two literary forms — **15m plan + 55m write + 5m check**!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "gqsplit",
+     "start": 94.02,
+     "end": 107.652,
+     "cap": "**Motif:** Split the **guiding question** (an examiner prompt targeting a formal focus) into **craft anchor** (the how) and **conceptual inquiry** (the so what). Alternative formal lenses are allowed, yet the printed prompt locks Criterion C fast!",
+     "who": "motif"
+    },
+    {
+     "id": "clock",
+     "start": 107.932,
+     "end": 121.223,
+     "cap": "**Folio:** Run **C-A-M-T** across **15 minutes**: **0–4m Cold Read** for tension and shift; **4–9m Annotate** 3–4 craft clusters; **9–13m Map 3 movements**; **13–15m Thesis & topic sentences**!",
+     "who": "folio"
+    },
+    {
+     "id": "harbour",
+     "start": 121.503,
+     "end": 140.575,
+     "cap": "**Claire:** Read unseen verse (The Harbour Clerk's Ledger): **\"Four columns ruled in iron-gall: hull, tonnage, cargo, fee. / I press the nib until the brass clicks flat against the page. / Outside, salt-wind unspools the rope; a gull splits harbour fog; / I fold a strip of cedar bark inside the margin's crease.\"**",
+     "who": "claire"
+    },
+    {
+     "id": "arch",
+     "start": 140.855,
+     "end": 159.543,
+     "cap": "**Dr Rao:** **Candidate A** goes Line 1, 2, 3, 4 — chronological tours cap **Criterion C**! **Candidate B** builds **3 conceptual movements** — clerical containment (L1–2), maritime intrusion (L3), and clandestine subversion (L4 answering L1) — hitting Band 5!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "thesis",
+     "start": 159.823,
+     "end": 174.265,
+     "cap": "**Motif:** Band 5 Thesis: **While [surface order], the writer deploys [interlocking craft] to expose [deeper tension]**. Open paragraphs conceptually — like **paratactic** (short, unsubordinated) listing mimicking institutional control!",
+     "who": "motif"
+    },
+    {
+     "id": "watch",
+     "start": 174.545,
+     "end": 189.308,
+     "cap": "**Voice:** On unseen prose (The Watchmaker's Apprentice), group **\"strict clockwise order\"** and **\"Precision outlives weather,\"** as armour; **\"grey smudge\"** and **\"seventh clock above the cellar door\"** as grief; **\"dry snap\"** and **\"like a border stone\"** as boundary — with **2–5 word micro-quotations**!",
+     "who": "voice"
+    }
+   ]
+  },
+  {
+   "id": "hlswitch",
+   "title": "7.2 HL Paper 1: 65+65+5 & form switch",
+   "short": "7.2 HL P1 [HL]",
+   "card": true,
+   "start": 190.208,
+   "end": 300.764,
+   "lines": [
+    {
+     "id": "hlblue",
+     "start": 192.008,
+     "end": 206.557,
+     "cap": "**Dr Rao:** **[HL ONLY]** **HL Paper 1** runs **2h 15m (135m)**, **35%** of HL, with **NO choice**. Analyse **BOTH** unseen passages from **two literary forms** — **2 × 20 = 40 marks**!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "diminish",
+     "start": 206.837,
+     "end": 225.035,
+     "cap": "**Claire:** **Candidate X** spends **85m** for **18/20** on Poetry, leaving **50m** unplanned for Drama (**11/20**) → **29/40**! **Candidate Y** stops at **65m** (**16/20**), plans Essay 2 (**17/20**) → **33/40**!",
+     "who": "claire"
+    },
+    {
+     "id": "budget",
+     "start": 225.315,
+     "end": 240.952,
+     "cap": "**Folio:** Obey **65 · 65 · 5 — Stop, Switch, Synthesise**! Starting at **09:00**: Essay 1 hits **HARD STOP at 65m (10:05)**; Essay 2 plans until **80m (10:20)**, writes to **11:10**, leaving **5m buffer (11:15)**!",
+     "who": "folio"
+    },
+    {
+     "id": "toolkits",
+     "start": 241.232,
+     "end": 259.344,
+     "cap": "**Motif:** Switch toolkits at minute 65! **Poetry**: metre, **caesura** (mid-line pause), **enjambment** (run-on line), **volta** (turn). **Drama**: **proxemics** (stage spacing), props, **subtext** (unspoken meaning). **Prose**: **focalisation** (viewpoint), **free indirect discourse** (inner voice). **Non-Fiction**: persona & rhetoric!",
+     "who": "motif"
+    },
+    {
+     "id": "drama1",
+     "start": 259.624,
+     "end": 271.4,
+     "cap": "**Voice:** Switch Poetry → Drama! Nora folds a ferry timetable as Arjun stops **\"two metres short\"**: **\"The landlord signed the release.\"** — **\"Good. Then the kettle won't need descaling.\"** — **\"[Pause. The fluorescent tube hums louder.]\"**",
+     "who": "voice"
+    },
+    {
+     "id": "drama2",
+     "start": 271.68,
+     "end": 285.824,
+     "cap": "**Dr Rao:** Picture the 3D stage! Map **3 Drama movements**: (1) **proxemics** and flickering light; (2) folded timetable versus unsealed box; (3) kettle evasion plus humming pause exposing unspoken rupture!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "fatigue",
+     "start": 286.104,
+     "end": 299.864,
+     "cap": "**Folio:** Beat minute-80 fatigue: pick passage order intentionally, breathe 30 seconds at minute 65, NEVER skip Essay 2's 15m plan — balanced **16 + 16 = 32/40** crushes 18 + 11!",
+     "who": "folio"
+    }
+   ]
+  },
+  {
+   "id": "rules",
+   "title": "7.3 Paper 2: rules, non-overlap & C-A-F-E",
+   "short": "7.3 P2 Rules",
+   "card": true,
+   "start": 300.764,
+   "end": 400.205,
+   "lines": [
+    {
+     "id": "p2blue",
+     "start": 302.564,
+     "end": 319.801,
+     "cap": "**Dr Rao:** **Paper 2 (SL & HL)** lasts **1h 45m (105m)**, strictly **closed book**! Pick **1 of 4 unseen prompts** comparing **2 studied works**. Weight: **SL 35% · HL 25%** (HL also sits the 20% HL Essay).",
+     "who": "dr_rao"
+    },
+    {
+     "id": "marks25",
+     "start": 320.081,
+     "end": 338.193,
+     "cap": "**Folio:** From **May 2026**, Paper 2 totals **25 marks**: **Crit A (5)** understanding; **Crit B1 (5)** analysis & evaluation; **Crit B2 (5)** comparative analysis; **Crit C (5)** organisation; **Crit D (5)** language. **B1 + B2 = 40%!**",
+     "who": "folio"
+    },
+    {
+     "id": "firewall",
+     "start": 338.473,
+     "end": 355.817,
+     "cap": "**Dr Rao:** Guard **Non-Overlap**! **SL** locks **2 IO works** (min 7 → ≥**5** left). **HL** locks **2 IO + 1 HL Essay** (min 10 → ≥**7**; with **13 works**, **13 − 2 − 1 = 10** eligible!). Prep **3 versatile works**!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "cafe1",
+     "start": 356.097,
+     "end": 371.201,
+     "cap": "**Motif:** Spend **15 minutes** on **C-A-F-E**! **C — Command**: **\"To what extent...\"** weighs limits (no binary yes/no); **\"Discuss how and to what effect...\"** links craft to impact. **A — Assumptions**: unpack abstract nouns and contest words like often or inevitably!",
+     "who": "motif"
+    },
+    {
+     "id": "cafe2",
+     "start": 371.481,
+     "end": 381.977,
+     "cap": "**Folio:** **F — Form divergence**: build a 3–4 angle **Comparative T-Matrix** showing where both works **converge AND diverge** in craft! **E — Evidence**: map closed-book proof for both works!",
+     "who": "folio"
+    },
+    {
+     "id": "closed",
+     "start": 382.257,
+     "end": 386.652,
+     "cap": "**Claire:** Wait — closed book?! Must I memorise giant soliloquies word-for-word?",
+     "who": "claire"
+    },
+    {
+     "id": "toolkit",
+     "start": 386.932,
+     "end": 399.305,
+     "cap": "**Voice:** Never dump long speeches! Drill **12–15 micro-quotations (2–6 words)**, **structural pivots** (opening, climax, ending), and **craft signatures** — paced **15m matrix + 80m essay + 10m audit**!",
+     "who": "voice"
+    }
+   ]
+  },
+  {
+   "id": "weave",
+   "title": "7.4 Paper 2: integrated A↔B weave",
+   "short": "7.4 P2 Weave",
+   "card": true,
+   "start": 400.205,
+   "end": 496.233,
+   "lines": [
+    {
+     "id": "trap",
+     "start": 402.005,
+     "end": 417.28,
+     "cap": "**Dr Rao:** **Candidate A** writes 3 pages on Work 1, adds **\"Similarly, in Work 2...\"**, then 3 pages on Work 2 — that **block-by-block** trap caps Criteria A, B2, and C! Band 5 weaves both works **point-by-point** in **50/50** balance!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "prompt",
+     "start": 417.56,
+     "end": 432.643,
+     "cap": "**Folio:** Prompt: **\"In what ways and to what effect do two works you have studied explore the tension between public performance and private selfhood?\"** Pair (example texts, not set texts): Ibsen's **A Doll's House** (Drama, translated) and Ishiguro's **The Remains of the Day** (Prose)!",
+     "who": "folio"
+    },
+    {
+     "id": "thesis2",
+     "start": 432.923,
+     "end": 446.704,
+     "cap": "**Voice:** Nuanced thesis: both show social roles hollowing selfhood — yet Ibsen's **naturalist staging** fractures domestic performance into public rupture, whereas Ishiguro's **guarded first-person narration** delays recognition until too late!",
+     "who": "voice"
+    },
+    {
+     "id": "move1",
+     "start": 446.984,
+     "end": 459.485,
+     "cap": "**Motif:** **Move 1 (Curating the mask):** Nora's diminutives and hidden macaroons (visual **dramatic irony** — audience sees what her husband misses) versus Stevens's formal diction and **\"dignity\"** euphemisms!",
+     "who": "motif"
+    },
+    {
+     "id": "move2",
+     "start": 459.765,
+     "end": 470.773,
+     "cap": "**Claire:** **Move 2 (Cracks under crisis):** Ibsen's frantic **tarantella** externalises panic on stage — whereas Ishiguro traps Stevens in digressive evasions while his father falls ill!",
+     "who": "claire"
+    },
+    {
+     "id": "move3",
+     "start": 471.053,
+     "end": 482.381,
+     "cap": "**Folio:** **Move 3 (Divergent endings):** Ibsen's offstage slamming door sparks direct bourgeois critique; conversely, Stevens's dusk bench leaves readers in **elegiac** (mournful, reflective) unease!",
+     "who": "folio"
+    },
+    {
+     "id": "pivots",
+     "start": 482.661,
+     "end": 495.333,
+     "cap": "**Dr Rao:** Pivot mid-paragraph with **whereas**, **conversely**, **by contrast**, **analogously**, and **yet while**! IB privileges neither same-form nor cross-form pairs — exploit how **form** reshapes intimacy!",
+     "who": "dr_rao"
+    }
+   ]
+  },
+  {
+   "id": "rubric",
+   "title": "7.5 Criteria A–D: Band 3 to Band 5",
+   "short": "7.5 Band 5 Craft",
+   "card": true,
+   "start": 496.233,
+   "end": 606.917,
+   "lines": [
+    {
+     "id": "grid",
+     "start": 498.033,
+     "end": 516.444,
+     "cap": "**Dr Rao:** Paper 1 totals **20 (SL) / 40 (HL)**; Paper 2 totals **25** (A5, B1 5, B2 5, C5, D5). Jumping from **Band 3** (12–13/20 or 14–16/25) to **Band 5** (17–20/20 or 21–25/25) takes four moves!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "porcelain",
+     "start": 516.724,
+     "end": 529.716,
+     "cap": "**Motif:** On **\"The porcelain clock ticked louder than the guests.\"** Band 3 spots hyperbole and says it **\"makes the reader want to read on.\"** Band 5 links mechanical **\"ticked\"** with fragile **\"porcelain\"** — polite ritual close to shattering!",
+     "who": "motif"
+    },
+    {
+     "id": "ladder",
+     "start": 529.996,
+     "end": 545.271,
+     "cap": "**Folio:** **Crit A**: paraphrase → **implications & ambiguity**. **Crit B**: **technique-spotting** (bare labels) → **evaluative craft synthesis**. **Crit C**: chronology or blocks → **conceptual progression**. **Crit D**: vague verbs → **scholarly precision**!",
+     "who": "folio"
+    },
+    {
+     "id": "eval",
+     "start": 545.551,
+     "end": 559.524,
+     "cap": "**Dr Rao:** Run **C-M-E** (**Choice → Mechanism → Effect**)! **Analysis** explains **how** a device works; **evaluation** judges its aesthetic or psychological impact — three interlocking choices crush twenty bare labels!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "verbs",
+     "start": 559.804,
+     "end": 573.436,
+     "cap": "**Voice:** Upgrade **Criterion D**! Swap **\"shows\"** → **exposes, dramatises, externalises, crystallises**. Swap **\"makes the reader feel\"** → **positions, implicates, unsettles**. Swap **\"contrasts with\"** → **juxtaposes, destabilises, ironises**!",
+     "who": "voice"
+    },
+    {
+     "id": "cart1",
+     "start": 573.716,
+     "end": 591.081,
+     "cap": "**Claire:** Live upgrade (The Cartographer's Daughter): **\"My father drew coastlines in steady violet ink, yet whenever the ferry horn echoed across the estuary, he ruled an extra border around the harbour as if ink could keep water from rising.\"** My Band 3 draft said: \"uses a simile to show fear!\"",
+     "who": "claire"
+    },
+    {
+     "id": "cart2",
+     "start": 591.361,
+     "end": 606.017,
+     "cap": "**Motif:** Band 5! **\"steady violet ink\"** projects authority, breached by **\"yet whenever\"** and echoing **\"ferry horn\"** — culminating in **\"as if ink could keep water from rising\"**, exposing the pathos of trapping fluid reality inside flat geometric lines!",
+     "who": "motif"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 606.917,
+   "end": 688.484,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 608.717,
+     "end": 613.624,
+     "cap": "**Dr Rao:** Four exam-craft memory hooks and six high-cost traps — lock these in.",
+     "who": "dr_rao"
+    },
+    {
+     "id": "hooks",
+     "start": 613.904,
+     "end": 629.52,
+     "cap": "**Claire:** **C-A-M-T** (Cold read, Annotate, Map 3, Thesis)! **65 · 65 · 5** (Stop, Switch, Synthesise [HL])! **C-A-F-E** (Command, Assumptions, Form, Evidence)! **C-M-E** (Choice, Mechanism, Effect)!",
+     "who": "claire"
+    },
+    {
+     "id": "t1",
+     "start": 629.8,
+     "end": 638.931,
+     "cap": "**Motif:** Trap 1: chronological Paper 1 tours (\"In stanza 1...\") or ignoring the **craft anchor**! Spend **15 minutes** on 3 conceptual movements!",
+     "who": "motif"
+    },
+    {
+     "id": "t2",
+     "start": 639.211,
+     "end": 648.853,
+     "cap": "**Voice:** Trap 2 **[HL]**: **85 minutes** on Passage 1 (18 + 11 = 29/40) or reading Drama like Prose! Hit the **minute-65 hard stop** and switch toolkits!",
+     "who": "voice"
+    },
+    {
+     "id": "t3",
+     "start": 649.133,
+     "end": 656.771,
+     "cap": "**Folio:** Trap 3: reusing an **IO** or **HL Essay [HL]** work in Paper 2! **Non-Overlap** is absolute — prep 3 fresh works!",
+     "who": "folio"
+    },
+    {
+     "id": "t4",
+     "start": 657.051,
+     "end": 668.379,
+     "cap": "**Dr Rao:** Trap 4: **block-by-block** Paper 2 essays, **70/30 imbalance**, or plot summary! Weave **50/50** point-by-point for Criteria B1 + B2 (**40%**)!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "t5",
+     "start": 668.659,
+     "end": 678.813,
+     "cap": "**Motif:** Trap 5: dropped unembedded quotes or twenty bare device labels! Embed **2–5 word micro-quotations** inside **C-M-E** evaluation!",
+     "who": "motif"
+    },
+    {
+     "id": "t6",
+     "start": 679.093,
+     "end": 687.584,
+     "cap": "**Voice:** Trap 6: vague filler (**\"shows\"**, **\"makes the reader want to read on\"**) and abrupt endings! Guard **5–10 minutes** to sharpen verbs and synthesise!",
+     "who": "voice"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 688.484,
+   "end": 830.815,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 690.284,
+     "end": 696.193,
+     "cap": "**Claire:** Five rapid Paper 1 and Paper 2 questions! Call out each answer before the timer closes.",
+     "who": "claire"
+    },
+    {
+     "id": "q1",
+     "start": 696.473,
+     "end": 704.708,
+     "cap": "**Motif:** Question 1: On a **75-minute SL Paper 1** with 15m planning and 5m proofreading, how many minutes go strictly to writing?",
+     "who": "motif"
+    },
+    {
+     "id": "a1",
+     "start": 708.988,
+     "end": 715.687,
+     "cap": "**Motif:** **55 minutes!** 75 − 15 − 5 = 55 minutes of conceptual writing!",
+     "who": "motif"
+    },
+    {
+     "id": "q2",
+     "start": 715.967,
+     "end": 724.543,
+     "cap": "**Voice:** Question 2 **[HL]**: Starting at **09:00** with **65 + 65 + 5**, how many minutes after 09:00 do you finish Essay 2's plan and start writing?",
+     "who": "voice"
+    },
+    {
+     "id": "a2",
+     "start": 728.823,
+     "end": 737.292,
+     "cap": "**Voice:** **80 minutes (10:20)!** Hard stop at **65m (10:05)** plus Essay 2's **15m plan**: 65 + 15 = 80!",
+     "who": "voice"
+    },
+    {
+     "id": "q3",
+     "start": 737.572,
+     "end": 746.191,
+     "cap": "**Folio:** Question 3: An **HL** student studies **13 works**, locking **2** for IO and **1** for HL Essay. Max works eligible for Paper 2?",
+     "who": "folio"
+    },
+    {
+     "id": "a3",
+     "start": 750.471,
+     "end": 756.167,
+     "cap": "**Folio:** **10 works!** Under non-overlap, **13 − 2 − 1 = 10** distinct works remain!",
+     "who": "folio"
+    },
+    {
+     "id": "q4",
+     "start": 756.447,
+     "end": 769.417,
+     "cap": "**Dr Rao:** Question 4: From **May 2026**, Paper 2 totals **25 marks** with **B1 (5)** and **B2 (5)**. What percentage is B1 + B2, and which structure unlocks them?",
+     "who": "dr_rao"
+    },
+    {
+     "id": "a4",
+     "start": 773.697,
+     "end": 780.631,
+     "cap": "**Claire:** **40% (10/25)!** **Integrated point-by-point** comparison weaves both works in every movement!",
+     "who": "claire"
+    },
+    {
+     "id": "q5",
+     "start": 780.911,
+     "end": 793.924,
+     "cap": "**Motif:** Question 5: Examiner note: **\"You identify metaphors, enjambment, and caesura accurately, but you rarely explain how effectively these choices construct the speaker's ironic tone.\"** Which Criterion letter?",
+     "who": "motif"
+    },
+    {
+     "id": "a5",
+     "start": 798.204,
+     "end": 803.815,
+     "cap": "**Dr Rao:** **Criterion B!** It evaluates how effectively authorial choices construct meaning!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "outro",
+     "start": 804.095,
+     "end": 811.604,
+     "cap": "**Dr Rao:** Exam mastery unlocked. Open **Practise** for drills, flashcards, and AI-marked Paper 1 and Paper 2 essays!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "sting1",
+     "start": 811.884,
+     "end": 820.183,
+     "cap": "**Folio:** Five out of five, Claire! 15m C-A-M-T plan, minute-65 hard stop, integrated A↔B weave — Band 5 exam craft!",
+     "who": "folio"
+    },
+    {
+     "id": "sting2",
+     "start": 820.463,
+     "end": 829.615,
+     "cap": "**Claire:** Wait — I nearly wrote \"makes the reader want to read on\"! Swapping to \"destabilises\" — see you in Episode 8: The HL Essay & Critical Inquiry!",
+     "who": "claire"
+    }
+   ]
+  }
+ ],
+ "total": 830.815
+}

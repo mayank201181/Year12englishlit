@@ -1,0 +1,542 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Line of Inquiry (HL Only)",
+   "short": "Cold open [HL]",
+   "card": false,
+   "start": 0.0,
+   "end": 78.372,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 15.683,
+     "cap": "IB Lit Seminar L1, Singapore. **[HL ONLY]** The **HL Essay** is external coursework worth **20% of HL**: **1,200–1,500 words**, **20 marks** (A5, B5, C5, D5).",
+     "who": "narr"
+    },
+    {
+     "id": "claire1",
+     "start": 15.963,
+     "end": 27.973,
+     "cap": "**Claire:** HL Essay draft ready, Dr Rao! Titled \"Power in My IO Novel\" — 1,690 words, six theorists upfront, and fifty-word block quotes from Chapter 1 only!",
+     "who": "claire"
+    },
+    {
+     "id": "rao1",
+     "start": 28.253,
+     "end": 40.221,
+     "cap": "**Dr Rao:** Illegal **IO overlap**, static title, jargon-dumping, zero whole-work arc, and **190 unread words** past the **1,500-word wall**, Claire! **STOP AT 1,500!**",
+     "who": "dr_rao"
+    },
+    {
+     "id": "folio1",
+     "start": 40.501,
+     "end": 49.077,
+     "cap": "**Folio:** Guard **Non-Overlap**! From **10+ HL works**, pick **ONE distinct work** — English or translated — NEVER reused in your **IO** or **Paper 2**!",
+     "who": "folio"
+    },
+    {
+     "id": "motif1",
+     "start": 49.357,
+     "end": 58.701,
+     "cap": "**Motif:** Sharpen via **C-F-T-E** (**Concept · Form · Tension · Entire Work**) and weave **2–8 word micro-quotations** across the full arc!",
+     "who": "motif"
+    },
+    {
+     "id": "voice1",
+     "start": 58.981,
+     "end": 65.872,
+     "cap": "**Voice:** Secondary critics are **optional**! Use our **6 critical lenses** as sharp analytical questions — never a mini **Extended Essay**!",
+     "who": "voice"
+    },
+    {
+     "id": "claire2",
+     "start": 66.152,
+     "end": 71.784,
+     "cap": "**Claire:** Examiners really stop reading at **1,500**?! Hand me a red pen and my **Learner Portfolio**!",
+     "who": "claire"
+    },
+    {
+     "id": "title",
+     "start": 72.064,
+     "end": 76.672,
+     "cap": "**CLOSE READING CRISIS** — Episode 8: Line of Inquiry (HL Only).",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "specs",
+   "title": "8.1 HL specs, non-overlap & scope",
+   "short": "8.1 HL Specs [HL]",
+   "card": true,
+   "start": 78.372,
+   "end": 181.269,
+   "lines": [
+    {
+     "id": "dash",
+     "start": 80.172,
+     "end": 93.527,
+     "cap": "**Dr Rao:** **[HL ONLY]** Official spec: **ONE studied literary work**, **1,200–1,500 words**, externally marked out of **20** (**A5, B5, C5, D5**), worth **20% of HL**!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "buckets",
+     "start": 93.807,
+     "end": 108.783,
+     "cap": "**Folio:** Partition your minimum **10 HL works** in your **Learner Portfolio**: **2** for **IO** (20%: 1 English, 1 translated), **1 distinct work** for **HL Essay** (20%), leaving **7+** for **Paper 2** (25%) — zero overlap!",
+     "who": "folio"
+    },
+    {
+     "id": "math13",
+     "start": 109.063,
+     "end": 123.953,
+     "cap": "**Dr Rao:** **Paper 1** (35% HL) uses 2 unseen passages! So with **13 studied works**, locking **2 IO** and **1 HL Essay** leaves **13 − 2 − 1 = 10 eligible works** for Paper 2!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "trans",
+     "start": 124.233,
+     "end": 136.82,
+     "cap": "**Claire:** Can my HL Essay use a **work in translation**? Yes — original English OR translated is 100% permitted, just guard non-overlap and credit the **translator** in Works Cited!",
+     "who": "claire"
+    },
+    {
+     "id": "short",
+     "start": 137.1,
+     "end": 149.068,
+     "cap": "**Motif:** Using a **collection of shorter texts** (poems, short stories, or essays by one author)? Treat it as **one work**, focusing deeply on a **cohesive cluster of 2–4 poems** or **2–3 stories**!",
+     "who": "motif"
+    },
+    {
+     "id": "szym",
+     "start": 149.348,
+     "end": 165.903,
+     "cap": "**Voice:** Check Szymborska's translated **View with a Grain of Sand** (example text, not a set text)! Plan **11 poems** in 1,400 words: subtract ~300 for intro and conclusion → **1,100 ÷ 11 = 100 words per poem** — barely three sentences!",
+     "who": "voice"
+    },
+    {
+     "id": "cluster",
+     "start": 166.183,
+     "end": 180.369,
+     "cap": "**Folio:** Narrow to **3 linked poems** charting a progression (objecthood → historical detachment → domestic mortality)! **1,100 ÷ 3 ≈ 365 body words each** — deep micro craft plus whole-collection arc!",
+     "who": "folio"
+    }
+   ]
+  },
+  {
+   "id": "inquiry",
+   "title": "8.2 Sharpening a line of inquiry",
+   "short": "8.2 Inquiry [HL]",
+   "card": true,
+   "start": 181.269,
+   "end": 281.735,
+   "lines": [
+    {
+     "id": "drafts",
+     "start": 183.069,
+     "end": 193.48,
+     "cap": "**Dr Rao:** Compare two titles on the same novel! **Draft A:** **\"The Theme of Isolation in the Novel\"** — a static noun inviting plot summary that stalls in **Band 2–3**!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "draftb",
+     "start": 193.76,
+     "end": 209.205,
+     "cap": "**Motif:** **Draft B:** **\"How does shifting free indirect discourse represent domestic isolation as both a protective sanctuary and a mechanism of self-delusion across the novel?\"** Concept (**Representation**) + inner-voice craft + tension = **Band 5**!",
+     "who": "motif"
+    },
+    {
+     "id": "concepts",
+     "start": 209.485,
+     "end": 221.773,
+     "cap": "**Folio:** Anchor your inquiry in one of the **7 Central IB Concepts**: **Identity, Culture, Creativity, Communication, Perspective, Transformation, Representation** — **verb-driven lenses**, never title stickers!",
+     "who": "folio"
+    },
+    {
+     "id": "funnel",
+     "start": 222.053,
+     "end": 238.843,
+     "cap": "**Dr Rao:** Run our **4-Stage Narrowing Funnel** (**C-F-T-E**: **Concept · Form · Tension · Entire Work**): (1) Broad topic → (2) **Concept** (female identity) → (3) **Form** (thresholds, domestic props) → (4) **Tension** (dutiful performance vs psychological rebellion)!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "delete",
+     "start": 239.123,
+     "end": 250.045,
+     "cap": "**Voice:** Run the **\"Delete the Author\" Test**! An HL Essay is **NOT** a biography or History paper — if Sociology could answer it without quoting language or form, rewrite it from your **Learner Portfolio**!",
+     "who": "voice"
+    },
+    {
+     "id": "ibsen1",
+     "start": 250.325,
+     "end": 262.549,
+     "cap": "**Claire:** Sharpen Ibsen's **A Doll's House** (example text, not a set text)! Weak draft: **\"Money and Power in A Doll's House\"** — broad sociology, zero dramatic craft, zero tension!",
+     "who": "claire"
+    },
+    {
+     "id": "ibsen2",
+     "start": 262.829,
+     "end": 280.835,
+     "cap": "**Motif:** Band 5: **\"How does Ibsen deploy transactional diction and domestic stage props to represent financial dependence as both a tool of patriarchal infantilisation and a catalyst for Nora's self-awakening in A Doll's House?\"** Tracking coins, macaroons, notes, and stage **proxemics** (actor spacing) through Act III!",
+     "who": "motif"
+    }
+   ]
+  },
+  {
+   "id": "lenses",
+   "title": "8.3 Critical lenses without jargon",
+   "short": "8.3 Lenses [HL]",
+   "card": true,
+   "start": 281.735,
+   "end": 391.715,
+   "lines": [
+    {
+     "id": "myth",
+     "start": 283.535,
+     "end": 296.74,
+     "cap": "**Dr Rao:** Biggest HL myth busted: **secondary critics and named theorists are OPTIONAL — NOT required for 20/20!** Primary close reading drives your grade, **not** an **Extended Essay** literature review!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "jargon",
+     "start": 297.02,
+     "end": 314.449,
+     "cap": "**Voice:** Draft 1 drops **Althusser's Ideological State Apparatuses** and **Gramsci's hegemony** with zero text analysis — Band 2–3! Draft 2 tracks a **semantic field** (linked words) of **ledgers, debts, and appraisal**, showing marriage **commodifies** (turns into a product) autonomy — Band 5!",
+     "who": "voice"
+    },
+    {
+     "id": "prism",
+     "start": 314.729,
+     "end": 329.193,
+     "cap": "**Folio:** Look **through** our **6 Critical Lenses** as analytical questions — don't describe the glass! **Feminist** (voice, gaze, space) · **Postcolonial** (language, hybridity, silence) · **Marxist** (class, labour, objects)!",
+     "who": "folio"
+    },
+    {
+     "id": "prism2",
+     "start": 329.473,
+     "end": 344.321,
+     "cap": "**Motif:** Plus **Psychoanalytic** (repression, doubling, slips) · **Ecocritical** (non-human nature beyond backdrop) · **Narratological** (**focalisation** — viewpoint filter — **analepsis/prolepsis** — flashbacks and flash-forwards — and narrative distance)!",
+     "who": "motif"
+    },
+    {
+     "id": "rhys",
+     "start": 344.601,
+     "end": 360.708,
+     "cap": "**Voice:** Blend **Postcolonial + Narratological** on Jean Rhys's **Wide Sargasso Sea** (example text, not a set text): Antoinette's sensory syntax versus Rochester's clipped renaming of **\"Antoinette\"** to **\"Bertha\"** — proving **epistemic violence** (erasing voice and knowledge) through craft!",
+     "who": "voice"
+    },
+    {
+     "id": "freud",
+     "start": 360.988,
+     "end": 375.281,
+     "cap": "**Claire:** Rescue this psychoanalytic draft! Don't diagnose characters clinically with Freud's **\"id, ego, superego\"** and a **\"trauma complex\"**! Track recursive syntax curdling home into **the uncanny** (the familiar rendered alien)!",
+     "who": "claire"
+    },
+    {
+     "id": "guard",
+     "start": 375.561,
+     "end": 390.815,
+     "cap": "**Dr Rao:** Dodge the **\"Cookie-Cutter\" Trap**! Apply the **\"One-Sentence Plain English\" Rule**, cap optional critic quotes at **under 15–20 words** (**under 5%** of your essay), and never name-drop **Foucault, Butler, Freud, or Marx** without prose proof!",
+     "who": "dr_rao"
+    }
+   ]
+  },
+  {
+   "id": "helix",
+   "title": "8.4 Micro–macro arc & citations",
+   "short": "8.4 Arc & Cite [HL]",
+   "card": true,
+   "start": 391.715,
+   "end": 491.455,
+   "lines": [
+    {
+     "id": "ch12",
+     "start": 393.515,
+     "end": 406.485,
+     "cap": "**Dr Rao:** Dazzling close reading of Chapters 1 and 2 of a 300-page novel — ignoring turning point and ending — stalls at **Band 3** on Criteria A and C! Criterion A demands **the work as a whole**!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "helix",
+     "start": 406.765,
+     "end": 420.888,
+     "cap": "**Motif:** Braid the **Micro–Macro Double Helix** via **C-E-M-M** (**Claim · Embedded Micro · Mechanism · Macro Shift**)! Run the **Highlighter Audit**: pink for **2–8 word quotes**, blue for **whole-work shifts** — every movement needs both!",
+     "who": "motif"
+    },
+    {
+     "id": "embed",
+     "start": 421.168,
+     "end": 432.155,
+     "cap": "**Claire:** Kill **50-word block quotes** (over 3% of your limit!) and **\"dropped quotes\"**! Weave **\"frosted pane,\"** **\"fracture,\"** and **\"no voice inside\"** straight into your own analytical syntax!",
+     "who": "claire"
+    },
+    {
+     "id": "counter",
+     "start": 432.435,
+     "end": 445.363,
+     "cap": "**Voice:** Unlock **5/5 Criterion A** with a **counter-interpretation**! State a fair surface reading — then pivot with craft friction like clipped **stichomythia** (rapid alternating lines) to **refine**, never contradict, your thesis!",
+     "who": "voice"
+    },
+    {
+     "id": "frank",
+     "start": 445.643,
+     "end": 459.787,
+     "cap": "**Folio:** In Mary Shelley's **Frankenstein** (example text, not a set text), the Creature's Miltonic plea for **\"benevolent\"** justice seems empowering — yet Shelley's concentric **epistolary** (letter-based) frame traps his voice inside Walton's letters!",
+     "who": "folio"
+    },
+    {
+     "id": "cite",
+     "start": 460.067,
+     "end": 476.963,
+     "cap": "**Dr Rao:** Keep **100% consistent citation hygiene** (e.g. **MLA 9th**)! Prose: **(Shelley 114)**; Drama: **(3.2.45–48)**; Poetry: **(14–16)** using a spaced forward slash **( / )** for line breaks and **( // )** for stanza breaks!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "stone",
+     "start": 477.243,
+     "end": 490.555,
+     "cap": "**Motif:** Fix this translated poem error: change \"In line 4 the speaker says 'the stone stays shut.' (page 12)\" to **...where \"the stone stays shut\" (4).** — line number, full stop after parenthesis, **translator credited**, **zero AI drafting**!",
+     "who": "motif"
+    }
+   ]
+  },
+  {
+   "id": "budget",
+   "title": "8.5 Word budget, rubric & redraft",
+   "short": "8.5 Budget [HL]",
+   "card": true,
+   "start": 491.455,
+   "end": 612.443,
+   "lines": [
+    {
+     "id": "wall",
+     "start": 493.255,
+     "end": 507.911,
+     "cap": "**Dr Rao:** **1,500-WORD HARD WALL!** Submit **1,690 words** with your best synthesis in the last 190, and IB examiners **STOP READING AT 1,500**! Your conclusion vanishes — damaging Criteria A, B, and C!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "count",
+     "start": 508.191,
+     "end": 525.812,
+     "cap": "**Folio:** Word maths: **INCLUDED** = intro, body, conclusion, and **ALL embedded quotes**! **EXCLUDED** = title, parentheticals, Works Cited! So **1,560 − (18 + 22 + 75) = 1,445 counted words** — squarely in the **1,350–1,480 sweet spot**!",
+     "who": "folio"
+    },
+    {
+     "id": "split",
+     "start": 526.092,
+     "end": 541.409,
+     "cap": "**Motif:** Budget **~1,400 words**: **~150w Intro (~11%)** (never \"Since the dawn of time...\"), **~1,100w across 3–4 movements (~78%)** (e.g. 280 + 280 + 280 + 260w), and **~150w Synthesis Conclusion (~11%)**!",
+     "who": "motif"
+    },
+    {
+     "id": "trim",
+     "start": 541.689,
+     "end": 561.999,
+     "cap": "**Claire:** Surgical trim **1,620w → 1,400w**! Cut the **165w** plot-summary paragraph (**1,455w**), trim Intro **−85w** (**1,370w**), tighten Conclusion **−35w** (**1,335w**), reinvest **+65w** into Movement 3's counter-reading = **1,400 words**!",
+     "who": "claire"
+    },
+    {
+     "id": "rubric",
+     "start": 562.279,
+     "end": 576.999,
+     "cap": "**Dr Rao:** Hit **Band 5** across **20 marks (A5, B5, C5, D5)**: **A** moves from summary to ambiguity; **B** from spotting to evaluation; **C** to progressive arc; **D** from \"shows/uses\" to crisp scholarly prose!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "kafka",
+     "start": 577.279,
+     "end": 594.388,
+     "cap": "**Voice:** Upgrade Kafka's **The Metamorphosis** (example text, not a set text)! Swap \"Kafka uses dark imagery and short sentences to show…\" for: **\"By weaponising an ordinary domestic 'apple' that lodges and festers in Gregor's back, Kafka literalises bourgeois resentment as permanent bodily corruption\"**!",
+     "who": "voice"
+    },
+    {
+     "id": "avw",
+     "start": 594.668,
+     "end": 611.543,
+     "cap": "**Folio:** Finish with **A-V-W**! Pass 1 **Architecture**; Pass 2 **Verbs** (**destabilises, fractures, ironises, undercuts, foregrounds**); Pass 3 **Word Wall** (1,350–1,480w). Remember: IB teachers give holistic feedback on **ONE complete draft only** — zero line-editing!",
+     "who": "folio"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 612.443,
+   "end": 691.129,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 614.243,
+     "end": 620.664,
+     "cap": "**Dr Rao:** **[HL ONLY]** Three HL Essay memory hooks and six mark-draining traps — lock these in!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "hooks",
+     "start": 620.944,
+     "end": 633.445,
+     "cap": "**Claire:** **C-F-T-E** (Concept · Form · Tension · Entire Work)! **C-E-M-M** (Claim · Embedded Micro · Mechanism · Macro Shift)! **A-V-W** (Architecture · Verbs · Word Wall)!",
+     "who": "claire"
+    },
+    {
+     "id": "t1",
+     "start": 633.725,
+     "end": 641.704,
+     "cap": "**Folio:** Trap 1: violating **Non-Overlap** or writing a static theme or biography! Lock **1 distinct work** and pass the **\"Delete the Author\" Test**!",
+     "who": "folio"
+    },
+    {
+     "id": "t2",
+     "start": 641.984,
+     "end": 651.349,
+     "cap": "**Motif:** Trap 2: skimming **10–12 poems** (~100 words each)! Focus deeply on a **cohesive cluster of 2–4 texts** within the wider collection!",
+     "who": "motif"
+    },
+    {
+     "id": "t3",
+     "start": 651.629,
+     "end": 659.715,
+     "cap": "**Voice:** Trap 3: writing a mini **Extended Essay** or name-dropping **Althusser, Freud, Foucault, or Butler** without text proof! Secondary critics are **optional**!",
+     "who": "voice"
+    },
+    {
+     "id": "t4",
+     "start": 659.995,
+     "end": 670.277,
+     "cap": "**Dr Rao:** Trap 4: analysing **Chapter 1 only**, writing chronologically, or dropping **50-word block quotes**! Weave **2–8 word quotes** across **3–4 movements**!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "t5",
+     "start": 670.557,
+     "end": 680.008,
+     "cap": "**Motif:** Trap 5: assuming quotations don't count and breaching **1,500 words**! Quotations **ARE counted** — examiners **stop reading at 1,500**!",
+     "who": "motif"
+    },
+    {
+     "id": "t6",
+     "start": 680.288,
+     "end": 690.229,
+     "cap": "**Voice:** Trap 6: omitting the **translator**, mixing citation styles, or expecting teacher line-edits! Credit translators in **MLA**, and protect your **ONE holistic check**!",
+     "who": "voice"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 691.129,
+   "end": 833.332,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 692.929,
+     "end": 699.095,
+     "cap": "**Claire:** Five rapid HL Essay questions! Say each answer out loud before the timer closes.",
+     "who": "claire"
+    },
+    {
+     "id": "q1",
+     "start": 699.375,
+     "end": 707.908,
+     "cap": "**Folio:** Question 1 **[HL]**: What is the strict HL Essay word-count range, the Band 5 sweet spot, and what happens past word **1,500**?",
+     "who": "folio"
+    },
+    {
+     "id": "a1",
+     "start": 712.188,
+     "end": 719.825,
+     "cap": "**Folio:** **1,200–1,500 words** (sweet spot **1,350–1,480w**) — and examiners **stop reading at 1,500 words**!",
+     "who": "folio"
+    },
+    {
+     "id": "q2",
+     "start": 720.105,
+     "end": 733.097,
+     "cap": "**Dr Rao:** Question 2 **[HL]**: A file shows **1,560 words**, including an **18-word** title, **22 words** of parentheticals, and a **75-word** Works Cited. Official counted total?",
+     "who": "dr_rao"
+    },
+    {
+     "id": "a2",
+     "start": 737.377,
+     "end": 746.145,
+     "cap": "**Claire:** **1,445 counted words!** **1,560 − 115 = 1,445** — with all embedded quotes included!",
+     "who": "claire"
+    },
+    {
+     "id": "q3",
+     "start": 746.425,
+     "end": 755.876,
+     "cap": "**Motif:** Question 3 **[HL]**: You study **13 works**, locking **2** for IO and **1** for your HL Essay. How many remain eligible for Paper 2?",
+     "who": "motif"
+    },
+    {
+     "id": "a3",
+     "start": 760.156,
+     "end": 765.361,
+     "cap": "**Motif:** **10 eligible works!** Strict non-overlap: **13 − 2 − 1 = 10**!",
+     "who": "motif"
+    },
+    {
+     "id": "q4",
+     "start": 765.641,
+     "end": 774.047,
+     "cap": "**Voice:** Question 4 **[HL]**: Which single critical lens tracks **focalisation**, **temporal order (analepsis/prolepsis)**, and **narrative distance**?",
+     "who": "voice"
+    },
+    {
+     "id": "a4",
+     "start": 778.327,
+     "end": 783.148,
+     "cap": "**Voice:** **Narratological!** (Or formalist — examining how narrative architecture governs truth!)",
+     "who": "voice"
+    },
+    {
+     "id": "q5",
+     "start": 783.428,
+     "end": 794.479,
+     "cap": "**Dr Rao:** Question 5 **[HL]**: In inline **MLA** poetry quotes, what punctuation separates adjacent lines — and who must be credited for a translated work?",
+     "who": "dr_rao"
+    },
+    {
+     "id": "a5",
+     "start": 798.759,
+     "end": 803.324,
+     "cap": "**Claire:** A spaced **forward slash ( / )** — and explicitly credit the **translator** in Works Cited!",
+     "who": "claire"
+    },
+    {
+     "id": "outro",
+     "start": 803.604,
+     "end": 813.759,
+     "cap": "**Dr Rao:** HL Essay mastery unlocked — and that's a wrap on **Close Reading Crisis**! Open **Practise** for drills, flashcards, and AI-marked HL Essay feedback!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "sting1",
+     "start": 814.039,
+     "end": 821.996,
+     "cap": "**Folio:** Five out of five, Claire! Non-Overlap locked, C-F-T-E sharpened, Micro–Macro woven, right at **1,445 words**!",
+     "who": "folio"
+    },
+    {
+     "id": "sting2",
+     "start": 822.276,
+     "end": 832.132,
+     "cap": "**Claire:** Wait — I cut \"Since the dawn of time\" and beat the 1,500-word wall?! **IB Lit Seminar L1**, class dismissed — go ace your Diploma!",
+     "who": "claire"
+    }
+   ]
+  }
+ ],
+ "total": 833.332
+}

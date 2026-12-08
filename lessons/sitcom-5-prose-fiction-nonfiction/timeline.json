@@ -1,0 +1,535 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Behind the Camera",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 75.769,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 14.488,
+     "cap": "IB Lit Seminar L1, Singapore. Literary Forms II: **Prose Fiction & Literary Non-Fiction** — SL & HL core across Paper 1, Paper 2, IO, and the HL Essay [HL].",
+     "who": "narr"
+    },
+    {
+     "id": "claire1",
+     "start": 14.768,
+     "end": 27.227,
+     "cap": "**Claire:** Grade my draft, Dr Rao! Third-person is always objective, this personal essay has no literary devices because it really happened, ellipsis means three dots, and the compass equals direction!",
+     "who": "claire"
+    },
+    {
+     "id": "rao1",
+     "start": 27.507,
+     "end": 34.931,
+     "cap": "**Dr Rao:** Objectivity myth, misnaming non-fiction, punctuation ellipsis, and flat symbolism in ten seconds, Claire!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "motif1",
+     "start": 35.211,
+     "end": 45.664,
+     "cap": "**Motif:** Prose hides invisible machinery! **Literary Non-Fiction** is the **fourth official IB form** — crafted with metaphor, pacing, irony, and structural turns!",
+     "who": "motif"
+    },
+    {
+     "id": "voice1",
+     "start": 45.944,
+     "end": 52.664,
+     "cap": "**Voice:** Separate **who speaks** from **who sees**, treat non-fiction \"I\" as persona, and track **shifts** in distance, pace, tone, and syntax!",
+     "who": "voice"
+    },
+    {
+     "id": "folio1",
+     "start": 52.944,
+     "end": 63.931,
+     "cap": "**Folio:** Every named work today is an example text, not a set text. Roadmap: focalisation and FID, time and pace, evolving symbols, non-fiction arcs, and rhetoric and syntax.",
+     "who": "folio"
+    },
+    {
+     "id": "claire2",
+     "start": 64.211,
+     "end": 70.333,
+     "cap": "**Claire:** Stop rolling — let me erase \"third-person is always objective\" before Dr Rao grabs the red pen!",
+     "who": "claire"
+    },
+    {
+     "id": "title",
+     "start": 70.613,
+     "end": 74.069,
+     "cap": "**CLOSE READING CRISIS** — Episode 5: Behind the Camera.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "lens",
+   "title": "5.1 Perspective, focalisation & FID",
+   "short": "5.1 Perspective & FID",
+   "card": true,
+   "start": 75.769,
+   "end": 186.667,
+   "lines": [
+    {
+     "id": "mira",
+     "start": 77.569,
+     "end": 96.172,
+     "cap": "**Dr Rao:** Version A reports thought: **\"She wondered why she had dared to apply.\"** Version B drops the tag: **\"Honestly, who on earth expected a scholarship to Vienna on a damp Tuesday in November? The kettle clicked off, entirely unbothered.\"** Third-person past fuses with Mira's voice — **free indirect discourse**!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "genette",
+     "start": 96.452,
+     "end": 109.231,
+     "cap": "**Voice:** Gérard Genette separates **Voice** (who speaks: 1st, 2nd, 3rd person) from **Focalisation** (who sees): **Zero** (omniscient), **Internal** (one mind — 3rd person can still be biased!), and **External** (camera-eye surfaces only).",
+     "who": "voice"
+    },
+    {
+     "id": "dial",
+     "start": 109.511,
+     "end": 128.156,
+     "cap": "**Motif:** Rotate John Gardner's **Psychic Distance** lens! Level 1 omniscient, Level 2 exterior, Level 3 close third, Level 4 **Free Indirect Discourse** (3rd-person past, character idiom, deictics like **\"now\"**, modals like **\"surely\"**, NO quotes or tags — never direct interior monologue! Austen's \"Emma\", Woolf's \"Mrs Dalloway\", examples), Level 5 **stream of consciousness**!",
+     "who": "motif"
+    },
+    {
+     "id": "arthur",
+     "start": 128.436,
+     "end": 147.316,
+     "cap": "**Claire:** In Arthur's extract, **\"Arthur adjusted his silk tie in the vestibule mirror.\"** glides into **FID**: **\"Seven minutes late, yet surely a man of his seniority… After all, hadn't the committee waited three winters for his signature?\"** Then **\"rows of turned backs\"** snaps out into **situational irony**!",
+     "who": "claire"
+    },
+    {
+     "id": "unrel",
+     "start": 147.596,
+     "end": 161.484,
+     "cap": "**Voice:** Wayne Booth's **unreliable narrator** (Stevens in Kazuo Ishiguro's \"The Remains of the Day\", example text) clashes with evidence! Prove it via **over-insistence**, **micro-contradictions**, **tonal incongruity**, **omission**, or **reaction gaps**.",
+     "who": "voice"
+    },
+    {
+     "id": "chest",
+     "start": 161.764,
+     "end": 175.46,
+     "cap": "**Motif:** In the cedar-chest opening, calling burned letters **\"making melodrama out of housekeeping\"** and **\"practical\"** is euphemism; then **\"When Clara wept on the landing…\"** clashes with **\"how rapidly hysteria subsides once met with quiet efficiency\"**!",
+     "who": "motif"
+    },
+    {
+     "id": "vfdr",
+     "start": 175.74,
+     "end": 185.767,
+     "cap": "**Dr Rao:** Lock **V–F–D–R**: **V**oice, **F**ocalisation, **D**istance (FID shifts), **R**eliability — scan Paper 1 prose in twenty seconds.",
+     "who": "dr_rao"
+    }
+   ]
+  },
+  {
+   "id": "time",
+   "title": "5.2 Narrative time, pace & framing",
+   "short": "5.2 Time & Pace",
+   "card": true,
+   "start": 186.667,
+   "end": 278.385,
+   "lines": [
+    {
+     "id": "bridge",
+     "start": 188.467,
+     "end": 203.955,
+     "cap": "**Dr Rao:** One bridge collapse, three openings: blueprints twenty years earlier; mid-storm as cables snap (**in medias res**); or an archivist forty years later (**frame narrative**). Same **fabula** (story time) — transformed **syuzhet** (discourse time)!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "timeline",
+     "start": 204.235,
+     "end": 217.547,
+     "cap": "**Motif:** Opening **in medias res** drops us into Crisis C. **Analepsis** (flashback C to A) erupts at crisis thresholds; **prolepsis** (flashforward to D) shifts tension from **what** happens to **how** and **why**!",
+     "who": "motif"
+    },
+    {
+     "id": "frame",
+     "start": 217.827,
+     "end": 231.139,
+     "cap": "**Folio:** A **frame narrative** (Mary Shelley's \"Frankenstein\", Emily Brontë's \"Wuthering Heights\", examples) encloses an inner tale in an outer witness, foregrounding **mediation, hearsay, and competing truths** for Paper 2 and the HL Essay [HL].",
+     "who": "folio"
+    },
+    {
+     "id": "pace",
+     "start": 231.419,
+     "end": 243.173,
+     "cap": "**Voice:** Genette's **E–S–S–P** pacing: **Ellipsis** skips years silently (NOT three dots \"…\"!); **Summary** compresses months; **Scene** runs 1:1 dialogue; **Stretch or Pause** expands seconds into sensory reflection.",
+     "who": "voice"
+    },
+    {
+     "id": "dev1",
+     "start": 243.453,
+     "end": 255.763,
+     "cap": "**Claire:** In Dev's extract, **\"For seven quiet years the ledger balanced to the halfpenny, and every October the harbour fog thinned on cue.\"** **Summary** builds routine — until **\"Then came the Tuesday the crane snapped.\"**",
+     "who": "claire"
+    },
+    {
+     "id": "dev2",
+     "start": 256.043,
+     "end": 268.885,
+     "cap": "**Motif:** Instant **stretch**! **\"In the three seconds before the steel cable struck the pier, Dev counted four rusted rivets on the boom, heard a gull cough over the breakwater, and saw the bruised sky lean low as though eager to witness the wreck.\"**",
+     "who": "motif"
+    },
+    {
+     "id": "margin",
+     "start": 269.165,
+     "end": 277.485,
+     "cap": "**Dr Rao:** Paper 1 hack: sketch a three-step margin timeline — entry, jumps or stalls, landing — for crisp Criterion C pivots.",
+     "who": "dr_rao"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "5.3 Setting, foils & evolving symbols",
+   "short": "5.3 Setting & Symbols",
+   "card": true,
+   "start": 278.385,
+   "end": 367.072,
+   "lines": [
+    {
+     "id": "space",
+     "start": 280.185,
+     "end": 296.505,
+     "cap": "**Dr Rao:** Setting is never wallpaper! **Liminal spaces** (doorways, platforms, coastlines, bridges) stage hesitation, while **spatial contrast** (claustrophobic interiors vs exposed landscapes; colonial boulevards vs alleyways) encodes power.",
+     "who": "dr_rao"
+    },
+    {
+     "id": "weather",
+     "start": 296.785,
+     "end": 308.604,
+     "cap": "**Voice:** **Pathetic fallacy** projects emotion onto weather — **\"the brooding estuary\"**, **\"vindictive sleet\"**, or Dev's **\"bruised sky lean low\"**. Test **ironic environmental contrast** too, where bright sun sharpens isolation.",
+     "who": "voice"
+    },
+    {
+     "id": "char",
+     "start": 308.884,
+     "end": 321.428,
+     "cap": "**Motif:** **Indirect characterisation** shows minds via micro-gestures, speech rhythms, objects, and silences! **Foil characters** stand in parallel so contrasting choices throw values into sharp relief!",
+     "who": "motif"
+    },
+    {
+     "id": "symbol",
+     "start": 321.708,
+     "end": 332.289,
+     "cap": "**Folio:** Distinguish a **motif** (recurring image or sound) from a **symbol** — ban flat equations like \"bird equals freedom\" or \"light equals hope\". Trace how a symbol **mutates or fractures**.",
+     "who": "folio"
+    },
+    {
+     "id": "compass",
+     "start": 332.569,
+     "end": 351.961,
+     "cap": "**Claire:** Watch Jonas and Eli! **\"At eighteen, Jonas polished their father's brass compass every dusk until the glass shone like ice; Eli tossed his own rusted tin box beneath the floorboards.\"** Twelve years later, the **\"iron barricade\"** makes Jonas's **\"needle spin wildly\"**, while Eli **\"named the river's bend by smell\"**!",
+     "who": "claire"
+    },
+    {
+     "id": "invert",
+     "start": 352.241,
+     "end": 366.172,
+     "cap": "**Dr Rao:** Textbook **evolving symbol**! The compass mutates from orderly heritage into a compromised relic beside iron, validating Eli's sensory adaptability across Paper 1, Paper 2, and IO.",
+     "who": "dr_rao"
+    }
+   ]
+  },
+  {
+   "id": "nonfic",
+   "title": "5.4 Literary non-fiction & its arc",
+   "short": "5.4 Non-Fiction Arc",
+   "card": true,
+   "start": 367.072,
+   "end": 476.732,
+   "lines": [
+    {
+     "id": "fourth",
+     "start": 368.872,
+     "end": 382.035,
+     "cap": "**Dr Rao:** **Prose: Non-Fiction** is the **fourth official IB form** — constant on Paper 1! Never call it \"just opinions and facts\": it shapes lived truth through metaphor, pacing, irony, and structural turns.",
+     "who": "dr_rao"
+    },
+    {
+     "id": "flood",
+     "start": 382.315,
+     "end": 402.411,
+     "cap": "**Claire:** Watch flood facts become art: **\"After the river receded, our family encyclopaedias dried into pleated fans of silt… history itself had swollen past the spine built to contain it. My grandmother stacked bricks across the covers; the books simply lifted the bricks overnight.\"** Kinetic **extended metaphor** for unruly memory!",
+     "who": "claire"
+    },
+    {
+     "id": "genres",
+     "start": 402.691,
+     "end": 422.211,
+     "cap": "**Folio:** Six sub-genres: **Personal Essay** (Michel de Montaigne's \"essais\", to try; Baldwin, Didion, examples), **Memoir** (selective, thematic memory) vs **Autobiography** (chronological life arc), **Travelogue** (**observer's gaze**), **Letters and Diaries** (intimate \"you\"), and **Speeches** (cadence and **kairos** — Martin Luther King Jr.'s \"I Have a Dream\", example).",
+     "who": "folio"
+    },
+    {
+     "id": "arc",
+     "start": 422.491,
+     "end": 433.584,
+     "cap": "**Motif:** Ride **A–E–T–R**: Concrete **A**necdote → Lyrical **E**xpansion → **Structural Turn (prose volta)** pivoting nostalgia to critique → Open **R**esonance without tidy slogans!",
+     "who": "motif"
+    },
+    {
+     "id": "salt",
+     "start": 433.864,
+     "end": 451.059,
+     "cap": "**Voice:** In our travelogue, **\"I arrived at the salt flats armed with three guidebooks… determined to capture 'timeless stillness'.\"** Military **\"armed\"** mocks the tourist gaze — until **\"By noon, however\"**, when a local worker in **\"sharper English than my own phrasebook\"** flips power: **\"Suddenly my notebooks felt heavier than his iron spade.\"**",
+     "who": "voice"
+    },
+    {
+     "id": "watch",
+     "start": 451.339,
+     "end": 467.211,
+     "cap": "**Claire:** In the essay, **\"Every Sunday my grandfather oiled a pocket watch that had lost its minute hand in 1962… knowing the hour, he claimed, left room for mercy.\"** Then **\"Only decades later\"** contrasts **\"glowing digital departure boards\"**, **\"mourning a slower century\"**!",
+     "who": "claire"
+    },
+    {
+     "id": "p1nf",
+     "start": 467.491,
+     "end": 475.832,
+     "cap": "**Dr Rao:** Paper 1 edge: name sub-genre and occasion in your intro, locate the **structural turn**, and prove how candour is crafted.",
+     "who": "dr_rao"
+    }
+   ]
+  },
+  {
+   "id": "rhetoric",
+   "title": "5.5 Persona, rhetoric, syntax & truth",
+   "short": "5.5 Rhetoric & Syntax",
+   "card": true,
+   "start": 476.732,
+   "end": 587.672,
+   "lines": [
+    {
+     "id": "bolts",
+     "start": 478.532,
+     "end": 492.74,
+     "cap": "**Dr Rao:** One memoir line: **\"At nine I believed the iron garden bolts kept intruders out; at forty-two I recognise they were always slid shut from the hallway side.\"** Two selves in crisp **antithesis** expose confinement.",
+     "who": "dr_rao"
+    },
+    {
+     "id": "persona",
+     "start": 493.02,
+     "end": 504.519,
+     "cap": "**Voice:** Even in non-fiction, **biographical writer ≠ crafted persona**! Track friction between the **Experiencing \"I\"** (younger, immersed) and the **Retrospective \"I\"** (older, ironic hindsight).",
+     "who": "voice"
+    },
+    {
+     "id": "triad",
+     "start": 504.799,
+     "end": 516.212,
+     "cap": "**Folio:** Aristotle's triad as craft: **Ethos** builds credibility via precision and **candour**; **Pathos** deepens via sensory detail and **restraint**; **Logos** builds reasoned structure and counter-argument.",
+     "who": "folio"
+    },
+    {
+     "id": "syntax",
+     "start": 516.492,
+     "end": 534.668,
+     "cap": "**Motif:** Notice syntax! **Parataxis** puts equal clauses side by side (**\"The sirens stopped. Dust settled on the apricots. Nobody spoke.\"**) for shock — never \"simple writing\"! **Hypotaxis** nests subordinate clauses (\"although\", \"because\") for nuance. Add **anaphora** (vs **epistrophe**), **tricolon**, and **antithesis** (**\"built to shelter, used to conceal\"**)!",
+     "who": "motif"
+    },
+    {
+     "id": "speech",
+     "start": 534.948,
+     "end": 557.199,
+     "cap": "**Claire:** Watch our speech escalate! Measured **hypotaxis** (**\"Although some advisors urge us to postpone repair…\"**) builds **logos** and **ethos**; anaphoric **tricolon** (**\"We see it in the cracked sea-walls. We see it in the shuttered clinics. We see it in the silence of young families…\"**) drives **pathos**; then paratactic **antithesis**: **\"Action is expensive; neglect is terminal.\"**",
+     "who": "claire"
+    },
+    {
+     "id": "truth",
+     "start": 557.479,
+     "end": 576.231,
+     "cap": "**Voice:** Philippe Lejeune's **autobiographical pact** invites trust, yet probe **epistemic hedging** (\"perhaps\", \"as I remember it\") and who **\"we\"** excludes. In the kitchen-table memoir — **\"an oak island\"** vs **\"barely held two chairs\"** — admitting **\"Memory enlarges what fear measured… terror has its own accurate geometry.\"** deepens candid **ethos**.",
+     "who": "voice"
+    },
+    {
+     "id": "critb",
+     "start": 576.511,
+     "end": 586.772,
+     "cap": "**Dr Rao:** Ban feature-spotting! Every Criterion B sentence runs: **Device + Embedded Micro-Quote + Psychological or Ideological Effect on Reader**.",
+     "who": "dr_rao"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 587.672,
+   "end": 657.548,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 589.472,
+     "end": 595.595,
+     "cap": "**Dr Rao:** Four Prose & Non-Fiction hooks and six IB Literature exam traps — lock these in.",
+     "who": "dr_rao"
+    },
+    {
+     "id": "hooks",
+     "start": 595.875,
+     "end": 611.043,
+     "cap": "**Claire:** **V–F–D–R** (Voice, Focalisation, Distance, Reliability)! **E–S–S–P** (Ellipsis, Summary, Scene, Pause)! **A–E–T–R** (Anecdote, Expansion, Turn, Resonance)! And **P-A-R-A** vs **H-Y-P-O**!",
+     "who": "claire"
+    },
+    {
+     "id": "t1",
+     "start": 611.323,
+     "end": 618.363,
+     "cap": "**Motif:** Trap 1: calling an essay, memoir, or travelogue \"a story\", or claiming non-fiction lacks literary devices!",
+     "who": "motif"
+    },
+    {
+     "id": "t2",
+     "start": 618.643,
+     "end": 627.816,
+     "cap": "**Voice:** Trap 2: claiming third-person is always objective, confusing quoted thoughts with **free indirect discourse**, or attributing FID to the author.",
+     "who": "voice"
+    },
+    {
+     "id": "t3",
+     "start": 628.096,
+     "end": 635.179,
+     "cap": "**Dr Rao:** Trap 3: thinking **temporal ellipsis** means three dots, or summarising plot instead of **conceptual tensions**.",
+     "who": "dr_rao"
+    },
+    {
+     "id": "t4",
+     "start": 635.459,
+     "end": 641.944,
+     "cap": "**Folio:** Trap 4: flattening symbols into \"light = hope\" or \"rain = sadness\", or treating **setting** as wallpaper.",
+     "who": "folio"
+    },
+    {
+     "id": "t5",
+     "start": 642.224,
+     "end": 649.157,
+     "cap": "**Voice:** Trap 5: blurring **memoir** with **autobiography**, treating \"I\" as raw reality, or missing the **structural turn** and **double-self**.",
+     "who": "voice"
+    },
+    {
+     "id": "t6",
+     "start": 649.437,
+     "end": 656.648,
+     "cap": "**Motif:** Trap 6: calling **parataxis** \"simple writing\", or listing ethos, pathos, and anaphora without reader effect!",
+     "who": "motif"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 657.548,
+   "end": 789.297,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 659.348,
+     "end": 665.279,
+     "cap": "**Claire:** Five rapid Prose & Non-Fiction questions! Say each answer out loud before the timer closes.",
+     "who": "claire"
+    },
+    {
+     "id": "q1",
+     "start": 665.559,
+     "end": 676.652,
+     "cap": "**Motif:** Question 1: In Arthur's extract (**\"Seven minutes late, yet surely…\"**), name the technique blending third-person past with unquoted voice — AND why it is NOT direct interior monologue!",
+     "who": "motif"
+    },
+    {
+     "id": "a1",
+     "start": 680.932,
+     "end": 687.503,
+     "cap": "**Motif:** **Free indirect discourse** (FID)! It keeps **third-person past tense** while dropping quotation marks and reporting verbs!",
+     "who": "motif"
+    },
+    {
+     "id": "q2",
+     "start": 687.783,
+     "end": 698.257,
+     "cap": "**Dr Rao:** Question 2: Dev's extract leaps from **\"For seven quiet years…\"** to **\"In the three seconds…\"**. Name BOTH pacing speeds, AND distinguish **analepsis** from **prolepsis**.",
+     "who": "dr_rao"
+    },
+    {
+     "id": "a2",
+     "start": 702.537,
+     "end": 707.956,
+     "cap": "**Claire:** **Summary** to **Stretch / Pause**! **Analepsis** jumps backward; **prolepsis** jumps forward!",
+     "who": "claire"
+    },
+    {
+     "id": "q3",
+     "start": 708.236,
+     "end": 715.191,
+     "cap": "**Folio:** Question 3: Why is Jonas's brass compass an **evolving symbol** at the checkpoint — AND what is Jonas and Eli's pairing?",
+     "who": "folio"
+    },
+    {
+     "id": "a3",
+     "start": 719.471,
+     "end": 726.297,
+     "cap": "**Folio:** It **mutates ironically** from heritage into a useless relic spinning by the **\"iron barricade\"** — and they are **foil characters**.",
+     "who": "folio"
+    },
+    {
+     "id": "q4",
+     "start": 726.577,
+     "end": 733.788,
+     "cap": "**Voice:** Question 4: Which sub-genre focuses selectively on a period or wound while interrogating memory — AND what is **A–E–T–R**?",
+     "who": "voice"
+    },
+    {
+     "id": "a4",
+     "start": 738.068,
+     "end": 743.935,
+     "cap": "**Voice:** **Memoir**! **A–E–T–R** = Concrete **A**necdote → Lyrical **E**xpansion → Structural **T**urn → Open **R**esonance.",
+     "who": "voice"
+    },
+    {
+     "id": "q5",
+     "start": 744.215,
+     "end": 753.089,
+     "cap": "**Dr Rao:** Question 5: For the closing line **\"Action is expensive; neglect is terminal.\"**, name BOTH the syntactic style AND rhetorical scheme.",
+     "who": "dr_rao"
+    },
+    {
+     "id": "a5",
+     "start": 757.369,
+     "end": 762.511,
+     "cap": "**Motif:** **Parataxis** and **antithesis** — stripping away hypotaxis for stark urgency!",
+     "who": "motif"
+    },
+    {
+     "id": "outro",
+     "start": 762.791,
+     "end": 771.495,
+     "cap": "**Dr Rao:** Band 5 close reading. Open **Practise** for Prose Fiction & Non-Fiction drills, flashcards, and AI-marked IB commentary.",
+     "who": "dr_rao"
+    },
+    {
+     "id": "sting1",
+     "start": 771.775,
+     "end": 779.647,
+     "cap": "**Voice:** Five out of five, Claire! Zero \"third-person is objective\", zero \"non-fiction has no devices\", and you nailed free indirect discourse!",
+     "who": "voice"
+    },
+    {
+     "id": "sting2",
+     "start": 779.927,
+     "end": 788.097,
+     "cap": "**Claire:** Hang on — I nearly wrote \"rain equals sadness\" in my margin notes! Crossing it out fast — see you in Concepts and Global Issues!",
+     "who": "claire"
+    }
+   ]
+  }
+ ],
+ "total": 789.297
+}

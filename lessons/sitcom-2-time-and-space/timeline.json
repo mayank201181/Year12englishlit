@@ -1,0 +1,535 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Out of Context",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 73.039,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 11.8,
+     "cap": "IB Lit Seminar L1, Singapore. Welcome to **AoE 2: Time & Space** in IB DP English A: Literature (SL & HL core).",
+     "who": "narr"
+    },
+    {
+     "id": "claire1",
+     "start": 12.08,
+     "end": 24.581,
+     "cap": "**Claire:** Fixed my plot summary, Dr Rao! I opened with 150 words of Victorian history, guessed what the author wanted, read my translated play as native English, and noted the house is dark!",
+     "who": "claire"
+    },
+    {
+     "id": "rao1",
+     "start": 24.861,
+     "end": 34.248,
+     "cap": "**Dr Rao:** History dump, intentional fallacy, translation blindness, and wallpaper setting in nine seconds, Claire. Context is NOT an encyclopaedia!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "motif1",
+     "start": 34.528,
+     "end": 43.189,
+     "cap": "**Motif:** No text floats in a vacuum, nor stays trapped in its birth year! Run the **Dual-Horizon Model**: **Production → Fixed Text → Reception**!",
+     "who": "motif"
+    },
+    {
+     "id": "voice1",
+     "start": 43.469,
+     "end": 51.469,
+     "cap": "**Voice:** Every **translation is an interpretive act** — never transparent glass! Track how translators balance **foreignisation** against **domestication**.",
+     "who": "voice"
+    },
+    {
+     "id": "folio1",
+     "start": 51.749,
+     "end": 61.627,
+     "cap": "**Folio:** With at least **2 translated works at SL** and **3 at HL**, today we master dual horizons, symbolic space, translation craft, and fallacy-free analysis!",
+     "who": "folio"
+    },
+    {
+     "id": "claire2",
+     "start": 61.907,
+     "end": 67.603,
+     "cap": "**Claire:** Hand me that red pen — deleting my three-page biography before Criterion C flatlines!",
+     "who": "claire"
+    },
+    {
+     "id": "title",
+     "start": 67.883,
+     "end": 71.339,
+     "cap": "**CLOSE READING CRISIS** — Episode 2: Out of Context.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "horizons",
+   "title": "2.1 Production vs reception",
+   "short": "2.1 Dual Horizons",
+   "card": true,
+   "start": 73.039,
+   "end": 189.936,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 74.839,
+     "end": 86.06,
+     "cap": "**Dr Rao:** Every work bridges two horizons. **Context of Production** covers historical, social, political, geographical, and publishing or censorship conditions when it was written.",
+     "who": "dr_rao"
+    },
+    {
+     "id": "reception",
+     "start": 86.34,
+     "end": 95.748,
+     "cap": "**Folio:** **Context of Reception** tracks how audiences reinterpret it across centuries — **diachronic reception** — or across cultures in the same era — **synchronic reception**.",
+     "who": "folio"
+    },
+    {
+     "id": "jauss",
+     "start": 96.028,
+     "end": 106.076,
+     "cap": "**Voice:** Theorist **Hans Robert Jauss** called an audience's shared genre rules and moral norms its **horizon of expectations**. Confirm it, readers relax; disrupt it, debate erupts!",
+     "who": "voice"
+    },
+    {
+     "id": "stage",
+     "start": 106.356,
+     "end": 120.223,
+     "cap": "**Folio:** When Henrik Ibsen's **A Doll's House** (example text) premiered in **1879**, Nora's exit outraged Europe; on its **1880** German tour, actress Hedwig Niemann-Raabe refused to walk out, forcing a reluctant \"German ending\".",
+     "who": "folio"
+    },
+    {
+     "id": "tempest",
+     "start": 120.503,
+     "end": 136.46,
+     "cap": "**Dr Rao:** Today Nora's exit signals autonomy. Similarly, Jacobean audiences met Caliban in Shakespeare's **The Tempest** (example text) through natural hierarchy, while postcolonial critics foreground his linguistic resistance and dispossession.",
+     "who": "dr_rao"
+    },
+    {
+     "id": "letter",
+     "start": 136.74,
+     "end": 151.78,
+     "cap": "**Claire:** Read this **1848** letter: **\"A wise daughter knows that her hand secures not merely her own hearth, but the credit of her father's ledger; yield quietly to Mr. Halstead's offer, and every respectable parlour in this port will praise your prudence.\"**",
+     "who": "claire"
+    },
+    {
+     "id": "tension",
+     "start": 152.06,
+     "end": 161.66,
+     "cap": "**Motif:** 1848 readers hear duty; modern readers hear coercion — because the text itself pairs **\"hearth\"** with **\"credit of her father's ledger\"** and **\"yield quietly\"**!",
+     "who": "motif"
+    },
+    {
+     "id": "travel",
+     "start": 161.94,
+     "end": 174.975,
+     "cap": "**Dr Rao:** Try this **1906** travelogue: **\"By dusk our railway had stitched the unruly valley to the capital; the stationmaster saluted beneath the new clock-tower, and even the river seemed to learn punctuality.\"**",
+     "who": "dr_rao"
+    },
+    {
+     "id": "prism",
+     "start": 175.255,
+     "end": 189.036,
+     "cap": "**Motif:** **\"stitched\"** and **\"unruly\"** echo 1906 imperial \"progress\", yet postcolonial readers hear ironic hubris in **\"seemed to learn\"**! Lock **P.R.I.S.M.**: **P**roduction, **R**eception, **I**nternal anchor, **S**ilences, **M**ultiple readings!",
+     "who": "motif"
+    }
+   ]
+  },
+  {
+   "id": "spaces",
+   "title": "2.2 Symbolic space & power",
+   "short": "2.2 Space & Power",
+   "card": true,
+   "start": 189.936,
+   "end": 310.223,
+   "lines": [
+    {
+     "id": "backdrop",
+     "start": 191.736,
+     "end": 203.981,
+     "cap": "**Motif:** Space is NEVER literal wallpaper! Writers build physical settings as symbolic arenas that **endorse**, **negotiate**, or **subvert** cultural values — and nuanced texts usually **negotiate** friction!",
+     "who": "motif"
+    },
+    {
+     "id": "staircase",
+     "start": 204.261,
+     "end": 221.392,
+     "cap": "**Claire:** Read this unseen miniature: **\"From the service staircase, Mei-Ling could hear only the silver cutlery and the laugh that stopped whenever the baize door swung open. Upstairs, the map of the harbour hung framed in teak; downstairs, the tide-mark climbed the damp plaster in silence.\"**",
+     "who": "claire"
+    },
+    {
+     "id": "vertical",
+     "start": 221.672,
+     "end": 232.061,
+     "cap": "**Motif:** A vertical diagram of class! The **baize door** filters sound and status; upstairs hangs an abstract **\"map of the harbour\"**, while downstairs absorbs the physical **\"tide-mark\"**!",
+     "who": "motif"
+    },
+    {
+     "id": "compass1",
+     "start": 232.341,
+     "end": 252.288,
+     "cap": "**Dr Rao:** Four spatial archetypes — **D.U.C.B.**! **Domestic** spaces: Lorraine Hansberry's **A Raisin in the Sun** (example text) stages racial exclusion in a cramped Chicago apartment. **Urban** spaces: crowd alienation and postcolonial cities — Singapore, Mumbai, Nairobi — as historical **palimpsests**.",
+     "who": "dr_rao"
+    },
+    {
+     "id": "compass2",
+     "start": 252.568,
+     "end": 268.888,
+     "cap": "**Folio:** **Colonial & Postcolonial** spaces: Jean Rhys's **Wide Sargasso Sea** (example text) contrasts vibrant Caribbean terrain with a cold, shuttered English attic. **Borderland or Liminal** spaces — Latin **limen**, threshold — bridges and exile suspending hybrid identities.",
+     "who": "folio"
+    },
+    {
+     "id": "footbridge",
+     "start": 269.168,
+     "end": 281.243,
+     "cap": "**Voice:** Hear liminality here: **\"Our passports carry ink from two dead seasons; / on the iron footbridge between the customs sheds, / my grandmother keeps her keys tied inside a handkerchief / to a courtyard no street-sign remembers.\"**",
+     "who": "voice"
+    },
+    {
+     "id": "erasure",
+     "start": 281.523,
+     "end": 292.872,
+     "cap": "**Motif:** Bureaucratic erasure — **\"iron\"**, **\"passports\"**, **\"customs sheds\"**, missing **\"street-sign\"** — clashes with **\"keys tied inside a handkerchief\"**, showing intimate memory outlasting political borders!",
+     "who": "motif"
+    },
+    {
+     "id": "audit",
+     "start": 293.152,
+     "end": 309.323,
+     "cap": "**Dr Rao:** Run the **Spatial Power Audit**: **Access** (who crosses?), **Focalisation** (map-maker or inhabitant?), and **Trajectory** (static or disrupted?). Watch **proxemics** — stage spacing — in drama, motif in prose, and spatial juxtaposition in poetry!",
+     "who": "dr_rao"
+    }
+   ]
+  },
+  {
+   "id": "translation",
+   "title": "2.3 Venuti's translation bridge",
+   "short": "2.3 Translation",
+   "card": true,
+   "start": 310.223,
+   "end": 397.627,
+   "lines": [
+    {
+     "id": "counts",
+     "start": 312.023,
+     "end": 331.585,
+     "cap": "**Folio:** **May 2026** minimums: **SL = min 7 works** (≥**5 PRL**: ≥**3 English** + ≥**2 translated**, +2 free, ≥3 forms). **HL [HL] = min 10 works** (≥**7 PRL**: ≥**4 English** + ≥**3 translated**, +3 free, all **4 forms**), across ≥3 periods and ≥3 countries.",
+     "who": "folio"
+    },
+    {
+     "id": "hlrule",
+     "start": 331.865,
+     "end": 352.068,
+     "cap": "**Dr Rao:** Every **Individual Oral** (SL 30% / HL 20%) pairs **1 English + 1 translated work** (≤40 lines each). And your **HL Essay [HL]** MAY examine a **translated work** OR English work — obeying **Paper 2 Eligible = Total − 2 (IO) − 1 (HL Essay [HL])**!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "engawa",
+     "start": 352.348,
+     "end": 367.751,
+     "cap": "**Claire:** Compare a coastal lyric glossed **\"Salt-wind carries old-home-ache across the veranda.\"** Version 1: **\"The sea breeze brings homesickness onto the porch.\"** Version 2: **\"Salt-wind carries longing for the ancestral hearth across the engawa.\"**",
+     "who": "claire"
+    },
+    {
+     "id": "bridge",
+     "start": 368.031,
+     "end": 382.409,
+     "cap": "**Voice:** **Lawrence Venuti** mapped that spectrum! **Domestication** adapts idioms into smooth, familiar English (**\"porch\"**, **\"homesickness\"**), risking cultural flattening. **Foreignisation** preserves source texture (**\"engawa\"**, **\"Salt-wind\"**) so readers step toward the source culture!",
+     "who": "voice"
+    },
+    {
+     "id": "myth",
+     "start": 382.689,
+     "end": 396.727,
+     "cap": "**Motif:** Never claim domestication is always \"bad\" and foreignisation always \"good\"! Domestication can protect poetic flow or stage speakability, while excessive foreignisation risks opacity — weigh what each choice gains and loses!",
+     "who": "motif"
+    }
+   ]
+  },
+  {
+   "id": "nuance",
+   "title": "2.4 Register, idioms & paratext",
+   "short": "2.4 Craft Nuance",
+   "card": true,
+   "start": 397.627,
+   "end": 491.881,
+   "lines": [
+    {
+     "id": "register",
+     "start": 399.427,
+     "end": 410.947,
+     "cap": "**Voice:** Four translation trade-off pillars! Pillar 1 — **Register & Honorifics**: French **vous** versus **tu**, Spanish **usted** versus **tú**, or kinship titles flatten into English \"you\", demanding tonal compensation.",
+     "who": "voice"
+    },
+    {
+     "id": "idioms",
+     "start": 411.227,
+     "end": 429.445,
+     "cap": "**Dr Rao:** Pillar 2 — **Culturally Loaded Idioms**: Portuguese **saudade**, Japanese **mono no aware**, Welsh **hiraeth**. In Albert Camus's **L'Étranger** (example text), Stuart Gilbert's **1946** **\"Mother died today\"** versus later **\"Maman died today\"** reshaped Meursault's reception!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "metre",
+     "start": 429.725,
+     "end": 445.491,
+     "cap": "**Motif:** Pillar 3 — **Acoustic Craft & Metre**: rhymes and puns rarely map directly. Emily Wilson's **2017** **The Odyssey** (example text) rendered **polytropos** as **\"a complicated man\"** in brisk iambic pentameter instead of Victorian archaism!",
+     "who": "motif"
+    },
+    {
+     "id": "paratext",
+     "start": 445.771,
+     "end": 458.101,
+     "cap": "**Folio:** Pillar 4 — **Paratext**: check the translator's **preface, footnotes, and glossary**. **Vital IB Rule:** NEVER guess about a source language you cannot read — analyse the concrete English edition and its paratext.",
+     "who": "folio"
+    },
+    {
+     "id": "courtyard",
+     "start": 458.381,
+     "end": 475.917,
+     "cap": "**Claire:** Compare this courtyard gloss: **\"Elder-brother, your roof holds much rain, yet no tea warms my hands.\"** Translation A: **\"Brother, you're a rich man, yet you never show me any kindness.\"** Translation B: **\"Elder Brother, your wide eaves shelter the rain, yet no bowl warms my palms.\"**",
+     "who": "claire"
+    },
+    {
+     "id": "subtext",
+     "start": 476.197,
+     "end": 490.981,
+     "cap": "**Motif:** Translation A domesticates away politeness into blunt accusation! Translation B foreignises deftly — keeping **\"Elder Brother\"**, **\"wide eaves\"**, and **\"no bowl warms my palms\"** so hospitality codes sharpen dramatic subtext!",
+     "who": "motif"
+    }
+   ]
+  },
+  {
+   "id": "fallacies",
+   "title": "2.5 Context without fallacy",
+   "short": "2.5 Zero Fallacy",
+   "card": true,
+   "start": 491.881,
+   "end": 593.987,
+   "lines": [
+    {
+     "id": "four",
+     "start": 493.681,
+     "end": 515.292,
+     "cap": "**Dr Rao:** Guard P1, P2, IO, and the **HL Essay [HL]** against four fallacies! **Intentional Fallacy** (Wimsatt & Beardsley, **1946**): guessing author intent. **Biographical Fallacy**: equating speaker with author. **History-Essay Dump**: detached background. **Presentism**: scolding past eras by modern norms!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "elegy",
+     "start": 515.572,
+     "end": 532.425,
+     "cap": "**Claire:** On **\"We filed our dead in alphabetised ledgers / and called the silence peace\"**: Draft A dumps trench history and guesses what the poet **\"wanted to express\"** — Band 2! Draft B anchors disillusion inside **\"alphabetised ledgers\"** and **\"called the silence peace\"** — Band 5!",
+     "who": "claire"
+    },
+    {
+     "id": "chain",
+     "start": 532.705,
+     "end": 548.087,
+     "cap": "**Motif:** Run the **Anchor-in-Craft Chain**: **Micro Choice → Literary Effect → Cultural Tension**! On Mary Shelley's **Frankenstein** (example text), skip biography — link nested frames and Arctic imagery to Romantic anxieties over scientific isolation!",
+     "who": "motif"
+    },
+    {
+     "id": "foundry",
+     "start": 548.367,
+     "end": 561.508,
+     "cap": "**Voice:** Rescue this extract: **\"The foundry whistle divided the morning into six-minute wages; even the sparrows paused on the soot-blackened lintel until the steam cleared.\"** Cut detached factory history and claims the author hated capitalism!",
+     "who": "voice"
+    },
+    {
+     "id": "rescue",
+     "start": 561.788,
+     "end": 575.868,
+     "cap": "**Folio:** Anchor in craft! The **metonymy** — linked association — of **\"six-minute wages\"** monetises time, **\"the foundry whistle divided\"** enforces discipline, and the semicolon binds human labour to **\"even the sparrows paused\"** on the **\"soot-blackened lintel\"**.",
+     "who": "folio"
+    },
+    {
+     "id": "verbs",
+     "start": 576.148,
+     "end": 593.087,
+     "cap": "**Dr Rao:** Run a **Verb Audit** and lock **C.R.A.F.T. over B.I.H.**! Replace \"wanted to\" or \"felt\" with active verbs: **enacts, interrogates, dramatises, unsettles, complicates, registers, subverts** — cap framing to one clause, and unseen **Paper 1** needs ZERO biography!",
+     "who": "dr_rao"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 593.987,
+   "end": 684.641,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 595.787,
+     "end": 602.933,
+     "cap": "**Dr Rao:** Three AoE 2 memory hooks and six high-cost IB examiner traps — lock them in.",
+     "who": "dr_rao"
+    },
+    {
+     "id": "hooks",
+     "start": 603.213,
+     "end": 618.787,
+     "cap": "**Claire:** **P.R.I.S.M.** (Production, Reception, Internal anchor, Silences, Multiple readings)! **D.U.C.B.** (Domestic, Urban, Colonial, Borderland)! And **C.R.A.F.T. over B.I.H.** — from Choice into Tension over Bio, Intentional, and History dumps!",
+     "who": "claire"
+    },
+    {
+     "id": "t1",
+     "start": 619.067,
+     "end": 629.989,
+     "cap": "**Motif:** Trap 1: opening Paper 2 or your HL Essay with a 150-word **history-essay dump**! Context scores ONLY inside micro-quotations and craft!",
+     "who": "motif"
+    },
+    {
+     "id": "t2",
+     "start": 630.269,
+     "end": 639.613,
+     "cap": "**Voice:** Trap 2: **intentional** (\"the author wanted to…\") or **biographical fallacy** (\"because the poet was sad…\")! Make the text, speaker, or formal device your grammatical subject!",
+     "who": "voice"
+    },
+    {
+     "id": "t3",
+     "start": 639.893,
+     "end": 649.771,
+     "cap": "**Folio:** Trap 3: ignoring a **translator's mediation**, skipping footnotes on your ≤40-line IO extract — or guessing blindly about a source language you cannot read.",
+     "who": "folio"
+    },
+    {
+     "id": "t4",
+     "start": 650.051,
+     "end": 659.843,
+     "cap": "**Motif:** Trap 4: literal backdrop summary (**\"The house is dark and rainy, which creates a sad mood\"**)! Analyse thresholds, surveillance, proxemics, and who controls space!",
+     "who": "motif"
+    },
+    {
+     "id": "t5",
+     "start": 660.123,
+     "end": 671.344,
+     "cap": "**Dr Rao:** Trap 5: reductive **presentism** or claiming \"all readers today think X\"! Recognise diverse **synchronic** and **diachronic** horizons anchored in textual irony!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "t6",
+     "start": 671.624,
+     "end": 683.741,
+     "cap": "**Folio:** Trap 6: mixing **SL (min 7, ≥2 translated)** with **HL (min 10, ≥3 translated)**, banning translated works from the **HL Essay [HL]**, or breaking **non-overlap**!",
+     "who": "folio"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 684.641,
+   "end": 817.969,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 686.441,
+     "end": 692.543,
+     "cap": "**Claire:** Five rapid AoE 2 questions! Call out each answer before the timer closes.",
+     "who": "claire"
+    },
+    {
+     "id": "q1",
+     "start": 692.823,
+     "end": 703.596,
+     "cap": "**Dr Rao:** Question 1: A 2020s Singaporean audience responds differently to a seventeenth-century tragedy than its London premiere. Which context is foregrounded?",
+     "who": "dr_rao"
+    },
+    {
+     "id": "a1",
+     "start": 707.876,
+     "end": 715.471,
+     "cap": "**Dr Rao:** **Context of Reception** — shifting **horizons of expectations** across eras (**diachronic**) and cultures (**synchronic**).",
+     "who": "dr_rao"
+    },
+    {
+     "id": "q2",
+     "start": 715.751,
+     "end": 723.068,
+     "cap": "**Motif:** Question 2: From Latin **limen** (threshold), what names an in-between space like the **\"iron footbridge between the customs sheds\"**?",
+     "who": "motif"
+    },
+    {
+     "id": "a2",
+     "start": 727.348,
+     "end": 733.129,
+     "cap": "**Motif:** **Liminal** (or **borderland**) **space** — suspending characters between nations, eras, or identities!",
+     "who": "motif"
+    },
+    {
+     "id": "q3",
+     "start": 733.409,
+     "end": 739.596,
+     "cap": "**Voice:** Question 3: On Lawrence Venuti's spectrum, what strategy retains **\"engawa\"**, **\"Elder Brother\"**, and **\"wide eaves\"**?",
+     "who": "voice"
+    },
+    {
+     "id": "a3",
+     "start": 743.876,
+     "end": 748.74,
+     "cap": "**Claire:** **Foreignisation**! Opposite **domestication** — weigh what each choice gains and loses!",
+     "who": "claire"
+    },
+    {
+     "id": "q4",
+     "start": 749.02,
+     "end": 757.703,
+     "cap": "**Dr Rao:** Question 4: Named by Wimsatt and Beardsley (**1946**), what fallacy equates meaning with what the author privately \"wanted\"?",
+     "who": "dr_rao"
+    },
+    {
+     "id": "a4",
+     "start": 761.983,
+     "end": 766.697,
+     "cap": "**Dr Rao:** The **intentional fallacy** — anchor every claim in textual craft instead!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "q5",
+     "start": 766.977,
+     "end": 776.556,
+     "cap": "**Folio:** Question 5: Minimum **translated works** at **SL** vs **HL [HL]** (May 2026), and can the **HL Essay [HL]** examine a translated work?",
+     "who": "folio"
+    },
+    {
+     "id": "a5",
+     "start": 780.836,
+     "end": 791.033,
+     "cap": "**Folio:** Min **2 at SL** (of 7) and **3 at HL** (of 10) — and **YES**, the **HL Essay [HL]** may examine any 1 English OR translated work with zero overlap.",
+     "who": "folio"
+    },
+    {
+     "id": "outro",
+     "start": 791.313,
+     "end": 799.953,
+     "cap": "**Dr Rao:** Crisp contextual craft. Head to **Practise** for AoE 2 drills, flashcards, and AI-marked IB commentary!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "sting1",
+     "start": 800.233,
+     "end": 807.273,
+     "cap": "**Folio:** Five out of five, Claire! Zero history dumps, zero mind-reading, and you even cited your edition's translator preface!",
+     "who": "folio"
+    },
+    {
+     "id": "sting2",
+     "start": 807.553,
+     "end": 816.769,
+     "cap": "**Claire:** Wait — I nearly started my next essay with \"Since the dawn of human time…\"! Shredding fast — see you in AoE 3: Intertextuality!",
+     "who": "claire"
+    }
+   ]
+  }
+ ],
+ "total": 817.969
+}

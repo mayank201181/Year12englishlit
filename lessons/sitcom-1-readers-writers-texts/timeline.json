@@ -1,0 +1,549 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "How, Not What",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 73.38,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 12.483,
+     "cap": "IB Lit Seminar L1, Singapore. IB DP English A: Literature opens with **AoE 1: Readers, Writers & Texts** (SL & HL core).",
+     "who": "narr"
+    },
+    {
+     "id": "claire1",
+     "start": 12.763,
+     "end": 23.963,
+     "cap": "**Claire:** Mark my draft, Dr Rao! Mira burns her father's letters; the writer uses imagery, which shows the author feels sad — and I'm reusing my IO play for Paper 2!",
+     "who": "claire"
+    },
+    {
+     "id": "rao1",
+     "start": 24.243,
+     "end": 32.541,
+     "cap": "**Dr Rao:** Plot summary, technique-spotting, collapsing speaker into author, and an illegal overlap in nine seconds, Claire. How — not what!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "motif1",
+     "start": 32.821,
+     "end": 43.872,
+     "cap": "**Motif:** Retelling plot caps you at **Band 1–2**; device labels stall at **Band 2–3**! Band 5 runs **C-M-E**: **Authorial Choice → Mechanism → Conceptual Effect**!",
+     "who": "motif"
+    },
+    {
+     "id": "voice1",
+     "start": 44.152,
+     "end": 51.341,
+     "cap": "**Voice:** Never equate the **speaker or narrator** with the **real author** — irony lives in the gap between a voice's claim and the text's evidence!",
+     "who": "voice"
+    },
+    {
+     "id": "folio1",
+     "start": 51.621,
+     "end": 62.117,
+     "cap": "**Folio:** And the **Non-Overlap Rule** bans reusing IO or HL Essay works in Paper 2! Today: close reading, craft, voice, reader response, and your **Learner Portfolio**.",
+     "who": "folio"
+    },
+    {
+     "id": "claire2",
+     "start": 62.397,
+     "end": 68.136,
+     "cap": "**Claire:** Hold the camera — let me cross out \"This shows\" before my IB coordinator sees!",
+     "who": "claire"
+    },
+    {
+     "id": "title",
+     "start": 68.416,
+     "end": 71.68,
+     "cap": "**CLOSE READING CRISIS** — Episode 1: How, Not What.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "ladder",
+   "title": "1.1 Close reading: choice over plot",
+   "short": "1.1 Close Reading",
+   "card": true,
+   "start": 73.38,
+   "end": 167.595,
+   "lines": [
+    {
+     "id": "architect",
+     "start": 75.18,
+     "end": 89.004,
+     "cap": "**Dr Rao:** IB Literature is **non-prescriptive** — every tool transfers across your **7+ (SL)** or **10+ (HL)** works. Read like a **literary architect**: ask **how** craft builds meaning, not what happens.",
+     "who": "dr_rao"
+    },
+    {
+     "id": "mira",
+     "start": 89.284,
+     "end": 104.9,
+     "cap": "**Motif:** Compare (A) **\"After the funeral, Mira walked into her father's study and threw away his old letters.\"** with (B) **\"After the service, Mira crossed the threshold of her father's study, lifted the twine-bound letters one by one, and fed their brittle edges to the grate.\"**",
+     "who": "motif"
+    },
+    {
+     "id": "tiers",
+     "start": 105.18,
+     "end": 118.855,
+     "cap": "**Dr Rao:** Identical plot — worlds apart in craft! On Criteria **A** and **B**, **Plot Summary** caps at **Band 1–2**; **Technique-Spotting** (\"The writer uses imagery… to create a vivid image\") stalls at **Band 2–3**.",
+     "who": "dr_rao"
+    },
+    {
+     "id": "cme",
+     "start": 119.135,
+     "end": 132.852,
+     "cap": "**Motif:** **Band 5** links **Choice → Mechanism → Effect**: **\"crossed the threshold\"** frames transgression, **\"one by one\"** slows tempo into ritual, **\"brittle\"** transfers fragility to memory, and **\"fed\"** recasts grief as sacrificial erasure!",
+     "who": "motif"
+    },
+    {
+     "id": "drop",
+     "start": 133.132,
+     "end": 141.175,
+     "cap": "**Claire:** Guilty! I dropped **\"The brass clock ticked like a magistrate tapping a pencil against a ledger.\"** and slapped **\"This shows she feels judged.\"** beneath it!",
+     "who": "claire"
+    },
+    {
+     "id": "embed",
+     "start": 141.455,
+     "end": 153.103,
+     "cap": "**Motif:** Weave **1–6 word micro-quotations** straight into your syntax: comparing the clock to **\"a magistrate tapping a pencil\"** **transforms** domestic silence into a courtroom auditing her guilt!",
+     "who": "motif"
+    },
+    {
+     "id": "audit",
+     "start": 153.383,
+     "end": 166.695,
+     "cap": "**Dr Rao:** Run the **Subject-Verb Audit**: make the **writer** or **craft move** your subject, never a character. Ban **\"creates imagery\"** and **\"makes the reader want to read on\"** — deploy **destabilises**, **ironises**, and **fractures**!",
+     "who": "dr_rao"
+    }
+   ]
+  },
+  {
+   "id": "craft",
+   "title": "1.2 Five authorial craft levers",
+   "short": "1.2 Craft Levers",
+   "card": true,
+   "start": 167.595,
+   "end": 269.383,
+   "lines": [
+    {
+     "id": "overview",
+     "start": 169.395,
+     "end": 181.896,
+     "cap": "**Motif:** Annotate unseen Paper 1 extracts or ≤40-line IO passages in **two passes** — surface arc first, then five levers: **Diction**, **Syntax**, **Imagery**, **Juxtaposition**, and **Omission**.",
+     "who": "motif"
+    },
+    {
+     "id": "diction",
+     "start": 182.176,
+     "end": 195.893,
+     "cap": "**Dr Rao:** Lever 1 — **Diction**: **denotation** is dictionary meaning; **connotation** is emotional and cultural charge. Track **register** (clinical, colloquial, archaic) and **semantic fields** like legal or liturgical terms.",
+     "who": "dr_rao"
+    },
+    {
+     "id": "syntax",
+     "start": 196.173,
+     "end": 211.939,
+     "cap": "**Motif:** Lever 2 — **Syntax**: **parataxis** sets short, unsubordinated clauses side by side (urgency, shock, restraint); **hypotaxis** nests subordinate clauses (tangled memory or self-justification). Watch fragments, inversion, and dashes!",
+     "who": "motif"
+    },
+    {
+     "id": "imagery",
+     "start": 212.219,
+     "end": 223.696,
+     "cap": "**Voice:** Lever 3 — **Imagery**: track metaphor, simile, **metonymy** (linked association), and **synecdoche** (part for whole) — especially mutating images, like warm lantern glow turning to harsh fluorescent glare.",
+     "who": "voice"
+    },
+    {
+     "id": "juxta",
+     "start": 223.976,
+     "end": 236.861,
+     "cap": "**Folio:** Levers 4 and 5 — **Structural Juxtaposition** collides opposites (lavish banquet beside eviction notice), while **Omission & Silence** (ellipses, or Hemingway's pared-back subtext) lets unsaid grief weigh heaviest.",
+     "who": "folio"
+    },
+    {
+     "id": "trophy",
+     "start": 237.141,
+     "end": 252.779,
+     "cap": "**Claire:** Magnifying glass on this unseen extract: **\"Every Sunday he polished the silver trophy until his own forehead warped across its bowl. He never opened the drawer beneath it, where the surgeon's final invoice lay folded into a neat, yellowing triangle.\"**",
+     "who": "claire"
+    },
+    {
+     "id": "upgrade",
+     "start": 253.059,
+     "end": 268.483,
+     "cap": "**Dr Rao:** Band 5! **Spatial juxtaposition** contrasts the polished **\"silver trophy\"** above with the concealed **\"yellowing\"** invoice beneath — exposing nostalgia hiding decline — while **\"warped across its bowl\"** implies past glory distorts his identity!",
+     "who": "dr_rao"
+    }
+   ]
+  },
+  {
+   "id": "voice",
+   "title": "1.3 Voice, tone, irony & ambiguity",
+   "short": "1.3 Voice & Irony",
+   "card": true,
+   "start": 269.383,
+   "end": 381.285,
+   "lines": [
+    {
+     "id": "triangle",
+     "start": 271.183,
+     "end": 283.385,
+     "cap": "**Voice:** Never merge **Real Author ≠ Implied Author ≠ Speaker or Narrator**. The **real author** is the historical person; the **implied author** is the text's ironic design; the **speaker** is a constructed voice inside it!",
+     "who": "voice"
+    },
+    {
+     "id": "bird",
+     "start": 283.665,
+     "end": 298.919,
+     "cap": "**Voice:** Spot the **ironic gap** (think Browning's dramatic monologues, example text): **\"I bought her the quietest room in the wing, / with shutters that latch from the corridor side. / People who whisper of cruelty never / had to keep a bright bird from the glass.\"** Exterior latches expose captivity!",
+     "who": "voice"
+    },
+    {
+     "id": "tone",
+     "start": 299.199,
+     "end": 313.428,
+     "cap": "**Dr Rao:** **Tone** is the voice's attitude toward subject, audience, or self — NEVER flat \"sad\" or \"happy\"! Pair precise qualifiers: **quietly sardonic**, **elegiac yet unsentimental**, **clinical**, **wistful**, or **briskly defensive**.",
+     "who": "dr_rao"
+    },
+    {
+     "id": "cardamom",
+     "start": 313.708,
+     "end": 330.135,
+     "cap": "**Claire:** Map the **tonal shift**! **\"We congratulated ourselves on how sensibly we had divided Mother's books — three neat crates for my brother, three for me…\"** — briskly managerial — then **\"Only on the stairwell\"**, **\"the smell of cardamom still trapped\"** arrests her beside receding **\"lift doors\"**!",
+     "who": "claire"
+    },
+    {
+     "id": "irony1",
+     "start": 330.415,
+     "end": 345.092,
+     "cap": "**Motif:** Three irony modes! **Verbal irony** (said ≠ meant): calling a leaking cellar **\"our subterranean estate\"**. **Situational irony** (reversed outcome): a locksmith fortifying his home for thirty years only to lock himself out in a storm!",
+     "who": "motif"
+    },
+    {
+     "id": "irony2",
+     "start": 345.372,
+     "end": 356.401,
+     "cap": "**Voice:** **Dramatic irony**: the audience knows truth a character lacks — like Sophocles's Oedipus Rex (example text), or a leader praising a deputy whom the audience just saw pocket the spare treasury key!",
+     "who": "voice"
+    },
+    {
+     "id": "ambiguity",
+     "start": 356.681,
+     "end": 372.895,
+     "cap": "**Dr Rao:** Criterion A Band 5 rewards **productive ambiguity** — unresolved conceptual tension, never a tidy sermon like \"greed is bad\". That stairwell pause **hovers between** involuntary grief and doubt over tidily partitioning inheritance.",
+     "who": "dr_rao"
+    },
+    {
+     "id": "stia",
+     "start": 373.175,
+     "end": 380.385,
+     "cap": "**Claire:** Lock **S-T-I-A**: separate **S**peaker from author, track **T**one shifts, name the **I**rony mode, and preserve **A**mbiguity!",
+     "who": "claire"
+    }
+   ]
+  },
+  {
+   "id": "readers",
+   "title": "1.4 Textual gaps & reader positions",
+   "short": "1.4 Reader Response",
+   "card": true,
+   "start": 381.285,
+   "end": 479.233,
+   "lines": [
+    {
+     "id": "triangle",
+     "start": 383.085,
+     "end": 393.432,
+     "cap": "**Folio:** AoE 1 links **Readers**, **Writers**, and **Texts** dynamically. Literature is not a traffic sign beaming one fixed command — readers actively **co-construct** meaning!",
+     "who": "folio"
+    },
+    {
+     "id": "iser",
+     "start": 393.712,
+     "end": 410.48,
+     "cap": "**Dr Rao:** **Wolfgang Iser** and **Louise Rosenblatt** call reading a transaction. In **\"At nine o'clock he folded the newspaper, rose without a word, and cleared only his own plate. She watched the steam fade from her untouched tea.\"** — fixed cues frame Iser's **textual gaps (Leerstelle)**.",
+     "who": "dr_rao"
+    },
+    {
+     "id": "implied",
+     "start": 410.76,
+     "end": 421.981,
+     "cap": "**Voice:** An **implied reader** — the audience encoded in the text's assumptions — reads **with the grain**. A **resisting reader** (**Judith Fetterley**) reads **against the grain**, interrogating silences or colonial privilege!",
+     "who": "voice"
+    },
+    {
+     "id": "orchard",
+     "start": 422.261,
+     "end": 436.533,
+     "cap": "**Claire:** Test both! **\"My grandfather built the orchard wall with stones hauled from the river by hired boys whose names nobody thought to record. Whenever visitors praise the neat mortar, I feel his quiet pride settle in my chest like warm brick.\"**",
+     "who": "claire"
+    },
+    {
+     "id": "synth",
+     "start": 436.813,
+     "end": 450.339,
+     "cap": "**Motif:** The simile **\"like warm brick\"** and **\"quiet pride\"** pull an **implied reader** into warmth — yet a **resisting reader** seizes **\"by hired boys whose names nobody thought to record\"** undercutting **\"built\"**, exposing erased labour!",
+     "who": "motif"
+    },
+    {
+     "id": "evidence",
+     "start": 450.619,
+     "end": 464.165,
+     "cap": "**Dr Rao:** Plurality is NOT relativism! Domestic power and mutual grief pass the **Three-Point Evidence Test** — **Textual Anchoring**, **Counter-Evidence**, **Interpretive Yield** — while \"he is rushing to catch a spaceship\" fails!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "gire",
+     "start": 464.445,
+     "end": 478.333,
+     "cap": "**Folio:** Apply **lenses** (psychological, feminist, socio-economic, postcolonial, ecocritical, formalist) and write **\"invites\"** or **\"positions an attentive reader\"**, never \"the reader feels\". Lock **G-I-R-E**: **G**aps, **I**mplied, **R**esisting, **E**vidence!",
+     "who": "folio"
+    }
+   ]
+  },
+  {
+   "id": "portfolio",
+   "title": "1.5 Learner Portfolio & non-overlap",
+   "short": "1.5 Portfolio",
+   "card": true,
+   "start": 479.233,
+   "end": 604.823,
+   "lines": [
+    {
+     "id": "purpose",
+     "start": 481.033,
+     "end": 493.513,
+     "cap": "**Folio:** Your **IB Learner Portfolio** is ungraded yet **mandatory** across DP1–DP2! Descended from Renaissance commonplace books, it fuels your **IO**, **HL Essay [HL]**, and closed-book **Paper 2**.",
+     "who": "folio"
+    },
+    {
+     "id": "counts",
+     "start": 493.793,
+     "end": 511.223,
+     "cap": "**Dr Rao:** Official minimums (from **May 2026**): **SL = 7 works** (≥**5 PRL**: **2 translated**, **3 English**, +2 free). **HL = 10 works** (≥**7 PRL**: **3 translated**, **4 English**, +3 free).",
+     "who": "dr_rao"
+    },
+    {
+     "id": "buckets",
+     "start": 511.503,
+     "end": 538.121,
+     "cap": "**Folio:** **IO (SL 30% / HL 20%)**: 15 min (10 talk + 5 Q&A), **2 works** (1 English + 1 translated), **≤40 lines**, **≤10 bullets**. **HL Essay [HL, 20%]**: 1 work, **1,200–1,500 words** (20 marks). **Paper 2 (SL 35% / HL 25%)**: 1h 45m, closed book, **2 other works**!",
+     "who": "folio"
+    },
+    {
+     "id": "nonoverlap",
+     "start": 538.401,
+     "end": 552.651,
+     "cap": "**Dr Rao:** **IRON NON-OVERLAP RULE:** zero shared works across **IO (2)**, **HL Essay [HL] (1)**, and **Paper 2 (2)**! That locks **4 works at SL** and **5 at HL** — keep **3–4 works** ready for Paper 2.",
+     "who": "dr_rao"
+    },
+    {
+     "id": "audit",
+     "start": 552.931,
+     "end": 573.518,
+     "cap": "**Claire:** Audit my 13-work HL map! IO locks **W2** (translated) + **W7** (English); HL Essay locks **W9** — so **W2** in Paper 2 is illegal! Locking **3** leaves **13 − 3 = 10** eligible works; SL with 7 works leaves **7 − 2 = 5**!",
+     "who": "claire"
+    },
+    {
+     "id": "entries",
+     "start": 573.798,
+     "end": 589.009,
+     "cap": "**Motif:** Log **40 · G · C · Q** per work: **≤40-line Extract Vault** (4+ craft moves); **Global Issue** + **5 Fields**; **7 Concepts** cross-text contrast; and **8–10 micro-quotes (3–8 words)** plus structural turns for Paper 2!",
+     "who": "motif"
+    },
+    {
+     "id": "habit",
+     "start": 589.289,
+     "end": 603.923,
+     "cap": "**Folio:** Tag the **5 Fields** (Culture, Beliefs, Politics, Art, Science) and **7 Concepts** (**Identity, Culture, Creativity, Communication, Perspective, Transformation, Representation**) — plus a 4-sentence **Conceptual Friction Note** after each seminar!",
+     "who": "folio"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 604.823,
+   "end": 686.454,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 606.623,
+     "end": 613.194,
+     "cap": "**Dr Rao:** Four AoE 1 memory hooks and six IB exam traps — lock these in.",
+     "who": "dr_rao"
+    },
+    {
+     "id": "hooks",
+     "start": 613.474,
+     "end": 626.871,
+     "cap": "**Claire:** **C-M-E** (Choice → Mechanism → Effect)! **S-T-I-A** (Speaker, Tone, Irony, Ambiguity)! **G-I-R-E** (Gaps, Implied, Resisting, Evidence)! And **40 · G · C · Q** for your Learner Portfolio!",
+     "who": "claire"
+    },
+    {
+     "id": "t1",
+     "start": 627.151,
+     "end": 638.735,
+     "cap": "**Motif:** Trap 1: plot summary or empty feature-spotting (\"creates imagery\", \"This shows\"). One sharp **C-M-E** link with a **1–6 word** quote outscores five device labels!",
+     "who": "motif"
+    },
+    {
+     "id": "t2",
+     "start": 639.015,
+     "end": 645.501,
+     "cap": "**Voice:** Trap 2: calling the **speaker** or **narrator** \"the author\"! Attribute craft to the **author** and bias to the constructed **speaker**!",
+     "who": "voice"
+    },
+    {
+     "id": "t3",
+     "start": 645.781,
+     "end": 655.743,
+     "cap": "**Dr Rao:** Trap 3: flat tone words like \"sad\" or tidy moral endings! Map the **tonal shift** with precise qualifiers and hold **productive ambiguity** open!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "t4",
+     "start": 656.023,
+     "end": 665.431,
+     "cap": "**Motif:** Trap 4: mixing **situational** (reversed outcome) with **dramatic irony** (audience knows more), or simply labelling any sad coincidence \"ironic\"!",
+     "who": "motif"
+    },
+    {
+     "id": "t5",
+     "start": 665.711,
+     "end": 675.61,
+     "cap": "**Voice:** Trap 5: claiming \"any personal interpretation is equally valid\", or monolithic \"the reader feels\". Pass the **Evidence Test** and contrast **implied** vs **resisting** readings!",
+     "who": "voice"
+    },
+    {
+     "id": "t6",
+     "start": 675.89,
+     "end": 685.554,
+     "cap": "**Folio:** Trap 6: **>40-line** or plot-flat IO extracts, **>10 bullets**, **>1,500-word** HL Essays, or breaking the **Non-Overlap Rule** across IO, HL Essay [HL], and Paper 2!",
+     "who": "folio"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 686.454,
+   "end": 826.011,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 688.254,
+     "end": 694.377,
+     "cap": "**Claire:** Five rapid AoE 1 questions! Call out each answer before the timer closes.",
+     "who": "claire"
+    },
+    {
+     "id": "q1",
+     "start": 694.657,
+     "end": 702.443,
+     "cap": "**Motif:** Question 1: Placing the gleaming **\"silver trophy\"** directly above the concealed **\"surgeon's final invoice\"** uses what single craft term?",
+     "who": "motif"
+    },
+    {
+     "id": "a1",
+     "start": 706.723,
+     "end": 715.065,
+     "cap": "**Motif:** That is **spatial juxtaposition**! Contrasting images placed side by side — or vertically — sharpen how nostalgia hides decline.",
+     "who": "motif"
+    },
+    {
+     "id": "q2",
+     "start": 715.345,
+     "end": 723.665,
+     "cap": "**Voice:** Question 2: A character boasts his deputy will guard the treasury, after the audience saw that deputy pocket the spare key. Which mode of **irony** is this?",
+     "who": "voice"
+    },
+    {
+     "id": "a2",
+     "start": 727.945,
+     "end": 732.873,
+     "cap": "**Voice:** **Dramatic irony!** The audience possesses crucial knowledge that the boasting character lacks.",
+     "who": "voice"
+    },
+    {
+     "id": "q3",
+     "start": 733.153,
+     "end": 741.323,
+     "cap": "**Dr Rao:** Question 3: What two-word term names a reader who reads **against the grain** to interrogate a text's silences or privilege?",
+     "who": "dr_rao"
+    },
+    {
+     "id": "a3",
+     "start": 745.603,
+     "end": 751.811,
+     "cap": "**Claire:** A **resisting reader** (**Judith Fetterley**) — always anchored strictly inside concrete **textual evidence**!",
+     "who": "claire"
+    },
+    {
+     "id": "q4",
+     "start": 752.091,
+     "end": 756.998,
+     "cap": "**Motif:** Question 4: How does **parataxis** differ from **hypotaxis** in literary syntax?",
+     "who": "motif"
+    },
+    {
+     "id": "a4",
+     "start": 761.278,
+     "end": 773.246,
+     "cap": "**Motif:** **Parataxis** puts short, unsubordinated clauses side by side (urgency, shock, restraint); **hypotaxis** nests subordinate clauses (tangled memory or self-justification)!",
+     "who": "motif"
+    },
+    {
+     "id": "q5",
+     "start": 773.526,
+     "end": 784.939,
+     "cap": "**Folio:** Question 5: An **SL** student studies the minimum **7 works** and locks **2** for the IO (max how many lines per extract?). How many works remain eligible for Paper 2?",
+     "who": "folio"
+    },
+    {
+     "id": "a5",
+     "start": 789.219,
+     "end": 798.883,
+     "cap": "**Folio:** Max **40 lines** per IO extract (≤10 bullets), and **7 − 2 = 5** distinct works remain legally eligible for Paper 2!",
+     "who": "folio"
+    },
+    {
+     "id": "outro",
+     "start": 799.163,
+     "end": 807.27,
+     "cap": "**Dr Rao:** Crisp close reading. Open **Practise** for drills, flashcards, and AI-marked IB Paper 1 and Paper 2 commentary!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "sting1",
+     "start": 807.55,
+     "end": 816.062,
+     "cap": "**Motif:** Five out of five, Claire! Zero plot summary, zero \"This shows\", zero IO overlaps — genuine Band 5 architecture!",
+     "who": "motif"
+    },
+    {
+     "id": "sting2",
+     "start": 816.342,
+     "end": 824.811,
+     "cap": "**Claire:** Wait — I nearly wrote \"this proves the author is sad\" in my notebook! Erasing fast — see you in AoE 2: Time and Space!",
+     "who": "claire"
+    }
+   ]
+  }
+ ],
+ "total": 826.011
+}

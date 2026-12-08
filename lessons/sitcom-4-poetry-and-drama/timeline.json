@@ -1,0 +1,542 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Heard and Embodied",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 76.473,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 14.381,
+     "cap": "IB Lit Seminar L1, Singapore. Literary Forms I begins with **Poetry & Drama Craft** — SL & HL core across Paper 1, Paper 2, IO, and the HL Essay [HL].",
+     "who": "narr"
+    },
+    {
+     "id": "claire1",
+     "start": 14.661,
+     "end": 24.795,
+     "cap": "**Claire:** Grade my draft, Dr Rao! The poet uses iambic pentameter to make it flow, sibilance is sinister, and the play's narrator says he is alone in a monologue!",
+     "who": "claire"
+    },
+    {
+     "id": "rao1",
+     "start": 25.075,
+     "end": 34.675,
+     "cap": "**Dr Rao:** Empty metre cliché, fixed-sound fallacy, calling stage directions \"the narrator\", and confusing soliloquy with monologue in nine seconds, Claire!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "motif1",
+     "start": 34.955,
+     "end": 45.664,
+     "cap": "**Motif:** Poetry and drama are built to be **heard and embodied**! Poems pack meaning into rhythm and line breaks; play scripts are **3D blueprints** for bodies, light, props, and silence!",
+     "who": "motif"
+    },
+    {
+     "id": "voice1",
+     "start": 45.944,
+     "end": 53.731,
+     "cap": "**Voice:** Never merge the **speaker (persona)** with the **biographical poet** — and never claim a sound device carries one fixed meaning outside its diction!",
+     "who": "voice"
+    },
+    {
+     "id": "folio1",
+     "start": 54.011,
+     "end": 64.549,
+     "cap": "**Folio:** With zero prescribed set texts, medium-specific craft is your superpower! Today: poetic form, soundscapes, 3D stagecraft, subtext, and tragic and comic arcs.",
+     "who": "folio"
+    },
+    {
+     "id": "claire2",
+     "start": 64.829,
+     "end": 70.781,
+     "cap": "**Claire:** Stop rolling — let me erase \"the narrator of the play\" before Dr Rao turns my draft into a tragedy!",
+     "who": "claire"
+    },
+    {
+     "id": "title",
+     "start": 71.061,
+     "end": 74.773,
+     "cap": "**CLOSE READING CRISIS** — Episode 4: Heard and Embodied.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "form",
+   "title": "4.1 Form, metre, lineation & volta",
+   "short": "4.1 Poetic Form",
+   "card": true,
+   "start": 76.473,
+   "end": 184.747,
+   "lines": [
+    {
+     "id": "pulse",
+     "start": 78.273,
+     "end": 94.231,
+     "cap": "**Dr Rao:** Same fifteen words! Version A: **\"The harbour froze before the ferries left, / And winter locked the iron chains in place.\"** — orderly **end-stopped iambic pentameter**. Version B fractures across **\"ferries / left—\"** with **enjambment** and a mid-line **caesura**!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "feet",
+     "start": 94.511,
+     "end": 108.079,
+     "cap": "**Motif:** Never say metre \"makes it flow\"! Track five rising **iambs** (da-DUM, 10 syllables), then spot breaks: falling **trochee** (DUM-da, shock), heavy **spondee** (DUM-DUM, weight), surging **anapest**, or cascading **dactyl**!",
+     "who": "motif"
+    },
+    {
+     "id": "sonnets",
+     "start": 108.359,
+     "end": 122.439,
+     "cap": "**Folio:** Two 14-line sonnets! **Petrarchan**: 8-line **octave** (ABBAABBA) + Line-9 **volta** + 6-line **sestet** (CDECDE or CDCDCD). **Shakespearean**: 3 **quatrains** (ABAB CDCD EFEF) + Line-13 **rhyming couplet** (GG)!",
+     "who": "folio"
+    },
+    {
+     "id": "fixed",
+     "start": 122.719,
+     "end": 138.74,
+     "cap": "**Voice:** A 19-line **villanelle** (5 ABA tercets + ABAA quatrain, two refrains — Bishop's \"One Art\", example text) enacts obsession; **elegies** mourn; **dramatic monologues** (Browning's \"My Last Duchess\") expose speakers; **free verse** shapes cadence and white space — never \"formless\"!",
+     "who": "voice"
+    },
+    {
+     "id": "widow1",
+     "start": 139.02,
+     "end": 157.26,
+     "cap": "**Claire:** In unseen Petrarchan sonnet \"The Cartographer's Widow\": **\"She traces coastlines fading on the wall, / Where indigo meridians unthread / Across the plaster…\"** Enjambment bleeds absence across lines; Line 7's semicolon **caesura** (**\"Of autumn dust; she counts the years instead\"**) halts decay!",
+     "who": "claire"
+    },
+    {
+     "id": "widow2",
+     "start": 157.54,
+     "end": 171.471,
+     "cap": "**Motif:** Hit the Line-9 **volta**! **\"Still—salt endures beneath her wedding ring, / A stubborn tide no parchment map can keep;\"** — a heavy **spondee** and dash caesura (**\"Still—salt\"**) open alternating rhymes to **\"harbours from their winter sleep\"**!",
+     "who": "motif"
+    },
+    {
+     "id": "fmlv",
+     "start": 171.751,
+     "end": 183.847,
+     "cap": "**Dr Rao:** Lock **F-M-L-V**: **F**orm, **M**etre, **L**ineation, **V**olta! Skip stanza-by-stanza Paper 1 walks — build 3 conceptual movements and scan just the 2–3 sharpest breaks!",
+     "who": "dr_rao"
+    }
+   ]
+  },
+  {
+   "id": "sound",
+   "title": "4.2 Imagery, soundscapes & persona",
+   "short": "4.2 Sound & Voice",
+   "card": true,
+   "start": 184.747,
+   "end": 292.38,
+   "lines": [
+    {
+     "id": "sibilance",
+     "start": 186.547,
+     "end": 200.797,
+     "cap": "**Voice:** Same **sibilance** (/s/ and /ʃ/): **\"Soft snow settles silently across the sleeping sill.\"** versus **\"Slick steel slices swiftly through the scorched silk.\"** Hushed sanctuary versus surgical violence — sound has **zero fixed meaning** without diction!",
+     "who": "voice"
+    },
+    {
+     "id": "figurative",
+     "start": 201.077,
+     "end": 217.568,
+     "cap": "**Motif:** Name figurative craft precisely! **Extended conceit** (John Donne's twin compasses, \"A Valediction: Forbidding Mourning\", example text); **metonymy** (emblem: **\"the Crown\"**); **synecdoche** (part for whole: **\"weary hands\"**); **synesthesia** (fused senses: **\"bitter gold\"**); and clashing **semantic fields**!",
+     "who": "motif"
+    },
+    {
+     "id": "acoustics",
+     "start": 217.848,
+     "end": 235.512,
+     "cap": "**Dr Rao:** Hear the acoustic palette: explosive **plosives** (/p, b, t, d, k, g/), breathy **fricatives**, smooth **liquids**, vowel **assonance** (cold / stone / alone), **consonance** (dark / clock / break), and **half-rhyme** (warm / worm, blade / blood — Owen's \"Strange Meeting\", example text) denying closure!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "persona",
+     "start": 235.792,
+     "end": 248.059,
+     "cap": "**Voice:** Even in \"I\" poems, **biographical poet ≠ speaker (persona)**! Credit craft to the **poet** and bias or blind spots to the **speaker** — conflating them commits the **biographical fallacy**!",
+     "who": "voice"
+    },
+    {
+     "id": "glass1",
+     "start": 248.339,
+     "end": 264.787,
+     "cap": "**Claire:** In \"Night Shift at the Glassworks\": **\"At three a.m. the furnace coughs its sour gold, / And twenty pairs of gloved hands feed the glare;\"** Collective persona (**\"our hours\"**), **synecdoche** (**\"gloved hands\"**, **\"each bent back\"**), and **synesthesia** (**\"sour gold\"**, **\"breath tastes tin\"**)!",
+     "who": "claire"
+    },
+    {
+     "id": "glass2",
+     "start": 265.067,
+     "end": 279.659,
+     "cap": "**Motif:** Two **semantic fields** collide — luminous craft (**\"molten light\"**, **\"blown crystal\"**) versus bureaucracy (**\"ledger\"**, **\"neat shifts\"**, **\"supervisor\"**)! Harsh **plosives** (**\"clock-hands click and crack\"**) slice endurance, while **half-rhyme** (**\"tin / on\"**) refuses comfort!",
+     "who": "motif"
+    },
+    {
+     "id": "cmt",
+     "start": 279.939,
+     "end": 291.48,
+     "cap": "**Dr Rao:** Ban technique-spotting! Run **C-M-T** on every Criterion B point: **C**hoice + 2–6 word micro-quote → sensory **M**echanism → central thematic **T**ension!",
+     "who": "dr_rao"
+    }
+   ]
+  },
+  {
+   "id": "stage",
+   "title": "4.3 Drama as 3D live performance",
+   "short": "4.3 Stagecraft",
+   "card": true,
+   "start": 292.38,
+   "end": 400.653,
+   "lines": [
+    {
+     "id": "key",
+     "start": 294.18,
+     "end": 309.071,
+     "cap": "**Dr Rao:** Elena: **\"Did you bring the key?\"** Marcus: **\"It's on the sideboard.\"** Warm lamp, close table, brass key — versus harsh strip-light, upstage door, back turned, rusted key centre stage! **Proxemics**, **lighting**, and a **symbolic prop** rewrote everything!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "dirs",
+     "start": 309.351,
+     "end": 324.945,
+     "cap": "**Motif:** Never skip **stage directions** or call them \"the narrator\"! Track four cues: **spatial** sets; **kinesic** posture and **proxemics** (physical distance); **vocal** pauses; and **lighting and sound** — **chiaroscuro** (light/shadow), **diegetic** vs **non-diegetic** cues!",
+     "who": "motif"
+    },
+    {
+     "id": "props",
+     "start": 325.225,
+     "end": 337.215,
+     "cap": "**Folio:** Track **entrances, exits, and offstage cues** — who commands the room's thresholds? And track **symbolic props** handled live, like the slammed door in Henrik Ibsen's \"A Doll's House\" (example text) staging autonomy!",
+     "who": "folio"
+    },
+    {
+     "id": "modes",
+     "start": 337.495,
+     "end": 355.265,
+     "cap": "**Voice:** Watch the **fourth wall**! **Naturalism** preserves illusion; **Expressionist / Plastic Theatre** (Williams's \"The Glass Menagerie\", example text) projects fractured psychology onto distorted sets; **Brechtian Epic Theatre** (**Verfremdungseffekt**, Brecht's \"Mother Courage\") uses placards, rigs, and songs for critical detachment!",
+     "who": "voice"
+    },
+    {
+     "id": "auction1",
+     "start": 355.545,
+     "end": 373.167,
+     "cap": "**Claire:** Stage \"The Auction Room\"! Chalk lot-numbers on covered armchairs; Arthur sits **upstage centre** beside a pendulum clock (**\"glass face cracked diagonally\"**, motionless pendulum) in harsh daylight; Clara stays **downstage-left** in **\"slate shadow\"**, coat buttoned, briefcase like a shield!",
+     "who": "claire"
+    },
+    {
+     "id": "auction2",
+     "start": 373.447,
+     "end": 387.313,
+     "cap": "**Motif:** That diagonal **proxemic** gulf stages generational rift immediately! Clara stops **\"short of the light\"**; Arthur taps the brass clock key on his knee — **\"Men who sell a house do not need heating.\"** — turning inheritance into a weapon of guilt!",
+     "who": "motif"
+    },
+    {
+     "id": "splps",
+     "start": 387.593,
+     "end": 399.753,
+     "cap": "**Dr Rao:** Lock **S-P-L-P-S**: **S**pace, **P**roxemics, **L**ighting, **P**rops, **S**ilence! Ask \"What does Row 5 see?\" and use theatrical verbs: **stages**, **blocks**, **isolates**, **frames**, **externalises**!",
+     "who": "dr_rao"
+    }
+   ]
+  },
+  {
+   "id": "subtext",
+   "title": "4.4 Subtext, dialogue & interior speech",
+   "short": "4.4 Subtext & Speech",
+   "card": true,
+   "start": 400.653,
+   "end": 505.449,
+   "lines": [
+    {
+     "id": "funeral",
+     "start": 402.453,
+     "end": 416.256,
+     "cap": "**Voice:** Post-funeral siblings — Naomi: **\"You folded the programmes very neatly.\"** David (pause): **\"Someone had to.\"** Naomi: **\"You always did love an orderly drawer.\"** David (longer pause): **\"At least nothing gets lost in mine.\"** That unspoken war is **subtext**!",
+     "who": "voice"
+    },
+    {
+     "id": "iceberg",
+     "start": 416.536,
+     "end": 432.152,
+     "cap": "**Motif:** Below the **Subtext Iceberg**: **stichomythia** (rapid single-line fencing), **interruptions** (dashes enacting dominance) vs **ellipses** (hesitation), and **Pinteresque pauses** (Harold Pinter's \"The Homecoming\", example text): **beat** → **pause** → **silence**!",
+     "who": "motif"
+    },
+    {
+     "id": "speech",
+     "start": 432.432,
+     "end": 447.749,
+     "cap": "**Dr Rao:** Never blur three speech modes! **Soliloquy**: character is **alone** onstage speaking thoughts aloud. **Aside**: **others stay onstage**, brief remark unheard by them. **Dramatic monologue**: sustained speech to a **silent onstage listener**!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "irony",
+     "start": 448.029,
+     "end": 460.595,
+     "cap": "**Voice:** **Dramatic irony** arises when the **audience knows a crucial truth** characters lack — fuelling tragic dread or satirical exposure — distinct from **verbal irony** (saying the opposite) and **situational irony** (reversed outcome)!",
+     "who": "voice"
+    },
+    {
+     "id": "ledger1",
+     "start": 460.875,
+     "end": 477.771,
+     "cap": "**Claire:** In \"The Ledger\", the audience knows Julian transferred the timber yard deeds yesterday! Taut **stichomythia** — Vera: **\"You signed the renewal with Harbour Trust?\"** Julian: **\"Every signature was dry before noon.\"** **\"Intact as the day Father drew it.\"** — evasive **dramatic irony**!",
+     "who": "claire"
+    },
+    {
+     "id": "ledger2",
+     "start": 478.051,
+     "end": 493.389,
+     "cap": "**Motif:** Cornered, Julian's **pause** and straightening a silver fountain pen betray guilt before **\"You worry too much about paper, Vera.\"** Then Vera turns downstage in a murmured **aside**: **\"And you have never once looked at my face while lying.\"** — exposing her quiet strategy!",
+     "who": "motif"
+    },
+    {
+     "id": "decode",
+     "start": 493.669,
+     "end": 504.549,
+     "cap": "**Folio:** Always **translate subtext explicitly**: \"On the surface this polite inquiry suggests…, yet the pause and deflection expose…\" Audiences lean forward when they decode hidden motives themselves!",
+     "who": "folio"
+    }
+   ]
+  },
+  {
+   "id": "arcs",
+   "title": "4.5 Aristotelian tragedy & critical comedy",
+   "short": "4.5 Tragedy & Comedy",
+   "card": true,
+   "start": 505.449,
+   "end": 606.661,
+   "lines": [
+    {
+     "id": "aristotle",
+     "start": 507.249,
+     "end": 520.177,
+     "cap": "**Dr Rao:** Aristotle's \"Poetics\" (example text) mapped five tragic pillars bridging classical drama like Sophocles's \"Oedipus Rex\" and modern domestic tragedy like Arthur Miller's \"Death of a Salesman\"!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "hhpac",
+     "start": 520.457,
+     "end": 533.428,
+     "cap": "**Motif:** Stages 1 to 3! **Hubris** is excessive pride. **Hamartia** is NOT just a \"personality flaw\" — it means a **tragic error of judgement** (missing the mark), triggering **peripeteia**, the sudden **reversal of fortune**!",
+     "who": "motif"
+    },
+    {
+     "id": "anag",
+     "start": 533.708,
+     "end": 546.956,
+     "cap": "**Voice:** Stages 4 and 5: **anagnorisis** is the shock of **recognition**, from ignorance to painful self-knowledge (usually too late), ending in catastrophe and **catharsis**, emotional purgation through **pity and fear**! Lock **H-H-P-A-C**!",
+     "who": "voice"
+    },
+    {
+     "id": "modern",
+     "start": 547.236,
+     "end": 561.871,
+     "cap": "**Folio:** **Modern tragedy** shifts palaces to kitchens, locating **hamartia** in economic or familial illusions. On **Paper 2** and the **HL Essay [HL]**, test whether a play **fulfils or subverts** Aristotle by withholding **anagnorisis** or **catharsis**!",
+     "who": "folio"
+    },
+    {
+     "id": "satire",
+     "start": 562.151,
+     "end": 576.785,
+     "cap": "**Claire:** Comedy is never light fluff! **Satirical comedy** and **comedy of manners** — Oscar Wilde's \"The Importance of Being Earnest\" (example text) — deploy witty repartee and epigrammatic inversion to expose hypocrisy and class pretension!",
+     "who": "claire"
+    },
+    {
+     "id": "absurd",
+     "start": 577.065,
+     "end": 590.463,
+     "cap": "**Voice:** And **Theatre of the Absurd** — Samuel Beckett's \"Waiting for Godot\" (example text) — uses cyclical repetition, vaudevillian **bathos** (plunge from seriousness to absurdity), and linguistic stalemate to confront existential uncertainty!",
+     "who": "voice"
+    },
+    {
+     "id": "compare",
+     "start": 590.743,
+     "end": 605.761,
+     "cap": "**Dr Rao:** Poetry's scansion and drama's 3D stagecraft share one IB core: evaluate **how** medium-specific form, voice, space, and arc build tension across Paper 1, Paper 2, IO, and the HL Essay [HL]!",
+     "who": "dr_rao"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 606.661,
+   "end": 693.412,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 608.461,
+     "end": 614.499,
+     "cap": "**Dr Rao:** Four Poetry & Drama memory hooks and six IB examiner traps — lock these in.",
+     "who": "dr_rao"
+    },
+    {
+     "id": "hooks",
+     "start": 614.779,
+     "end": 632.293,
+     "cap": "**Claire:** **F-M-L-V** (Form, Metre, Lineation, Volta)! **C-M-T** (Choice, Mechanism, Tension)! **S-P-L-P-S** (Space, Proxemics, Lighting, Props, Silence)! And **H-H-P-A-C** (Hubris, Hamartia, Peripeteia, Anagnorisis, Catharsis)!",
+     "who": "claire"
+    },
+    {
+     "id": "t1",
+     "start": 632.573,
+     "end": 645.032,
+     "cap": "**Motif:** Trap 1: stanza-by-stanza summaries, 5-line block quotes, or empty technique-spotting (\"draws the reader in\")! Group conceptually and run **C-M-T** with 2–6 word micro-quotes!",
+     "who": "motif"
+    },
+    {
+     "id": "t2",
+     "start": 645.312,
+     "end": 654.485,
+     "cap": "**Voice:** Trap 2: fixed sound symbolism (\"sibilance is always sinister\") or calling the **speaker** \"the poet\"! Pair sound with diction and separate persona from craftsperson!",
+     "who": "voice"
+    },
+    {
+     "id": "t3",
+     "start": 654.765,
+     "end": 663.384,
+     "cap": "**Dr Rao:** Trap 3: calling **free verse** \"formless\" or missing the **volta**! Analyse visual lineation, white space, cadence, and tonal shifts!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "t4",
+     "start": 663.664,
+     "end": 673.371,
+     "cap": "**Folio:** Trap 4: reading a play like a novel, skipping stage directions, or calling them \"the narrator\"! Visualise **S-P-L-P-S** and write about the **playwright** and **audience**!",
+     "who": "folio"
+    },
+    {
+     "id": "t5",
+     "start": 673.651,
+     "end": 683.016,
+     "cap": "**Voice:** Trap 5: blurring **soliloquy** (alone onstage), **aside** (others onstage, audience only), and **dramatic monologue** (silent onstage listener)!",
+     "who": "voice"
+    },
+    {
+     "id": "t6",
+     "start": 683.296,
+     "end": 692.512,
+     "cap": "**Motif:** Trap 6: calling **hamartia** a \"personality flaw\", forcing Aristotle without checking subversion, or dismissing comedy as light entertainment!",
+     "who": "motif"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 693.412,
+   "end": 826.676,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 695.212,
+     "end": 700.716,
+     "cap": "**Claire:** Five rapid Poetry & Drama questions! Call out each answer before the timer closes.",
+     "who": "claire"
+    },
+    {
+     "id": "q1",
+     "start": 700.996,
+     "end": 710.489,
+     "cap": "**Motif:** Question 1: In \"The Cartographer's Widow\", Line 9 pivots on **\"Still—salt endures…\"**. Name this Line-9 turn AND the two-stress foot on **\"Still—salt\"**!",
+     "who": "motif"
+    },
+    {
+     "id": "a1",
+     "start": 714.769,
+     "end": 721.276,
+     "cap": "**Motif:** The **volta** and a **spondee** (two heavy stresses with a dash **caesura**) jolting the steady iambic octave!",
+     "who": "motif"
+    },
+    {
+     "id": "q2",
+     "start": 721.556,
+     "end": 727.849,
+     "cap": "**Voice:** Question 2: Calling glassworks workers **\"twenty pairs of gloved hands\"** uses **metonymy** or **synecdoche** — and why?",
+     "who": "voice"
+    },
+    {
+     "id": "a2",
+     "start": 732.129,
+     "end": 740.556,
+     "cap": "**Claire:** **Synecdoche**! A physical part (hands) stands for whole workers, whereas **metonymy** uses an associated emblem like **\"the Crown\"**!",
+     "who": "claire"
+    },
+    {
+     "id": "q3",
+     "start": 740.836,
+     "end": 749.199,
+     "cap": "**Dr Rao:** Question 3: Name the term for physical distance onstage, AND Brecht's term for breaking the fourth wall to spark critical detachment!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "a3",
+     "start": 753.479,
+     "end": 758.513,
+     "cap": "**Dr Rao:** **Proxemics** and **Verfremdungseffekt** (alienation or estrangement effect)!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "q4",
+     "start": 758.793,
+     "end": 769.247,
+     "cap": "**Folio:** Question 4: In \"The Ledger\", Vera and Julian fire rapid single lines before Vera murmurs downstage to the audience while Julian stays onstage. Name both devices!",
+     "who": "folio"
+    },
+    {
+     "id": "a4",
+     "start": 773.527,
+     "end": 778.049,
+     "cap": "**Folio:** **Stichomythia** and an **aside** — distinct from a **soliloquy**, where the speaker is alone!",
+     "who": "folio"
+    },
+    {
+     "id": "q5",
+     "start": 778.329,
+     "end": 785.647,
+     "cap": "**Dr Rao:** Question 5: Order **peripeteia**, **hamartia**, and **anagnorisis** — and define **hamartia** accurately!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "a5",
+     "start": 789.927,
+     "end": 799.271,
+     "cap": "**Motif:** **Hamartia** (error of judgement, missing the mark) → **Peripeteia** (reversal of fortune) → **Anagnorisis** (recognition), leading to **catharsis**!",
+     "who": "motif"
+    },
+    {
+     "id": "outro",
+     "start": 799.551,
+     "end": 808.98,
+     "cap": "**Dr Rao:** Sharp close reading. Open **Practise** for Poetry & Drama drills, flashcards, and AI-marked IB Paper 1 and Paper 2 commentary!",
+     "who": "dr_rao"
+    },
+    {
+     "id": "sting1",
+     "start": 809.26,
+     "end": 816.769,
+     "cap": "**Motif:** Five out of five, Claire! Zero \"sinister sibilance\", zero \"narrator of the play\", and your stage blueprint belongs in Band 5!",
+     "who": "motif"
+    },
+    {
+     "id": "sting2",
+     "start": 817.049,
+     "end": 825.476,
+     "cap": "**Claire:** Wait — I nearly turned Vera's aside into a soliloquy in my margin notes! Crossing it out fast — see you in Prose Fiction and Non-Fiction!",
+     "who": "claire"
+    }
+   ]
+  }
+ ],
+ "total": 826.676
+}
