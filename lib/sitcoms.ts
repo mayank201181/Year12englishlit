@@ -8,6 +8,7 @@ export interface SitcomInfo {
   dek: string;
   minutes: number;
   chapters: number;
+  youtubeId?: string;
 }
 
 export const SITCOMS: Record<string, SitcomInfo> = {
@@ -17,7 +18,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "How, Not What",
     "dek": "Claire hands in pure plot summary, confuses the speaker with the author, and tries to reuse her IO play in Paper 2, so Dr Rao, Motif, Voice and Folio rebuild close reading, craft levers, irony, reader response and the Learner Portfolio — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "z_0zGm_GQZk"
   },
   "2-time-and-space": {
     "href": "/lessons/sitcom-2-time-and-space.html",
@@ -25,7 +27,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Out of Context",
     "dek": "Claire opens Paper 2 with a 150-word history dump, ignores a translator's craft, and reduces setting to dark scenery, so Dr Rao, Motif, Voice and Folio rebuild dual horizons, symbolic space, Venuti's translation spectrum, and fallacy-free analysis — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "cEAB94GwNFI"
   },
   "3-intertextuality": {
     "href": "/lessons/sitcom-3-intertextuality.html",
@@ -33,7 +36,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Talking Back",
     "dek": "Claire glues two separate mini-essays together for Paper 2, confuses pastiche with parody, and insists a play cannot speak to a poem, so Dr Rao, Motif, Voice and Folio rebuild genre subversion, intertextual dialogue, writing back, cross-form equivalence and integrated comparative synthesis — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "UH-mbeIALzw"
   },
   "4-poetry-and-drama": {
     "href": "/lessons/sitcom-4-poetry-and-drama.html",
@@ -41,7 +45,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Heard and Embodied",
     "dek": "Claire writes that iambic pentameter makes a poem flow, insists sibilance is always sinister, and calls a play's stage directions the narrator, so Dr Rao, Motif, Voice and Folio rebuild poetic metre, sonnets, soundscapes, 3D stagecraft, subtext, and tragic and comic arcs — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "46RAVWETPwM"
   },
   "5-prose-fiction-nonfiction": {
     "href": "/lessons/sitcom-5-prose-fiction-nonfiction.html",
@@ -49,7 +54,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Behind the Camera",
     "dek": "Claire claims third-person prose is always objective, calls a personal essay a story with no literary devices, thinks temporal ellipsis means three dots, and reduces a brass compass to direction, so Dr Rao, Motif, Voice and Folio unpack focalisation, free indirect discourse, narrative time, evolving symbols, non-fiction arcs, persona, rhetoric and syntax — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "OGuRgAX05K0"
   },
   "6-concepts-global-issues": {
     "href": "/lessons/sitcom-6-concepts-global-issues.html",
@@ -57,7 +63,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Focus the Lens",
     "dek": "Claire drops concept buzzwords, announces a giant Field of Inquiry as her Global Issue, brings 46-line highlighted extracts, and spends seven minutes on Work 1, so Dr Rao, Motif, Voice and Folio unpack the 7 Central Concepts, 5 Fields of Inquiry, 3-Gate Narrowing Funnel, extract density, translation nuance, and 15-minute Individual Oral balance — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "nOtcL_iS4Dw"
   },
   "7-paper1-paper2-mastery": {
     "href": "/lessons/sitcom-7-paper1-paper2-mastery.html",
@@ -65,7 +72,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Beat the Clock",
     "dek": "Claire starts writing Paper 1 at minute two, spends eighty-five minutes on HL Passage 1, writes a block-by-block Paper 2 reusing her IO novel, and fills her script with 'This shows', so Dr Rao, Motif, Voice and Folio rebuild SL and HL Paper 1 blueprints, the 15-minute C-A-M-T plan, HL 65+65+5 form switching, closed-book Paper 2 comparative weaving, and Band 5 Criteria A–D — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "BCXcNr9kMgc"
   },
   "8-hl-essay-criticism": {
     "href": "/lessons/sitcom-8-hl-essay-criticism.html",
@@ -73,6 +81,7 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Line of Inquiry",
     "dek": "Claire drafts a 1,690-word HL Essay titled 'Power in My IO Novel', packs paragraph one with Althusser and Gramsci jargon, drops 50-word block quotes from Chapter 1 only, and ignores the 1,500-word wall, so Dr Rao, Motif, Voice and Folio rebuild the Non-Overlap Lock, the 4-stage C-F-T-E Inquiry Funnel, the 6-Lens Critical Prism, the Micro–Macro Double Helix, and the 1,400-word Band 5 Blueprint — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "0usjb709bKM"
   }
 };
